@@ -1,0 +1,552 @@
+{
+ "stage": "07",
+ "created": "2026-12-13 14:43:09",
+ "freeze": {
+  "alignment_version": "1.0",
+  "alignment_thresholds": {
+   "graph_area_tolerance": 1e-09,
+   "graph_centroid_tolerance": 1e-09,
+   "max_residual": 0.02,
+   "min_normal_cos": 0.5,
+   "scale_tolerance": 0.02,
+   "strict_residual": 0.003,
+   "version": "1.0"
+  },
+  "feature_schema": "1.1.0",
+  "feature_schema_fingerprint": "cb94412066442fdc",
+  "inclusion_policy": {
+   "require_verified": true,
+   "exclude_brepcheck_invalid": true,
+   "exclude_confirmed_zero_area": true,
+   "strict_exclude_flags": [
+    "geometry_deviation",
+    "coarse_tessellation"
+   ],
+   "version": "1.0"
+  },
+  "split_version": "1.0",
+  "preprocessing_version": "1.0",
+  "seed": 42,
+  "split_fingerprints": {
+   "train": "a10ec9e6dc6451130343fc7f4ca4624baf98aac105809ef04fa1d1ca4d009e50",
+   "val": "ad53427e2cf84aa21a7201c45c6129c7a426498fd3455713562a6d5a21422582",
+   "test": "aa57d8506045397932ae2df517d584e46c20c737466e6c9d7489dfd820cf32e2",
+   "strict_quality": "b2357a1039bf49ef53c1fee29ef3ca122aebee2dc80c49bce6818747b9aa45fa"
+  },
+  "disclosure": "Stage 06 disclosure: two alignment rules (the strict-residual tier used to resolve colour collisions and the 100k CAD-triangle budget with coarse re-meshing) were added after inspecting geometry runs that included official test parts. Operation labels were never used for these decisions; numeric thresholds were calibrated on training parts only, and every part was re-aligned with the final code."
+ },
+ "totals": {
+  "parts": 35680,
+  "eligible_parts": 35420,
+  "eligible_faces": 519469,
+  "excluded_parts": 260,
+  "nodes_checked": 519469,
+  "directed_edges_checked": 2336324
+ },
+ "exclusions": {
+  "excluded_parts": 260,
+  "excluded_faces": 6600,
+  "reason_counts_overlapping": {
+   "quarantined": 248,
+   "brepcheck_invalid": 13
+  },
+  "primary_reason_counts": {
+   "quarantined": 248,
+   "brepcheck_invalid": 12
+  },
+  "parts_with_multiple_reasons": 1,
+  "by_official_split": {
+   "test": {
+    "excluded_parts": 39,
+    "excluded_faces": 882,
+    "primary_reason_counts": {
+     "quarantined": 37,
+     "brepcheck_invalid": 2
+    }
+   },
+   "train": {
+    "excluded_parts": 221,
+    "excluded_faces": 5718,
+    "primary_reason_counts": {
+     "quarantined": 211,
+     "brepcheck_invalid": 10
+    }
+   }
+  }
+ },
+ "retained_flagged": {
+  "verified_permutation": 1,
+  "verified_colour_collision_resolved": 160,
+  "negative_area_face_parts": [
+   "103443_7f94acd4_6"
+  ],
+  "multi_shell_parts": 37,
+  "flag_counts": {
+   "geometry_deviation": 699,
+   "geometry_nonunique": 2382,
+   "colour_collision": 160,
+   "coarse_tessellation": 2
+  }
+ },
+ "splits": {
+  "train": {
+   "parts": 27085,
+   "faces": 398964,
+   "graph_size_median": 9.0,
+   "graph_size_max": 371
+  },
+  "val": {
+   "parts": 3008,
+   "faces": 44317,
+   "graph_size_median": 9.0,
+   "graph_size_max": 421
+  },
+  "test": {
+   "parts": 5327,
+   "faces": 76188,
+   "graph_size_median": 9.0,
+   "graph_size_max": 234
+  }
+ },
+ "strict_quality": {
+  "parts": 34720,
+  "per_split": {
+   "train": 26554,
+   "val": 2947,
+   "test": 5219
+  }
+ },
+ "grouping": {
+  "keys": [
+   "design",
+   "exact_geometry"
+  ],
+  "train_pool_parts": 30093,
+  "groups": 7192,
+  "group_size_counts": {
+   "1": 3462,
+   "2": 1190,
+   "3": 687,
+   "4": 433,
+   "5": 300,
+   "6": 202,
+   "7": 167,
+   "8": 128,
+   "9": 115,
+   "10": 82,
+   "11": 83,
+   "12": 74,
+   "13": 61,
+   "14": 33,
+   "15": 21,
+   "16": 20,
+   "17": 17,
+   "18": 13,
+   "19": 14,
+   "20": 16,
+   "21": 5,
+   "22": 5,
+   "23": 12,
+   "24": 8,
+   "25": 6,
+   "26": 4,
+   "27": 4,
+   "28": 4,
+   "29": 2,
+   "32": 3,
+   "33": 2,
+   "34": 1,
+   "35": 3,
+   "39": 1,
+   "41": 2,
+   "42": 1,
+   "44": 2,
+   "46": 1,
+   "47": 1,
+   "49": 1,
+   "50": 1,
+   "52": 1,
+   "53": 1,
+   "69": 1,
+   "106": 1,
+   "6659": 1
+  },
+  "largest_group": 6659
+ },
+ "class_names": [
+  "ExtrudeSide",
+  "ExtrudeEnd",
+  "CutSide",
+  "CutEnd",
+  "Fillet",
+  "Chamfer",
+  "RevolveSide",
+  "RevolveEnd"
+ ],
+ "class_distribution": {
+  "train": {
+   "parts": 27085,
+   "faces": 398964,
+   "class_faces": [
+    203517,
+    63219,
+    51252,
+    9193,
+    39607,
+    11704,
+    20152,
+    320
+   ],
+   "class_percent": [
+    51.011369446867384,
+    15.845790597647907,
+    12.846271844076158,
+    2.304217924424259,
+    9.927462126908694,
+    2.9335980188688704,
+    5.051082303165198,
+    0.08020773804152756
+   ],
+   "class_parts": [
+    24430,
+    24391,
+    7083,
+    3939,
+    5520,
+    2354,
+    3044,
+    169
+   ]
+  },
+  "val": {
+   "parts": 3008,
+   "faces": 44317,
+   "class_faces": [
+    22587,
+    7023,
+    5696,
+    1020,
+    4406,
+    1300,
+    2250,
+    35
+   ],
+   "class_percent": [
+    50.96689757880723,
+    15.847191822551165,
+    12.852855563327843,
+    2.301599837534129,
+    9.942008709975855,
+    2.933411557641537,
+    5.077058465148815,
+    0.07897646501342599
+   ],
+   "class_parts": [
+    2718,
+    2717,
+    787,
+    438,
+    613,
+    261,
+    338,
+    20
+   ]
+  },
+  "test": {
+   "parts": 5327,
+   "faces": 76188,
+   "class_faces": [
+    39187,
+    12128,
+    9721,
+    1878,
+    6897,
+    2110,
+    4198,
+    69
+   ],
+   "class_percent": [
+    51.43460912479656,
+    15.918517351813934,
+    12.759227174883184,
+    2.464955111041109,
+    9.052606709718066,
+    2.7694650076127476,
+    5.510054076757495,
+    0.09056544337690975
+   ],
+   "class_parts": [
+    4830,
+    4811,
+    1453,
+    815,
+    1009,
+    449,
+    591,
+    39
+   ]
+  },
+  "strict_train": {
+   "parts": 26554,
+   "faces": 383303,
+   "class_faces": [
+    196663,
+    61804,
+    49194,
+    8824,
+    36249,
+    11335,
+    18920,
+    314
+   ],
+   "class_percent": [
+    51.30745128527562,
+    16.1240585124562,
+    12.834232969739345,
+    2.3020952092730815,
+    9.457009206815496,
+    2.957190525511149,
+    4.936042765123153,
+    0.08191952580595507
+   ],
+   "class_parts": [
+    23983,
+    23947,
+    6843,
+    3806,
+    5257,
+    2287,
+    2933,
+    166
+   ]
+  }
+ },
+ "class_part_coverage": {
+  "ExtrudeSide": {
+   "train": 24430,
+   "val": 2718,
+   "test": 4830
+  },
+  "ExtrudeEnd": {
+   "train": 24391,
+   "val": 2717,
+   "test": 4811
+  },
+  "CutSide": {
+   "train": 7083,
+   "val": 787,
+   "test": 1453
+  },
+  "CutEnd": {
+   "train": 3939,
+   "val": 438,
+   "test": 815
+  },
+  "Fillet": {
+   "train": 5520,
+   "val": 613,
+   "test": 1009
+  },
+  "Chamfer": {
+   "train": 2354,
+   "val": 261,
+   "test": 449
+  },
+  "RevolveSide": {
+   "train": 3044,
+   "val": 338,
+   "test": 591
+  },
+  "RevolveEnd": {
+   "train": 169,
+   "val": 20,
+   "test": 39
+  }
+ },
+ "class_weights": {
+  "uniform": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "inverse": [
+   0.011445818544052001,
+   0.03684681270867668,
+   0.045450297600675704,
+   0.2533904767355413,
+   0.05881330705758657,
+   0.19902756772298627,
+   0.11559243016225838,
+   7.279433289468223
+  ],
+  "inverse_sqrt": [
+   0.1804825736894057,
+   0.32382607099978455,
+   0.3596501226610545,
+   0.8491941455706686,
+   0.4091189982680471,
+   0.7526073666169023,
+   0.5735569468459882,
+   4.551563775348149
+  ]
+ },
+ "duplicate_audit": {
+  "design": {
+   "clusters_with_multiple_parts": 5056,
+   "parts_in_such_clusters": 31676,
+   "largest_clusters": [
+    112,
+    65,
+    65,
+    64,
+    63
+   ],
+   "cross_split_clusters": {
+    "train-test": 2421,
+    "val-test": 255
+   },
+   "test_parts_sharing_key_with_train_or_val": 4699
+  },
+  "exact_geometry": {
+   "clusters_with_multiple_parts": 630,
+   "parts_in_such_clusters": 2039,
+   "largest_clusters": [
+    26,
+    23,
+    21,
+    21,
+    19
+   ],
+   "cross_split_clusters": {
+    "train-test": 211,
+    "val-test": 17
+   },
+   "test_parts_sharing_key_with_train_or_val": 293
+  },
+  "shape": {
+   "clusters_with_multiple_parts": 682,
+   "parts_in_such_clusters": 2234,
+   "largest_clusters": [
+    48,
+    28,
+    24,
+    23,
+    22
+   ],
+   "cross_split_clusters": {
+    "train-test": 224,
+    "val-test": 21,
+    "train-val": 12
+   },
+   "test_parts_sharing_key_with_train_or_val": 314
+  }
+ },
+ "normalization": {
+  "zscore_node": [
+   "area_fraction",
+   "area_over_diag2",
+   "curv_min_scaled",
+   "curv_max_scaled",
+   "log_num_edges",
+   "log_num_neighbors",
+   "log_num_wires",
+   "log_num_inner_loops",
+   "log_num_seam_edges"
+  ],
+  "zscore_edge": [
+   "angle_variation",
+   "length_over_diag",
+   "log_parallel_edges"
+  ],
+  "identity_node": [
+   "surf_plane",
+   "surf_cylinder",
+   "surf_cone",
+   "surf_sphere",
+   "surf_torus",
+   "surf_bezier",
+   "surf_bspline",
+   "surf_revolution",
+   "surf_extrusion",
+   "surf_offset",
+   "surf_other",
+   "curvature_valid",
+   "centroid_x",
+   "centroid_y",
+   "centroid_z",
+   "normal_x",
+   "normal_y",
+   "normal_z",
+   "normal_valid"
+  ],
+  "identity_edge": [
+   "curve_line",
+   "curve_circle",
+   "curve_ellipse",
+   "curve_hyperbola",
+   "curve_parabola",
+   "curve_bezier",
+   "curve_bspline",
+   "curve_offset",
+   "curve_other",
+   "sin_angle",
+   "cos_angle",
+   "convexity_convex",
+   "convexity_concave",
+   "convexity_smooth",
+   "convexity_unknown",
+   "tangent",
+   "dihedral_valid",
+   "closed_loop"
+  ],
+  "constant_columns": [
+   "surf_bezier",
+   "surf_revolution",
+   "surf_extrusion",
+   "surf_offset",
+   "surf_other",
+   "curvature_valid",
+   "normal_valid",
+   "curve_hyperbola",
+   "curve_parabola",
+   "curve_bezier",
+   "curve_offset",
+   "curve_other",
+   "dihedral_valid"
+  ]
+ },
+ "memory": {
+  "tensor_mb": {
+   "train": 283.1,
+   "val": 31.5,
+   "test": 54.0
+  },
+  "measured_val_in_memory_mb": 43.5,
+  "measured_mb_per_graph": 0.0145,
+  "val_first_pass_s": 13.3,
+  "estimated_in_memory_mb": {
+   "train": 392.0,
+   "val": 44.0,
+   "test": 77.0
+  },
+  "note": "process RSS delta while caching normalised, labelled full-width graphs; train+val is what a training run holds"
+ },
+ "checks": {
+  "deterministic_resplit": true,
+  "no_part_overlap": true,
+  "every_eligible_assigned_once": true,
+  "no_excluded_part_in_splits": true,
+  "official_test_preserved": true,
+  "train_val_from_official_train_only": true,
+  "groups_not_split": true,
+  "class_ids_in_range": true,
+  "normalizer_roundtrip_identical": true,
+  "all_graphs_finite_and_labels_consistent": true
+ },
+ "elapsed_s": 325.9
+}

@@ -1,0 +1,26 @@
+{
+ "source": "training split only",
+ "train_fingerprint": "a10ec9e6dc6451130343fc7f4ca4624baf98aac105809ef04fa1d1ca4d009e50",
+ "parts": 27085,
+ "faces_per_part": {
+  "p1": 3.0,
+  "p50": 9.0,
+  "p99": 97.0,
+  "max": 371
+ },
+ "surface_share": {
+  "plane": 0.6068066291695491,
+  "cylinder": 0.24896983186452912,
+  "cone": 0.020064466969450877,
+  "sphere": 0.00927903269467922,
+  "torus": 0.02615022909335178,
+  "bezier": 0.0,
+  "bspline": 0.08872981020843985,
+  "revolution": 0.0,
+  "extrusion": 0.0,
+  "offset": 0.0,
+  "other": 0.0
+ },
+ "z_limit": 6.0,
+ "z_tail_rate": 0.0006961781012823212
+}

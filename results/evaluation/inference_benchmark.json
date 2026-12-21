@@ -1,0 +1,210 @@
+{
+ "model": {
+  "experiment": "D",
+  "label": "Edge-aware GINE",
+  "checkpoint": "checkpoints/gine/best.pt"
+ },
+ "hardware": {
+  "cpu": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "torch_threads": 6,
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "torch": "2.14.1+cu126",
+  "torch_geometric": "2.8.1"
+ },
+ "median_graph": {
+  "part_id": "101087_f4846d38_0",
+  "faces": 9,
+  "directed_edges": 16
+ },
+ "excluded": "visualisation, zip extraction and model loading",
+ "devices": {
+  "cpu": {
+   "graph_forward_median_part": {
+    "median_ms": 0.8897000006982125,
+    "p95_ms": 1.110474995584809,
+    "mean_ms": 0.8722145000865567,
+    "n": 200
+   },
+   "single_part_from_stored_features": {
+    "median_ms": 3.1132500007515773,
+    "p95_ms": 3.744834995814017,
+    "mean_ms": 3.2375339999998687,
+    "n": 100
+   },
+   "single_part_matches_batched": true,
+   "batched_throughput_val_split": {
+    "64": {
+     "graphs_per_s": 21332.939959786363,
+     "faces_per_s": 314299.168948754,
+     "epoch_ms_median": 141.00260000122944
+    },
+    "256": {
+     "graphs_per_s": 24663.156867668295,
+     "faces_per_s": 363363.40522089624,
+     "epoch_ms_median": 121.96330000006128
+    }
+   },
+   "step_to_prediction": {
+    "read_step": {
+     "median_ms": 10.761100002127932,
+     "p95_ms": 25.651140000627493,
+     "mean_ms": 12.76209666733242,
+     "n": 30
+    },
+    "topology": {
+     "median_ms": 1.3343000027816743,
+     "p95_ms": 3.570849998504853,
+     "mean_ms": 1.4542966666340362,
+     "n": 30
+    },
+    "features": {
+     "median_ms": 24.543349998566555,
+     "p95_ms": 307.6040399988415,
+     "mean_ms": 53.59631666651694,
+     "n": 30
+    },
+    "graph_and_normalise": {
+     "median_ms": 2.0790499984286726,
+     "p95_ms": 2.570874999219086,
+     "mean_ms": 2.217009999003494,
+     "n": 30
+    },
+    "model": {
+     "median_ms": 1.0412999981781468,
+     "p95_ms": 1.2268000034964643,
+     "mean_ms": 1.0788833341697075,
+     "n": 30
+    },
+    "total": {
+     "median_ms": 39.94495000006282,
+     "p95_ms": 341.80843500143965,
+     "mean_ms": 71.1086033336566,
+     "n": 30
+    }
+   },
+   "step_predictions_match_stored_features": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  "cuda": {
+   "graph_forward_median_part": {
+    "median_ms": 1.8536499992478639,
+    "p95_ms": 2.293774998543085,
+    "mean_ms": 1.9437289999405039,
+    "n": 200
+   },
+   "single_part_from_stored_features": {
+    "median_ms": 5.051200001616962,
+    "p95_ms": 7.7477499973610975,
+    "mean_ms": 5.453298000284121,
+    "n": 100
+   },
+   "single_part_matches_batched": true,
+   "batched_throughput_val_split": {
+    "64": {
+     "graphs_per_s": 33410.41720598306,
+     "faces_per_s": 492237.187273122,
+     "epoch_ms_median": 90.03180000581779
+    },
+    "256": {
+     "graphs_per_s": 105918.10362438497,
+     "faces_per_s": 1560496.2095484934,
+     "epoch_ms_median": 28.399299997545313
+    },
+    "1024": {
+     "graphs_per_s": 132536.11919012203,
+     "faces_per_s": 1952660.6363526057,
+     "epoch_ms_median": 22.695699997711927
+    }
+   },
+   "step_to_prediction": {
+    "read_step": {
+     "median_ms": 10.73519999772543,
+     "p95_ms": 21.490829997128458,
+     "mean_ms": 11.508646665606648,
+     "n": 30
+    },
+    "topology": {
+     "median_ms": 1.1741999987862073,
+     "p95_ms": 2.8610749966901494,
+     "mean_ms": 1.3042633336832903,
+     "n": 30
+    },
+    "features": {
+     "median_ms": 23.361799994745525,
+     "p95_ms": 290.83105999707186,
+     "mean_ms": 50.5333433332756,
+     "n": 30
+    },
+    "graph_and_normalise": {
+     "median_ms": 2.242300000943942,
+     "p95_ms": 2.504730003420263,
+     "mean_ms": 2.280556666664779,
+     "n": 30
+    },
+    "model": {
+     "median_ms": 2.247449996502837,
+     "p95_ms": 3.570365002087782,
+     "mean_ms": 2.4131100003918013,
+     "n": 30
+    },
+    "total": {
+     "median_ms": 39.53284999806783,
+     "p95_ms": 320.0403050021123,
+     "mean_ms": 68.03991999962211,
+     "n": 30
+    }
+   },
+   "step_predictions_match_stored_features": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  }
+ },
+ "step_sample": {
+  "parts": [
+   "126913_d6a5a50b_0",
+   "127476_cac377dc_0",
+   "128367_1483fb5d_6",
+   "138325_88bb87ea_0",
+   "23567_adc8cb22_3",
+   "23682_efa5429b_1",
+   "41384_5f42c436_2",
+   "44715_16c6008f_1",
+   "51458_54240b70_9",
+   "60287_1b0a1aa8_0"
+  ],
+  "faces": [
+   35,
+   13,
+   23,
+   5,
+   25,
+   4,
+   6,
+   14,
+   10,
+   4
+  ],
+  "repeats": 3,
+  "warmup": "one pass over the sample",
+  "faces_median": 11.5
+ }
+}

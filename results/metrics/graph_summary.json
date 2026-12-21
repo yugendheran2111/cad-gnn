@@ -1,0 +1,349 @@
+{
+  "schema_version": "1.1.0",
+  "schema_fingerprint": "cb94412066442fdc",
+  "graph_format": "1.0",
+  "store": "data/processed/features/features_v1.1.0.sqlite",
+  "dataset_parts": 35680,
+  "attempted": 35680,
+  "full_dataset_complete": true,
+  "status_counts": {
+    "ok": 35680
+  },
+  "totals": {
+    "graphs": 35680,
+    "nodes": 526069,
+    "cad_edges": 1181349,
+    "directed_edges": 2362698
+  },
+  "expected_totals_check": {
+    "graphs": {
+      "expected": 35680,
+      "got": 35680,
+      "match": true
+    },
+    "nodes": {
+      "expected": 526069,
+      "got": 526069,
+      "match": true
+    },
+    "cad_edges": {
+      "expected": 1181349,
+      "got": 1181349,
+      "match": true
+    },
+    "directed_edges": {
+      "expected": 2362698,
+      "got": 2362698,
+      "match": true
+    }
+  },
+  "stage04_consistency": {
+    "faces": true,
+    "shared_edges": true
+  },
+  "directed_edges_equal_2x_cad_edges": true,
+  "graph_size": {
+    "nodes": {
+      "min": 1.0,
+      "mean": 14.7441,
+      "median": 9.0,
+      "p99": 97.0,
+      "max": 421.0,
+      "total": 526069.0
+    },
+    "directed_edges": {
+      "min": 0.0,
+      "mean": 66.2191,
+      "median": 36.0,
+      "p99": 516.0,
+      "max": 2214.0,
+      "total": 2362698.0
+    }
+  },
+  "degree": {
+    "multigraph": {
+      "nodes": 526069,
+      "min": 0,
+      "mean": 4.4912,
+      "median": 4.0,
+      "max": 369
+    },
+    "unique_neighbour": {
+      "nodes": 526069,
+      "min": 0,
+      "mean": 4.4121,
+      "median": 4.0,
+      "max": 369
+    }
+  },
+  "isolated_nodes": 52,
+  "graphs_with_isolated_nodes": 52,
+  "zero_edge_graphs": 49,
+  "disconnected_graphs": 37,
+  "components_distribution": {
+    "1": 35643,
+    "2": 34,
+    "3": 3
+  },
+  "self_loops": 0,
+  "parallel_edges": {
+    "graphs_with_parallel_edges": 6534,
+    "parallel_face_pairs": 17717,
+    "extra_cad_edges_beyond_first": 20815,
+    "max_multiplicity": 45,
+    "adjacent_face_pairs": 1160534
+  },
+  "flags": {
+    "brepcheck_invalid_graphs": 13,
+    "graphs_with_zero_area_faces": 1,
+    "multi_shell_graphs": 37,
+    "masked_node_values": 10,
+    "masked_edge_values": 0
+  },
+  "roundtrip_failures": 0,
+  "presets": [
+    {
+      "preset": "full",
+      "node_dim": 28,
+      "edge_dim": 21,
+      "edge_mode": "attributes",
+      "node_groups": [
+        "surface_type",
+        "face_area",
+        "face_scale",
+        "face_pose",
+        "face_topology"
+      ],
+      "edge_groups": [
+        "curve_type",
+        "edge_dihedral",
+        "edge_scale",
+        "edge_topology"
+      ]
+    },
+    {
+      "preset": "face_only",
+      "node_dim": 23,
+      "edge_dim": 0,
+      "edge_mode": "none",
+      "node_groups": [
+        "surface_type",
+        "face_area",
+        "face_scale",
+        "face_pose"
+      ],
+      "edge_groups": []
+    },
+    {
+      "preset": "geometry_only",
+      "node_dim": 16,
+      "edge_dim": 19,
+      "edge_mode": "attributes",
+      "node_groups": [
+        "surface_type",
+        "face_area",
+        "face_scale"
+      ],
+      "edge_groups": [
+        "curve_type",
+        "edge_dihedral",
+        "edge_scale"
+      ]
+    },
+    {
+      "preset": "without_coordinates",
+      "node_dim": 21,
+      "edge_dim": 21,
+      "edge_mode": "attributes",
+      "node_groups": [
+        "surface_type",
+        "face_area",
+        "face_scale",
+        "face_topology"
+      ],
+      "edge_groups": [
+        "curve_type",
+        "edge_dihedral",
+        "edge_scale",
+        "edge_topology"
+      ]
+    },
+    {
+      "preset": "without_edge_attributes",
+      "node_dim": 28,
+      "edge_dim": 0,
+      "edge_mode": "adjacency",
+      "node_groups": [
+        "surface_type",
+        "face_area",
+        "face_scale",
+        "face_pose",
+        "face_topology"
+      ],
+      "edge_groups": []
+    },
+    {
+      "preset": "face_only_adjacency",
+      "node_dim": 23,
+      "edge_dim": 0,
+      "edge_mode": "adjacency",
+      "node_groups": [
+        "surface_type",
+        "face_area",
+        "face_scale",
+        "face_pose"
+      ],
+      "edge_groups": []
+    },
+    {
+      "preset": "face_only_edge_aware",
+      "node_dim": 23,
+      "edge_dim": 21,
+      "edge_mode": "attributes",
+      "node_groups": [
+        "surface_type",
+        "face_area",
+        "face_scale",
+        "face_pose"
+      ],
+      "edge_groups": [
+        "curve_type",
+        "edge_dihedral",
+        "edge_scale",
+        "edge_topology"
+      ]
+    }
+  ],
+  "per_graph_seconds": {
+    "t_load": {
+      "min": 0.000942,
+      "mean": 0.0016,
+      "median": 0.001565,
+      "p99": 0.0029,
+      "max": 0.045084,
+      "total": 57.616288
+    },
+    "t_build": {
+      "min": 0.000839,
+      "mean": 0.0015,
+      "median": 0.001439,
+      "p99": 0.0022,
+      "max": 0.040759,
+      "total": 52.273236999999995
+    },
+    "t_validate": {
+      "min": 0.002563,
+      "mean": 0.0046,
+      "median": 0.004523,
+      "p99": 0.007,
+      "max": 0.050015,
+      "total": 162.44863900000001
+    }
+  },
+  "storage": {
+    "strategy": "lazy construction from the Stage 04 SQLite feature store; no separate graph cache",
+    "feature_store_bytes": 224907264,
+    "extra_graph_cache_bytes": 0
+  },
+  "runs": [
+    {
+      "started": 1797111313.5174289,
+      "args": "{\"all\": false, \"limit\": 10, \"part_id\": null, \"seed\": null, \"no_largest\": false, \"workers\": 1, \"chunk\": 250, \"resume\": false, \"store\": null, \"db\": \"results/metrics/graph_validation.sqlite\", \"benchmark\": 0, \"smoke_test\": false, \"export_only\": false, \"no_export\": false}",
+      "attempted": 13,
+      "elapsed": 0.6200728999974672
+    },
+    {
+      "started": 1797111329.298336,
+      "args": "{\"all\": false, \"limit\": 100, \"part_id\": null, \"seed\": null, \"no_largest\": true, \"workers\": 4, \"chunk\": 250, \"resume\": true, \"store\": null, \"db\": \"results/metrics/graph_validation.sqlite\", \"benchmark\": 0, \"smoke_test\": false, \"export_only\": false, \"no_export\": true}",
+      "attempted": 90,
+      "elapsed": 9.662697699997807
+    },
+    {
+      "started": 1797111362.8660398,
+      "args": "{\"all\": true, \"limit\": null, \"part_id\": null, \"seed\": null, \"no_largest\": false, \"workers\": 4, \"chunk\": 250, \"resume\": true, \"store\": null, \"db\": \"results/metrics/graph_validation.sqlite\", \"benchmark\": 2000, \"smoke_test\": true, \"export_only\": false, \"no_export\": false}",
+      "attempted": 35577,
+      "elapsed": 82.84595779999654
+    }
+  ],
+  "loading_throughput": {
+    "graphs": 2000,
+    "indexed_access": {
+      "graphs_per_s": 455.0,
+      "nodes": 30951,
+      "seconds": 4.396
+    },
+    "indexed_access_face_only": {
+      "graphs_per_s": 428.6
+    },
+    "dataloader_workers_0": {
+      "graphs_per_s": 435.4,
+      "seconds_incl_worker_start": 4.593
+    },
+    "dataloader_workers_2": {
+      "graphs_per_s": 96.4,
+      "seconds_incl_worker_start": 20.746
+    },
+    "dataloader_workers_4": {
+      "graphs_per_s": 53.9,
+      "seconds_incl_worker_start": 37.073
+    },
+    "in_memory_dataloader_epoch_1": {
+      "graphs_per_s": 442.5
+    },
+    "in_memory_dataloader_epoch_2": {
+      "graphs_per_s": 5542.5
+    }
+  },
+  "in_memory_full_dataset": {
+    "graphs": 35680,
+    "first_pass_s": 80.1,
+    "first_pass_graphs_per_s": 445.6,
+    "cached_pass_s": 3.21,
+    "cached_pass_graphs_per_s": 11117.7,
+    "rss_increase_mb": 654.6
+  },
+  "gpu_smoke_test": {
+    "part_ids": [
+      "138700_ab763a46_205",
+      "114115_c8d87d22_4",
+      "28460_6e893e21_0",
+      "24676_0fd4cd03_0",
+      "23682_efa5429b_3",
+      "144306_9718737a_0",
+      "137008_280092b2_3",
+      "134701_673c9053_1",
+      "51603_034939eb_13",
+      "115633_19214a15_2",
+      "115603_50901239_56",
+      "135810_3d5e24a5_26",
+      "23476_705b76d1_4",
+      "24167_5d34f1dd_5",
+      "78080_55c571b7_0",
+      "115018_630111f5_17"
+    ],
+    "cuda_available": true,
+    "result": {
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce GTX 1650",
+      "graphs": 16,
+      "nodes": 248,
+      "directed_edges": 1214,
+      "node_dim": 28,
+      "edge_dim": 21,
+      "node_out_shape": [
+        248,
+        1
+      ],
+      "graph_out_shape": [
+        16,
+        1
+      ],
+      "loss": 1.5338141918182373,
+      "all_grads_present": true,
+      "all_grads_finite": true,
+      "params": 21377,
+      "forward_backward_s": 0.2024,
+      "peak_memory_mb": 17.99
+    }
+  }
+}

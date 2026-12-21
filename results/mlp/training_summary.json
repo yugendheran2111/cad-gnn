@@ -1,0 +1,182 @@
+{
+ "stage": "08",
+ "model": "FaceMLP",
+ "parameters": 28360,
+ "architecture": {
+  "in_dim": 23,
+  "num_classes": 8,
+  "hidden_dims": [
+   128,
+   128,
+   64
+  ],
+  "dropout": 0.2,
+  "preset": "face_only",
+  "name": "FaceMLP"
+ },
+ "preset": "face_only",
+ "input_features": [
+  "surf_plane",
+  "surf_cylinder",
+  "surf_cone",
+  "surf_sphere",
+  "surf_torus",
+  "surf_bezier",
+  "surf_bspline",
+  "surf_revolution",
+  "surf_extrusion",
+  "surf_offset",
+  "surf_other",
+  "area_fraction",
+  "area_over_diag2",
+  "curv_min_scaled",
+  "curv_max_scaled",
+  "curvature_valid",
+  "centroid_x",
+  "centroid_y",
+  "centroid_z",
+  "normal_x",
+  "normal_y",
+  "normal_z",
+  "normal_valid"
+ ],
+ "class_names": [
+  "ExtrudeSide",
+  "ExtrudeEnd",
+  "CutSide",
+  "CutEnd",
+  "Fillet",
+  "Chamfer",
+  "RevolveSide",
+  "RevolveEnd"
+ ],
+ "data": {
+  "train": {
+   "parts": 27085,
+   "faces": 398964
+  },
+  "val": {
+   "parts": 3008,
+   "faces": 44317
+  }
+ },
+ "data_checks": {
+  "train_class_counts_match_stage07": true,
+  "train_membership_matches_manifest": true,
+  "val_class_counts_match_stage07": true,
+  "val_membership_matches_manifest": true
+ },
+ "sanity_checks": {
+  "input_dim": 23,
+  "input_dim_matches_preset": true,
+  "class_index_range": [
+   0,
+   7
+  ],
+  "class_indices_valid": true,
+  "class_weight_order_matches_names": true,
+  "class_weight_counts_match_train": true,
+  "logits_finite": true,
+  "gradients_finite": true,
+  "optimizer_updates_all_parameters": true,
+  "train_mode_stochastic": true,
+  "eval_mode_deterministic": true,
+  "checkpoint_reload_identical_logits": true,
+  "overfit_subset": {
+   "parts": 64,
+   "faces": 1029,
+   "steps": 1500,
+   "dropout": 0.0,
+   "train_accuracy": 0.9863945841789246,
+   "max_achievable_accuracy": 1.0,
+   "final_loss": 0.03972671926021576
+  },
+  "overfit_passed": true,
+  "all_passed": true
+ },
+ "majority_baseline": {
+  "majority_class": "ExtrudeSide",
+  "determined_from": "training labels",
+  "val_accuracy": 0.5096689757880722,
+  "val_macro_f1": 0.08440078321176611,
+  "val_weighted_f1": 0.34413168588201565,
+  "val_balanced_accuracy": 0.125
+ },
+ "batch_size": 4096,
+ "batch_size_reason": "default >25 % slower than 4096",
+ "batch_benchmark": [
+  {
+   "batch_size": 1024,
+   "steps_per_epoch": 390,
+   "epoch_s_median": 1.394060949998675,
+   "faces_per_s": 286188.3477909479,
+   "gpu_peak_mb": 110.7216796875,
+   "val_macro_f1_after_3_epochs": 0.4241961592226247
+  },
+  {
+   "batch_size": 2048,
+   "steps_per_epoch": 195,
+   "epoch_s_median": 0.6698014499961573,
+   "faces_per_s": 595645.1721660036,
+   "gpu_peak_mb": 110.7216796875,
+   "val_macro_f1_after_3_epochs": 0.41907256947651345
+  },
+  {
+   "batch_size": 4096,
+   "steps_per_epoch": 98,
+   "epoch_s_median": 0.3503991000034148,
+   "faces_per_s": 1138598.8148831201,
+   "gpu_peak_mb": 110.7216796875,
+   "val_macro_f1_after_3_epochs": 0.3870915481540367
+  }
+ ],
+ "epochs_run": 100,
+ "max_epochs": 100,
+ "stopped_early": false,
+ "best_epoch": 95,
+ "best_validation": {
+  "loss": 0.9582962560225154,
+  "accuracy": 0.6353092492722883,
+  "macro_f1": 0.4946041492109504,
+  "weighted_f1": 0.6411182345820019,
+  "macro_precision": 0.4763357469828795,
+  "macro_recall": 0.5276212957587512,
+  "balanced_accuracy": 0.5276212957587512
+ },
+ "best_epoch_training": {
+  "train_loss_dropout_on": 0.9547989975960188,
+  "train_loss_eval_mode": 0.8937977676156961,
+  "train_accuracy": 0.6557734532439017,
+  "train_macro_f1": 0.5188034212972272
+ },
+ "final_lr": 0.00025,
+ "lr_reductions": 2,
+ "timing": {
+  "training_epochs_total_s": 36.7,
+  "training_wall_s_this_process": 0.0,
+  "epochs_run_this_process": 0,
+  "mean_epoch_s": 0.36686328099982346,
+  "train_faces_per_s": 1206755.2596512511,
+  "total_optimizer_steps": 9800,
+  "script_wall_s": 16.8
+ },
+ "gpu": {
+  "name": "NVIDIA GeForce GTX 1650",
+  "peak_allocated_mb": 132.72265625,
+  "max_reserved_mb": 134.0
+ },
+ "checkpoints": {
+  "best": "checkpoints/mlp/best.pt",
+  "last": "checkpoints/mlp/last.pt"
+ },
+ "test_split": {
+  "loaded": false,
+  "allow_test": false,
+  "guarded_test_requests": 0
+ },
+ "versions": {
+  "python": "3.11.9",
+  "torch": "2.14.1+cu126",
+  "torch_geometric": "2.8.1"
+ }
+}

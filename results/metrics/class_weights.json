@@ -1,0 +1,60 @@
+{
+ "source": "training split face counts only",
+ "recommended": "inverse_sqrt",
+ "normalisation": "mean over classes present in training = 1",
+ "class_names": [
+  "ExtrudeSide",
+  "ExtrudeEnd",
+  "CutSide",
+  "CutEnd",
+  "Fillet",
+  "Chamfer",
+  "RevolveSide",
+  "RevolveEnd"
+ ],
+ "train_face_counts": [
+  203517,
+  63219,
+  51252,
+  9193,
+  39607,
+  11704,
+  20152,
+  320
+ ],
+ "missing_classes": [],
+ "weights": {
+  "uniform": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "inverse": [
+   0.011445818544052001,
+   0.03684681270867668,
+   0.045450297600675704,
+   0.2533904767355413,
+   0.05881330705758657,
+   0.19902756772298627,
+   0.11559243016225838,
+   7.279433289468223
+  ],
+  "inverse_sqrt": [
+   0.1804825736894057,
+   0.32382607099978455,
+   0.3596501226610545,
+   0.8491941455706686,
+   0.4091189982680471,
+   0.7526073666169023,
+   0.5735569468459882,
+   4.551563775348149
+  ]
+ },
+ "train_split_fingerprint": "a10ec9e6dc6451130343fc7f4ca4624baf98aac105809ef04fa1d1ca4d009e50",
+ "num_train_parts": 27085
+}

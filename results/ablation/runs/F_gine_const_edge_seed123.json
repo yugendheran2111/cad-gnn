@@ -1,0 +1,292 @@
+{
+ "run": "F_gine_const_edge_seed123",
+ "experiment": "F",
+ "slug": "gine_const_edge",
+ "label": "Constant-edge GINE",
+ "seed": 123,
+ "model_name": "FaceGINE",
+ "preset": "face_only_edge_aware",
+ "edge_input": "zeros",
+ "architecture": {
+  "node_dim": 23,
+  "edge_dim": 21,
+  "num_classes": 8,
+  "hidden_dim": 64,
+  "num_layers": 3,
+  "dropout": 0.2,
+  "preset": "face_only_edge_aware",
+  "name": "FaceGINE"
+ },
+ "node_dim": 23,
+ "edge_dim": 21,
+ "parameters_total": 35787,
+ "parameters_active": 31755,
+ "batch": "256 graphs",
+ "reused_existing_checkpoint": false,
+ "reproduces_stored_validation_confusion": null,
+ "checkpoint": "checkpoints/ablation/F_gine_const_edge_seed123/best.pt",
+ "checkpoint_sha256": "a03b7dd262621cc86c5c87c7ea5e11cdeb508ff56d21b3d532a318e2d574c1c4",
+ "best_epoch": 26,
+ "epochs_run": 41,
+ "stopped_early": true,
+ "lr_reductions": [
+  25,
+  33,
+  39
+ ],
+ "train_time_s": 64.32988819999446,
+ "train_pass_s": 52.75353309998172,
+ "gpu_peak_mb": 359.3564453125,
+ "val_loss": 0.659676433597474,
+ "validation": {
+  "faces": 44317,
+  "accuracy": 0.7586704876232597,
+  "macro_f1": 0.6654628888499168,
+  "macro_f1_supported": 0.6654628888499168,
+  "weighted_f1": 0.7613849499204376,
+  "balanced_accuracy": 0.7289715557688723,
+  "macro_precision": 0.6311659148545736,
+  "macro_recall": 0.7289715557688723,
+  "absent_classes": [],
+  "classes_never_predicted": [],
+  "per_class": [
+   {
+    "class_id": 0,
+    "class_name": "ExtrudeSide",
+    "precision": 0.8450683875939126,
+    "recall": 0.776862797184221,
+    "f1": 0.8095314986966852,
+    "support": 22587,
+    "predicted": 20764
+   },
+   {
+    "class_id": 1,
+    "class_name": "ExtrudeEnd",
+    "precision": 0.7403068340306834,
+    "recall": 0.7558023636622526,
+    "f1": 0.7479743535545692,
+    "support": 7023,
+    "predicted": 7170
+   },
+   {
+    "class_id": 2,
+    "class_name": "CutSide",
+    "precision": 0.5727229375298045,
+    "recall": 0.6325491573033708,
+    "f1": 0.6011512471844498,
+    "support": 5696,
+    "predicted": 6291
+   },
+   {
+    "class_id": 3,
+    "class_name": "CutEnd",
+    "precision": 0.555921052631579,
+    "recall": 0.6627450980392157,
+    "f1": 0.6046511627906976,
+    "support": 1020,
+    "predicted": 1216
+   },
+   {
+    "class_id": 4,
+    "class_name": "Fillet",
+    "precision": 0.8001251825578969,
+    "recall": 0.8704039945528824,
+    "f1": 0.8337862811175127,
+    "support": 4406,
+    "predicted": 4793
+   },
+   {
+    "class_id": 5,
+    "class_name": "Chamfer",
+    "precision": 0.6484620213433773,
+    "recall": 0.7946153846153846,
+    "f1": 0.7141375734531628,
+    "support": 1300,
+    "predicted": 1593
+   },
+   {
+    "class_id": 6,
+    "class_name": "RevolveSide",
+    "precision": 0.6688991209711176,
+    "recall": 0.7102222222222222,
+    "f1": 0.6889415822375511,
+    "support": 2250,
+    "predicted": 2389
+   },
+   {
+    "class_id": 7,
+    "class_name": "RevolveEnd",
+    "precision": 0.21782178217821782,
+    "recall": 0.6285714285714286,
+    "f1": 0.32352941176470584,
+    "support": 35,
+    "predicted": 101
+   }
+  ],
+  "confusion_matrix": [
+   [
+    17547,
+    1178,
+    2338,
+    46,
+    775,
+    352,
+    331,
+    20
+   ],
+   [
+    929,
+    5308,
+    85,
+    379,
+    6,
+    60,
+    234,
+    22
+   ],
+   [
+    1497,
+    227,
+    3603,
+    67,
+    92,
+    72,
+    121,
+    17
+   ],
+   [
+    63,
+    185,
+    65,
+    676,
+    0,
+    4,
+    23,
+    4
+   ],
+   [
+    402,
+    1,
+    100,
+    0,
+    3835,
+    12,
+    56,
+    0
+   ],
+   [
+    158,
+    32,
+    42,
+    13,
+    0,
+    1033,
+    22,
+    0
+   ],
+   [
+    163,
+    235,
+    58,
+    35,
+    85,
+    60,
+    1598,
+    16
+   ],
+   [
+    5,
+    4,
+    0,
+    0,
+    0,
+    0,
+    4,
+    22
+   ]
+  ],
+  "confusion_matrix_row_normalized": [
+   [
+    0.776863,
+    0.052154,
+    0.103511,
+    0.002037,
+    0.034312,
+    0.015584,
+    0.014654,
+    0.000885
+   ],
+   [
+    0.13228,
+    0.755802,
+    0.012103,
+    0.053966,
+    0.000854,
+    0.008543,
+    0.033319,
+    0.003133
+   ],
+   [
+    0.262816,
+    0.039853,
+    0.632549,
+    0.011763,
+    0.016152,
+    0.01264,
+    0.021243,
+    0.002985
+   ],
+   [
+    0.061765,
+    0.181373,
+    0.063725,
+    0.662745,
+    0.0,
+    0.003922,
+    0.022549,
+    0.003922
+   ],
+   [
+    0.091239,
+    0.000227,
+    0.022696,
+    0.0,
+    0.870404,
+    0.002724,
+    0.01271,
+    0.0
+   ],
+   [
+    0.121538,
+    0.024615,
+    0.032308,
+    0.01,
+    0.0,
+    0.794615,
+    0.016923,
+    0.0
+   ],
+   [
+    0.072444,
+    0.104444,
+    0.025778,
+    0.015556,
+    0.037778,
+    0.026667,
+    0.710222,
+    0.007111
+   ],
+   [
+    0.142857,
+    0.114286,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.114286,
+    0.628571
+   ]
+  ]
+ },
+ "best_epoch_train_loss_eval_mode": 0.5953999609021191
+}

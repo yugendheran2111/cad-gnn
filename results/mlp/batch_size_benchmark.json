@@ -1,0 +1,30 @@
+{
+ "results": [
+  {
+   "batch_size": 1024,
+   "steps_per_epoch": 390,
+   "epoch_s_median": 1.394060949998675,
+   "faces_per_s": 286188.3477909479,
+   "gpu_peak_mb": 110.7216796875,
+   "val_macro_f1_after_3_epochs": 0.4241961592226247
+  },
+  {
+   "batch_size": 2048,
+   "steps_per_epoch": 195,
+   "epoch_s_median": 0.6698014499961573,
+   "faces_per_s": 595645.1721660036,
+   "gpu_peak_mb": 110.7216796875,
+   "val_macro_f1_after_3_epochs": 0.41907256947651345
+  },
+  {
+   "batch_size": 4096,
+   "steps_per_epoch": 98,
+   "epoch_s_median": 0.3503991000034148,
+   "faces_per_s": 1138598.8148831201,
+   "gpu_peak_mb": 110.7216796875,
+   "val_macro_f1_after_3_epochs": 0.3870915481540367
+  }
+ ],
+ "chosen": 4096,
+ "reason": "default >25 % slower than 4096"
+}

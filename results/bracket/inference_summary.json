@@ -1,0 +1,362 @@
+{
+ "file": "assets/cad_models/mounting_bracket.step",
+ "model": "FaceGINE seed 42 (fc84634c)",
+ "checkpoint_sha256": "fc84634ce59304baa41880579df73ccecc9bf022d0b0315ee45c7a5b01a9577d",
+ "device": "cpu",
+ "pipeline": "process_step -> run_predictions (identical to external files in the viewer); no labels, history or operation log given to the model",
+ "faces": 61,
+ "shared_cad_edges": 145,
+ "directed_graph_edges": 290,
+ "cad_edges_total": 159,
+ "isolated_faces": 0,
+ "parallel_edge_pairs": 0,
+ "surface_type_distribution": {
+  "plane": 26,
+  "cylinder": 24,
+  "cone": 11
+ },
+ "predicted_operation_distribution": {
+  "ExtrudeSide": 6,
+  "ExtrudeEnd": 3,
+  "CutSide": 17,
+  "CutEnd": 5,
+  "Fillet": 13,
+  "Chamfer": 17,
+  "RevolveSide": 0,
+  "RevolveEnd": 0
+ },
+ "top_score": {
+  "mean": 0.7877,
+  "min": 0.3869,
+  "median": 0.8503,
+  "below_0.60": 17,
+  "at_least_0.90": 26
+ },
+ "least_confident_faces": [
+  {
+   "face": 25,
+   "predicted": "CutSide",
+   "score": 0.3869,
+   "intent_group": "plate/base stock face",
+   "top3": [
+    [
+     "CutSide",
+     0.3869
+    ],
+    [
+     "ExtrudeSide",
+     0.3751
+    ],
+    [
+     "CutEnd",
+     0.127
+    ]
+   ]
+  },
+  {
+   "face": 6,
+   "predicted": "CutSide",
+   "score": 0.3953,
+   "intent_group": "plate/base stock face",
+   "top3": [
+    [
+     "CutSide",
+     0.3953
+    ],
+    [
+     "ExtrudeSide",
+     0.3719
+    ],
+    [
+     "CutEnd",
+     0.1256
+    ]
+   ]
+  },
+  {
+   "face": 5,
+   "predicted": "Chamfer",
+   "score": 0.4419,
+   "intent_group": "gusset sloped face",
+   "top3": [
+    [
+     "Chamfer",
+     0.4419
+    ],
+    [
+     "ExtrudeSide",
+     0.4198
+    ],
+    [
+     "CutSide",
+     0.0702
+    ]
+   ]
+  },
+  {
+   "face": 2,
+   "predicted": "CutEnd",
+   "score": 0.4463,
+   "intent_group": "gusset side face",
+   "top3": [
+    [
+     "CutEnd",
+     0.4463
+    ],
+    [
+     "ExtrudeEnd",
+     0.3566
+    ],
+    [
+     "CutSide",
+     0.1164
+    ]
+   ]
+  },
+  {
+   "face": 0,
+   "predicted": "ExtrudeEnd",
+   "score": 0.4546,
+   "intent_group": "plate/base stock face",
+   "top3": [
+    [
+     "ExtrudeEnd",
+     0.4546
+    ],
+    [
+     "ExtrudeSide",
+     0.2512
+    ],
+    [
+     "CutEnd",
+     0.14
+    ]
+   ]
+  }
+ ],
+ "ood_warnings": [],
+ "deterministic_over_repeats": true,
+ "timings_ms_median": {
+  "step_import": 58.435,
+  "topology_and_features": 147.091,
+  "tessellation": 43.459,
+  "graph_construction": 2.825,
+  "model_forward": 1.518,
+  "inference_total": 211.438
+ },
+ "timing_method": "CPU warm: 1 warm-up + 5 timed passes, median",
+ "hardware": {
+  "cpu": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "python": "3.11.9"
+ },
+ "construction_intent_comparison": {
+  "method": "Heuristic geometric grouping of the re-imported faces (surface type, radius, axis, position vs. the known parameters). Qualitative only: not verified labels, so no accuracy is reported.",
+  "groups": {
+   "base corner fillet": {
+    "faces": [
+     41,
+     43,
+     45,
+     47
+    ],
+    "predicted": {
+     "Fillet": 4
+    },
+    "mean_top_score": 0.8714
+   },
+   "base edge chamfer": {
+    "faces": [
+     8,
+     10,
+     12,
+     14,
+     16,
+     18,
+     20,
+     22,
+     24
+    ],
+    "predicted": {
+     "Chamfer": 9
+    },
+    "mean_top_score": 0.998
+   },
+   "base hole wall": {
+    "faces": [
+     37,
+     50,
+     51,
+     52
+    ],
+    "predicted": {
+     "CutSide": 4
+    },
+    "mean_top_score": 0.7491
+   },
+   "bend fillet": {
+    "faces": [
+     4,
+     11,
+     23
+    ],
+    "predicted": {
+     "Fillet": 3
+    },
+    "mean_top_score": 0.5842
+   },
+   "central opening wall": {
+    "faces": [
+     59
+    ],
+    "predicted": {
+     "CutSide": 1
+    },
+    "mean_top_score": 0.5529
+   },
+   "gusset ridge fillet": {
+    "faces": [
+     3,
+     7,
+     15,
+     19
+    ],
+    "predicted": {
+     "Fillet": 4
+    },
+    "mean_top_score": 0.9988
+   },
+   "gusset side face": {
+    "faces": [
+     2,
+     9,
+     13,
+     21
+    ],
+    "predicted": {
+     "CutEnd": 4
+    },
+    "mean_top_score": 0.4595
+   },
+   "gusset sloped face": {
+    "faces": [
+     5,
+     17
+    ],
+    "predicted": {
+     "Chamfer": 1,
+     "ExtrudeSide": 1
+    },
+    "mean_top_score": 0.4519
+   },
+   "hole chamfer": {
+    "faces": [
+     1,
+     34,
+     35,
+     36,
+     54,
+     56
+    ],
+    "predicted": {
+     "Chamfer": 6
+    },
+    "mean_top_score": 0.9921
+   },
+   "opening chamfer": {
+    "faces": [
+     57
+    ],
+    "predicted": {
+     "Chamfer": 1
+    },
+    "mean_top_score": 0.9762
+   },
+   "plate corner fillet": {
+    "faces": [
+     40,
+     48
+    ],
+    "predicted": {
+     "Fillet": 2
+    },
+    "mean_top_score": 0.8402
+   },
+   "plate front face": {
+    "faces": [
+     38
+    ],
+    "predicted": {
+     "ExtrudeSide": 1
+    },
+    "mean_top_score": 0.6227
+   },
+   "plate hole wall": {
+    "faces": [
+     58,
+     60
+    ],
+    "predicted": {
+     "CutSide": 2
+    },
+    "mean_top_score": 0.6676
+   },
+   "plate/base stock face": {
+    "faces": [
+     0,
+     6,
+     25,
+     39,
+     42,
+     44,
+     46,
+     53,
+     55
+    ],
+    "predicted": {
+     "ExtrudeSide": 4,
+     "ExtrudeEnd": 3,
+     "CutSide": 2
+    },
+    "mean_top_score": 0.6608
+   },
+   "pocket corner fillet": {
+    "faces": [
+     27,
+     28,
+     31,
+     32
+    ],
+    "predicted": {
+     "CutSide": 4
+    },
+    "mean_top_score": 0.5771
+   },
+   "pocket floor": {
+    "faces": [
+     49
+    ],
+    "predicted": {
+     "CutEnd": 1
+    },
+    "mean_top_score": 0.9561
+   },
+   "pocket wall": {
+    "faces": [
+     26,
+     29,
+     30,
+     33
+    ],
+    "predicted": {
+     "CutSide": 4
+    },
+    "mean_top_score": 0.9404
+   }
+  }
+ },
+ "face_level_provenance": "Not established. The modelling history (primitives, Boolean fuses/cuts, propagated chamfers) has no defined mapping to the Fusion 360 Gallery label convention, so bracket accuracy is not reported.",
+ "notes": [
+  "Operations are inferred from the final geometry only; they may differ from the modelling history actually used in CAD.",
+  "Scores are uncalibrated softmax outputs of the model, not probabilities that a prediction is correct."
+ ]
+}

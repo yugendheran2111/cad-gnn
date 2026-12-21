@@ -1,0 +1,204 @@
+{
+  "dataset": "fusion360_gallery_segmentation",
+  "version": "s2.0.1",
+  "source_url": "https://fusion-360-gallery-dataset.s3.us-west-2.amazonaws.com/segmentation/s2.0.1/s2.0.1.zip",
+  "documentation": "https://github.com/AutodeskAILab/Fusion360GalleryDataset/blob/master/docs/segmentation.md",
+  "license": "Fusion 360 Gallery Dataset License: non-commercial research only",
+  "archive": {
+    "path": "data/raw/downloads/s2.0.1.zip",
+    "size_bytes": 3326258457,
+    "uncompressed_bytes": 16725725195,
+    "num_files": 356803
+  },
+  "annotation_source_used": "archive data/raw/downloads/s2.0.1.zip (ETag-verified)",
+  "extracted_root": "data/raw/s2.0.1",
+  "extraction_marker_present": true,
+  "extraction": {
+    "complete": true,
+    "files_expected": 356803,
+    "files_present": 356803,
+    "files_missing": 0,
+    "files_size_mismatch": 0,
+    "per_directory": {
+      ".": {
+        "expected": 3,
+        "present": 3,
+        "missing": 0,
+        "size_mismatch": 0
+      },
+      "breps/seg": {
+        "expected": 35680,
+        "present": 35680,
+        "missing": 0,
+        "size_mismatch": 0
+      },
+      "breps/smt": {
+        "expected": 35680,
+        "present": 35680,
+        "missing": 0,
+        "size_mismatch": 0
+      },
+      "breps/step": {
+        "expected": 35680,
+        "present": 35680,
+        "missing": 0,
+        "size_mismatch": 0
+      },
+      "meshes": {
+        "expected": 107040,
+        "present": 107040,
+        "missing": 0,
+        "size_mismatch": 0
+      },
+      "point_clouds": {
+        "expected": 107040,
+        "present": 107040,
+        "missing": 0,
+        "size_mismatch": 0
+      },
+      "timeline_info": {
+        "expected": 35680,
+        "present": 35680,
+        "missing": 0,
+        "size_mismatch": 0
+      }
+    }
+  },
+  "directory_structure": {
+    ".": {
+      ".docx": 1,
+      ".json": 2
+    },
+    "breps/seg": {
+      ".seg": 35680
+    },
+    "breps/smt": {
+      ".smt": 35680
+    },
+    "breps/step": {
+      ".stp": 35680
+    },
+    "meshes": {
+      ".fidx": 35680,
+      ".obj": 35680,
+      ".seg": 35680
+    },
+    "point_clouds": {
+      ".fidx": 35680,
+      ".seg": 35680,
+      ".xyz": 35680
+    },
+    "timeline_info": {
+      ".json": 35680
+    }
+  },
+  "file_extensions": {
+    ".stp": "B-Rep solid, STEP (OpenCascade input; coordinates scaled x10 vs meshes)",
+    ".smt": "B-Rep solid, Autodesk Shape Manager text (Fusion 360 API)",
+    ".seg": "Labels: breps/seg = per B-Rep face; meshes = per triangle; point_clouds = per point",
+    ".obj": "Triangle mesh (watertight, manifold), normalised to [-1, 1]",
+    ".fidx": "Per-triangle (meshes) / per-point (point_clouds) B-Rep face index",
+    ".xyz": "Point cloud: x y z nx ny nz, 2048 points",
+    ".json": "segment_names.json (classes), train_test.json (split), timeline_info/<id>.json (per-face feature provenance)",
+    ".docx": "Fusion 360 Gallery Dataset Public License (archive root)"
+  },
+  "annotation_format": "breps/seg/<id>.seg: ASCII, one integer class index per B-Rep face, one per line; order = Fusion face order",
+  "class_mapping": {
+    "0": "ExtrudeSide",
+    "1": "ExtrudeEnd",
+    "2": "CutSide",
+    "3": "CutEnd",
+    "4": "Fillet",
+    "5": "Chamfer",
+    "6": "RevolveSide",
+    "7": "RevolveEnd"
+  },
+  "class_mapping_source": "s2.0.1/segment_names.json (official)",
+  "full_dataset": {
+    "num_parts_discovered": 35680,
+    "num_step_files": 35680,
+    "num_brep_seg_files": 35680,
+    "num_smt_files": 35680,
+    "num_timeline_files": 35680,
+    "num_mesh_obj_files": 35680,
+    "num_mesh_fidx_files": 35680,
+    "num_valid_parts": 35680,
+    "num_parts_with_issues": 0,
+    "issue_counts": {},
+    "parts_with_issues": {},
+    "total_labelled_faces": 526069,
+    "faces_per_part": {
+      "min": 1,
+      "max": 421,
+      "mean": 14.744,
+      "median": 9.0,
+      "std": 18.896,
+      "p95": 44.0,
+      "p99": 97.0
+    },
+    "class_face_counts": {
+      "ExtrudeSide": 266947,
+      "ExtrudeEnd": 82937,
+      "CutSide": 67554,
+      "CutEnd": 12315,
+      "Fillet": 52749,
+      "Chamfer": 15478,
+      "RevolveSide": 27654,
+      "RevolveEnd": 435
+    }
+  },
+  "official_splits": {
+    "train": {
+      "listed": 30314,
+      "unique": 30314,
+      "valid_parts": 30314,
+      "labelled_faces": 448999
+    },
+    "test": {
+      "listed": 5366,
+      "unique": 5366,
+      "valid_parts": 5366,
+      "labelled_faces": 77070
+    },
+    "overlap_train_test": 0,
+    "validation_split": "none: carve from train by part in Stage 07"
+  },
+  "sample_only": {
+    "note": "Statistics below cover only the deterministic sample, not the dataset.",
+    "seed": 42,
+    "num_samples": 10,
+    "part_ids": [
+      "138700_ab763a46_205",
+      "114115_c8d87d22_4",
+      "28460_6e893e21_0",
+      "24676_0fd4cd03_0",
+      "23682_efa5429b_3",
+      "144306_9718737a_0",
+      "137008_280092b2_3",
+      "134701_673c9053_1",
+      "51603_034939eb_13",
+      "115633_19214a15_2"
+    ],
+    "step_face_count_matches": 10,
+    "color_consistent_with_order": 10,
+    "color_ambiguous_faces": 0,
+    "load_errors": 0
+  },
+  "largest_parts_check": {
+    "note": "Non-random extra check of the largest parts (colour indices >= 256).",
+    "part_ids": [
+      "30435_c97330d2_6",
+      "130679_7a357a9c_10",
+      "51336_33ff2eba_1"
+    ],
+    "face_counts": [
+      421,
+      371,
+      364
+    ],
+    "step_face_count_matches": 3,
+    "color_consistent_with_order": 3,
+    "color_ambiguous_faces": 8
+  },
+  "runtime_seconds": 25.6
+}

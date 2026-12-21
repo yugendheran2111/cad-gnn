@@ -1,0 +1,9 @@
+true\pred,ExtrudeSide,ExtrudeEnd,CutSide,CutEnd,Fillet,Chamfer,RevolveSide,RevolveEnd
+ExtrudeSide,14175,2765,2933,771,1037,388,518,0
+ExtrudeEnd,1375,4876,216,417,7,8,124,0
+CutSide,1787,150,2918,373,135,208,125,0
+CutEnd,228,180,190,360,0,10,52,0
+Fillet,280,0,160,0,3922,5,39,0
+Chamfer,240,9,111,0,2,916,22,0
+RevolveSide,434,476,98,32,151,71,988,0
+RevolveEnd,20,12,3,0,0,0,0,0

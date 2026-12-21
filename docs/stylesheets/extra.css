@@ -1,0 +1,10 @@
+/* CAD-GNN docs: small refinements on top of Material's blue-grey theme. */
+.md-typeset .hero-tagline { font-size: 1.15rem; line-height: 1.5; }
+.md-typeset img { border-radius: 6px; }
+.md-typeset table:not([class]) { font-size: 0.72rem; }
+.md-typeset .kpi { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 0.8rem; margin: 1rem 0 1.4rem; }
+.md-typeset .kpi > div { border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px; padding: 0.7rem 0.9rem; }
+.md-typeset .kpi strong { display: block; font-size: 1.35rem; color: var(--md-accent-fg-color); }
+.md-typeset .kpi span { font-size: 0.72rem; color: var(--md-default-fg-color--light); }

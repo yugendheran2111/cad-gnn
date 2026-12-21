@@ -1,0 +1,50 @@
+entity,column,index,group,invariance,transform,rows,valid,invalid_rate,mean,std,min,max,zero_rate
+face,surf_plane,0,surface_type,invariant,none,526069,526069,0.0,0.604459,0.488967,0.0,1.0,0.395541
+face,surf_cylinder,1,surface_type,invariant,none,526069,526069,0.0,0.249465,0.432704,0.0,1.0,0.750535
+face,surf_cone,2,surface_type,invariant,none,526069,526069,0.0,0.020699,0.142374,0.0,1.0,0.979301
+face,surf_sphere,3,surface_type,invariant,none,526069,526069,0.0,0.008898,0.093909,0.0,1.0,0.991102
+face,surf_torus,4,surface_type,invariant,none,526069,526069,0.0,0.027401,0.16325,0.0,1.0,0.972599
+face,surf_bezier,5,surface_type,invariant,none,526069,526069,0.0,0.0,0.0,0.0,0.0,1.0
+face,surf_bspline,6,surface_type,invariant,none,526069,526069,0.0,0.089078,0.284856,0.0,1.0,0.910922
+face,surf_revolution,7,surface_type,invariant,none,526069,526069,0.0,0.0,0.0,0.0,0.0,1.0
+face,surf_extrusion,8,surface_type,invariant,none,526069,526069,0.0,0.0,0.0,0.0,0.0,1.0
+face,surf_offset,9,surface_type,invariant,none,526069,526069,0.0,0.0,0.0,0.0,0.0,1.0
+face,surf_other,10,surface_type,invariant,none,526069,526069,0.0,0.0,0.0,0.0,0.0,1.0
+face,area_fraction,11,face_area,invariant,area / total part area,526069,526067,3.8e-06,0.067824,0.124904,6.761601695215447e-11,1.0,0.0
+face,area_over_diag2,12,face_scale,bbox_normalised,area / L^2,526069,526067,3.8e-06,0.066657,0.125826,6.527156592994743e-11,1.5700851678848267,0.0
+face,curv_min_scaled,13,face_scale,bbox_normalised,asinh(k_min * L),526069,526069,0.0,-0.475024,1.593742,-11.848946571350098,7.744457721710205,0.800159
+face,curv_max_scaled,14,face_scale,bbox_normalised,asinh(k_max * L),526069,526069,0.0,0.871175,1.702371,-7.988080978393555,11.64969539642334,0.743121
+face,curvature_valid,15,face_scale,bbox_normalised,none,526069,526069,0.0,1.0,0.0,1.0,1.0,0.0
+face,centroid_x,16,face_pose,coordinate_dependent,(c_x - bbox_centre_x) / L,526069,526067,3.8e-06,0.000869,0.185021,-0.4999990463256836,0.4999990463256836,0.020303
+face,centroid_y,17,face_pose,coordinate_dependent,(c_y - bbox_centre_y) / L,526069,526067,3.8e-06,0.001437,0.156961,-0.49999919533729553,0.49999919533729553,0.009307
+face,centroid_z,18,face_pose,coordinate_dependent,(c_z - bbox_centre_z) / L,526069,526067,3.8e-06,0.001827,0.167834,-0.4999985098838806,0.5310648679733276,0.012284
+face,normal_x,19,face_pose,coordinate_dependent,none,526069,526069,0.0,0.002034,0.613743,-1.0,1.0,0.390342
+face,normal_y,20,face_pose,coordinate_dependent,none,526069,526069,0.0,0.016876,0.552803,-1.0,1.0,0.492551
+face,normal_z,21,face_pose,coordinate_dependent,none,526069,526069,0.0,0.010605,0.563318,-1.0,1.0,0.45951
+face,normal_valid,22,face_pose,coordinate_dependent,none,526069,526069,0.0,1.0,0.0,1.0,1.0,0.0
+face,log_num_edges,23,face_topology,topological,log1p(n),526069,526069,0.0,1.619268,0.380487,0.6931471824645996,5.913503170013428,0.0
+face,log_num_neighbors,24,face_topology,topological,log1p(n),526069,526069,0.0,1.569662,0.407785,0.0,5.913503170013428,9.9e-05
+face,log_num_wires,25,face_topology,topological,log1p(n),526069,526069,0.0,0.741339,0.183396,0.6931471824645996,4.442651271820068,0.0
+face,log_num_inner_loops,26,face_topology,topological,log1p(n),526069,526069,0.0,0.077367,0.277271,0.0,4.430816650390625,0.911456
+face,log_num_seam_edges,27,face_topology,topological,log1p(n),526069,526069,0.0,0.089226,0.233335,0.0,3.0910425186157227,0.871962
+edge,curve_line,0,curve_type,invariant,none,1181349,1181349,0.0,0.646931,0.477924,0.0,1.0,0.353069
+edge,curve_circle,1,curve_type,invariant,none,1181349,1181349,0.0,0.251971,0.434145,0.0,1.0,0.748029
+edge,curve_ellipse,2,curve_type,invariant,none,1181349,1181349,0.0,0.009407,0.096533,0.0,1.0,0.990593
+edge,curve_hyperbola,3,curve_type,invariant,none,1181349,1181349,0.0,0.0,0.0,0.0,0.0,1.0
+edge,curve_parabola,4,curve_type,invariant,none,1181349,1181349,0.0,0.0,0.0,0.0,0.0,1.0
+edge,curve_bezier,5,curve_type,invariant,none,1181349,1181349,0.0,0.0,0.0,0.0,0.0,1.0
+edge,curve_bspline,6,curve_type,invariant,none,1181349,1181349,0.0,0.091691,0.288589,0.0,1.0,0.908309
+edge,curve_offset,7,curve_type,invariant,none,1181349,1181349,0.0,0.0,0.0,0.0,0.0,1.0
+edge,curve_other,8,curve_type,invariant,none,1181349,1181349,0.0,0.0,0.0,0.0,0.0,1.0
+edge,sin_angle,9,edge_dihedral,invariant,sin(theta_mean),1181349,1181349,0.0,0.526065,0.69888,-1.0,1.0,0.022386
+edge,cos_angle,10,edge_dihedral,invariant,cos(theta_mean),1181349,1181349,0.0,0.231225,0.42586,-1.0,1.0,0.0
+edge,convexity_convex,11,edge_dihedral,invariant,none,1181349,1181349,0.0,0.693748,0.460936,0.0,1.0,0.306252
+edge,convexity_concave,12,edge_dihedral,invariant,none,1181349,1181349,0.0,0.148771,0.355863,0.0,1.0,0.851229
+edge,convexity_smooth,13,edge_dihedral,invariant,none,1181349,1181349,0.0,0.156415,0.363249,0.0,1.0,0.843585
+edge,convexity_unknown,14,edge_dihedral,invariant,none,1181349,1181349,0.0,0.001066,0.032628,0.0,1.0,0.998934
+edge,tangent,15,edge_dihedral,invariant,none,1181349,1181349,0.0,0.156415,0.363249,0.0,1.0,0.843585
+edge,angle_variation,16,edge_dihedral,invariant,circular_spread(theta_i) / pi,1181349,1181349,0.0,0.003368,0.031025,0.0,0.8500155806541443,0.899879
+edge,dihedral_valid,17,edge_dihedral,invariant,none,1181349,1181349,0.0,1.0,0.0,1.0,1.0,0.0
+edge,length_over_diag,18,edge_scale,bbox_normalised,length / L,1181349,1181349,0.0,0.251159,0.369612,1.2778592628492902e-09,4.8157501220703125,0.0
+edge,closed_loop,19,edge_topology,topological,none,1181349,1181349,0.0,0.091241,0.287952,0.0,1.0,0.908759
+edge,log_parallel_edges,20,edge_topology,topological,log1p(n - 1),1181349,1181349,0.0,0.026902,0.161771,0.0,3.8066625595092773,0.967383

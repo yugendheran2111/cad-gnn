@@ -1,0 +1,16 @@
+[
+ {
+  "part_id": "51777_87ff5835_9",
+  "case": "improvement: GINE corrects MLP errors",
+  "faces": 35,
+  "mlp_correct": 7,
+  "gine_correct": 32
+ },
+ {
+  "part_id": "40061_d07e8764_13",
+  "case": "failure: GINE worse than MLP",
+  "faces": 17,
+  "mlp_correct": 15,
+  "gine_correct": 4
+ }
+]

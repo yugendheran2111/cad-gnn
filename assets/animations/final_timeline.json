@@ -1,0 +1,195 @@
+{
+  "fps": 30,
+  "total_frames": 1800,
+  "duration_s": 60.0,
+  "scenes": [
+    {
+      "index": 1,
+      "key": "opening",
+      "title": "Opening hook",
+      "start": 0,
+      "end": 149,
+      "frames": 150,
+      "start_s": 0.0,
+      "end_s": 5.0
+    },
+    {
+      "index": 2,
+      "key": "brep",
+      "title": "B-Rep extraction",
+      "start": 150,
+      "end": 359,
+      "frames": 210,
+      "start_s": 5.0,
+      "end_s": 12.0
+    },
+    {
+      "index": 3,
+      "key": "graph",
+      "title": "Graph construction",
+      "start": 360,
+      "end": 599,
+      "frames": 240,
+      "start_s": 12.0,
+      "end_s": 20.0
+    },
+    {
+      "index": 4,
+      "key": "features",
+      "title": "Feature engineering",
+      "start": 600,
+      "end": 809,
+      "frames": 210,
+      "start_s": 20.0,
+      "end_s": 27.0
+    },
+    {
+      "index": 5,
+      "key": "message_passing",
+      "title": "GNN message passing",
+      "start": 810,
+      "end": 1109,
+      "frames": 300,
+      "start_s": 27.0,
+      "end_s": 37.0
+    },
+    {
+      "index": 6,
+      "key": "classification",
+      "title": "Face classification",
+      "start": 1110,
+      "end": 1319,
+      "frames": 210,
+      "start_s": 37.0,
+      "end_s": 44.0
+    },
+    {
+      "index": 7,
+      "key": "queries",
+      "title": "Natural-language queries",
+      "start": 1320,
+      "end": 1529,
+      "frames": 210,
+      "start_s": 44.0,
+      "end_s": 51.0
+    },
+    {
+      "index": 8,
+      "key": "results",
+      "title": "Experimental results",
+      "start": 1530,
+      "end": 1709,
+      "frames": 180,
+      "start_s": 51.0,
+      "end_s": 57.0
+    },
+    {
+      "index": 9,
+      "key": "closing",
+      "title": "Closing",
+      "start": 1710,
+      "end": 1799,
+      "frames": 90,
+      "start_s": 57.0,
+      "end_s": 60.0
+    }
+  ],
+  "output": "assets/animations/CAD-GNN-LinkedIn.mp4",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "facts": {
+    "faces": 61,
+    "shared_edges": 145,
+    "directed_edges": 290,
+    "class_counts": {
+      "ExtrudeSide": 6,
+      "ExtrudeEnd": 3,
+      "CutSide": 17,
+      "CutEnd": 5,
+      "Fillet": 13,
+      "Chamfer": 17,
+      "RevolveSide": 0,
+      "RevolveEnd": 0
+    },
+    "queries": {
+      "Show cylindrical cut faces": 11,
+      "Show fillets": 13
+    },
+    "parameters": 35787,
+    "message_passing_centre": 7,
+    "feature_example_face": 7,
+    "feature_example_edge_row": 51
+  },
+  "results": {
+    "source": "results/evaluation/test_summary.csv (official eligible test split, mean of 3 seeds)",
+    "test_parts": 5327,
+    "test_faces": 76188,
+    "seeds": 3,
+    "macro_f1": {
+      "Face-only MLP": 0.510571,
+      "Adjacency-only GIN": 0.667576,
+      "Edge-aware GINE": 0.734915
+    },
+    "gine_accuracy": 0.815916,
+    "relative_improvement_vs_mlp": 0.43939824236002434,
+    "unseen_design_macro_f1": 0.718798,
+    "unseen_design_parts": 596,
+    "eligible_parts": 35420,
+    "eligible_faces": 519469,
+    "experiments": 18
+  },
+  "provenance": {
+    "step": "assets/cad_models/mounting_bracket.step",
+    "step_sha256": "79c8cba84d16112925ec6714fdd1ebbaa4b141c37736af883d8a84138152411e",
+    "checkpoint_sha256": "fc84634ce59304baa41880579df73ccecc9bf022d0b0315ee45c7a5b01a9577d",
+    "cache_version": 5
+  },
+  "teaser_ranges": [
+    [
+      375,
+      525
+    ],
+    [
+      1140,
+      1290
+    ],
+    [
+      1335,
+      1485
+    ]
+  ],
+  "gif": {
+    "seconds": 14.0,
+    "fps": 15,
+    "width": 960,
+    "stages": [
+      [
+        0.0,
+        2.6,
+        "STEP model  \u00b7  B-Rep faces"
+      ],
+      [
+        2.6,
+        4.6,
+        "Faces become nodes  \u00b7  shared edges connect them"
+      ],
+      [
+        4.6,
+        8.7,
+        "Edge-aware message passing  \u00b7  3 layers"
+      ],
+      [
+        8.7,
+        12.6,
+        "Predicted modelling operation per face"
+      ],
+      [
+        12.6,
+        14.0,
+        "STEP model  \u00b7  B-Rep faces"
+      ]
+    ]
+  }
+}

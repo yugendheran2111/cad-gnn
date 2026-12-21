@@ -1,0 +1,26 @@
+{
+  "cube": {
+    "faces": 6,
+    "cad_edges": 12
+  },
+  "example": {
+    "part_id": "48220_87941c4e_43",
+    "faces": 20,
+    "cad_edges": 54,
+    "max_rel_mesh_area_error": 0.00177,
+    "path": "results/plots/cad_graph_example.png"
+  },
+  "parallel": {
+    "part_id": "56576_a7275302_0",
+    "faces": 13,
+    "cad_edges": 28,
+    "max_rel_mesh_area_error": 0.00431,
+    "path": "results/plots/parallel_edges_example.png"
+  },
+  "selection": {
+    "seed": 42,
+    "example_candidates": 1466,
+    "parallel_candidates": 2614,
+    "rule": "seeded order; bbox aspect <= 2.5; no tiny faces"
+  }
+}

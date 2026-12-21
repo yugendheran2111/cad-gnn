@@ -1,0 +1,42 @@
+experiment: E
+label: Full GINE
+description: GINEConv with 28 node and 21 edge features
+model: FaceGINE
+preset: full
+graph_inputs_from: full
+edge_input: attributes
+architecture:
+  node_dim: 28
+  edge_dim: 21
+  num_classes: 8
+  hidden_dim: 64
+  num_layers: 3
+  dropout: 0.2
+  preset: full
+  name: FaceGINE
+batch: 256 graphs
+seeds:
+- 42
+- 123
+- 2026
+parameters_total: 36107
+parameters_active: 36107
+optimizer:
+  optimizer: AdamW
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  max_epochs: 100
+  early_stopping_patience: 15
+  min_delta: 0.0001
+  scheduler:
+    name: ReduceLROnPlateau
+    mode: max
+    factor: 0.5
+    patience: 5
+    min_lr: 1.0e-06
+  dtype: float32
+class_weights: inverse_sqrt
+checkpoints:
+  '42': checkpoints/ablation/E_gine_full_seed42/best.pt
+  '123': checkpoints/ablation/E_gine_full_seed123/best.pt
+  '2026': checkpoints/ablation/E_gine_full_seed2026/best.pt

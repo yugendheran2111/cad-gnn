@@ -1,0 +1,134 @@
+{
+ "name": "CAD-GNN custom mounting bracket demo",
+ "part": "assets/cad_models/mounting_bracket.step",
+ "render": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "background": [
+   "#0B1120",
+   "#1A2438"
+  ]
+ },
+ "model": "FaceGINE seed 42 (fc84634c)",
+ "facts": {
+  "faces": 61,
+  "shared_cad_edges": 145,
+  "predicted_face_counts": {
+   "ExtrudeSide": 6,
+   "ExtrudeEnd": 3,
+   "CutSide": 17,
+   "CutEnd": 5,
+   "Fillet": 13,
+   "Chamfer": 17,
+   "RevolveSide": 0,
+   "RevolveEnd": 0
+  },
+  "selected_face": {
+   "face": 49,
+   "predicted": "CutEnd",
+   "score": 0.9561,
+   "neighbours": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+   ]
+  },
+  "note": "Values measured on the real part with the deployed model."
+ },
+ "steps": [
+  {
+   "action": "camera",
+   "label": "Initial bracket camera",
+   "state": {
+    "position": [
+     281.95129215679214,
+     -181.95129215679214,
+     228.65859833327335
+    ],
+    "focal_point": [
+     60.0,
+     40.0,
+     40.0
+    ],
+    "view_up": [
+     -0.36426712970216085,
+     0.36426712970216085,
+     0.8570991287109668
+    ],
+    "view_angle": 30.0,
+    "parallel_projection": false,
+    "parallel_scale": 76.36753236814714
+   },
+   "hold_frames": 30
+  },
+  {
+   "action": "mode",
+   "label": "Original CAD",
+   "mode": "original",
+   "hold_frames": 45
+  },
+  {
+   "action": "orbit",
+   "label": "Rotation",
+   "degrees": 360,
+   "frames": 180
+  },
+  {
+   "action": "mode",
+   "label": "Graph visualisation",
+   "mode": "graph",
+   "hold_frames": 75
+  },
+  {
+   "action": "mode",
+   "label": "Prediction transition",
+   "mode": "prediction",
+   "hold_frames": 75,
+   "transition_frames": 20
+  },
+  {
+   "action": "query",
+   "label": "Query: Show cut faces",
+   "text": "Show cut faces",
+   "hold_frames": 75,
+   "expected_count": 22
+  },
+  {
+   "action": "query",
+   "label": "Query: Show fillets",
+   "text": "Show fillets",
+   "hold_frames": 75,
+   "expected_count": 13
+  },
+  {
+   "action": "query",
+   "label": "Restore",
+   "text": "Show everything",
+   "hold_frames": 15
+  },
+  {
+   "action": "select",
+   "label": "Face selection",
+   "face": 49,
+   "neighbours": true,
+   "hold_frames": 75
+  },
+  {
+   "action": "query",
+   "label": "Confidence visualisation",
+   "text": "Show confidence map",
+   "hold_frames": 75
+  },
+  {
+   "action": "reset",
+   "label": "Reset view",
+   "hold_frames": 45
+  }
+ ]
+}

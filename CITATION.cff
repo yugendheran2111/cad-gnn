@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the Fusion 360 Gallery Dataset."
+title: "CAD-GNN: Graph Neural Networks for CAD Feature Recognition"
+type: software
+authors:
+  - family-names: "Kumaran Thirumurugan"
+    given-names: "Yugendheran"
+repository-code: "https://github.com/yugendheran2111/cad-gnn"
+url: "https://yugendheran2111.github.io/cad-gnn/"
+license: MIT
+version: "0.1.0"
+keywords:
+  - CAD
+  - B-Rep
+  - STEP
+  - graph neural network
+  - feature recognition
+  - PyTorch Geometric
+references:
+  - type: article
+    title: "Fusion 360 Gallery: A Dataset and Environment for Programmatic CAD Construction from Human Design Sequences"
+    authors:
+      - family-names: "Willis"
+        given-names: "Karl D. D."
+      - name: "et al."
+    identifiers:
+      - type: other
+        value: "arXiv:2010.02392"
+    year: 2021

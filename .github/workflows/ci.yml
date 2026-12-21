@@ -1,0 +1,42 @@
+# Dataset-independent checks (lint + tests that need no dataset, weights, GPU or display).
+# Excludes tests that need the Autodesk dataset, the trained checkpoint (not in Git), a GPU
+# or OpenGL rendering (see tests/conftest.py).
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint-and-test:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    env:
+      CAD_GNN_NO_DISPLAY: "1"
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Create project virtual environment (.venv, as the environment check expects)
+        shell: pwsh
+        run: python -m venv .venv
+      - name: Install CPU PyTorch and project dependencies
+        shell: pwsh
+        run: |
+          .\.venv\Scripts\python.exe -m pip install --upgrade pip
+          .\.venv\Scripts\python.exe -m pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cpu
+          .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+          .\.venv\Scripts\python.exe -m pip install -e . --no-deps
+      - name: Ruff
+        shell: pwsh
+        run: .\.venv\Scripts\python.exe -m ruff check .
+      - name: Dataset-independent tests (synthetic CAD geometry included)
+        shell: pwsh
+        run: .\.venv\Scripts\python.exe -m pytest -q -m "not dataset and not model and not display and not gpu"

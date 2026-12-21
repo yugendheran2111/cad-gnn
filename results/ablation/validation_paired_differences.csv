@@ -1,0 +1,67 @@
+comparison,meaning,metric,seed_42,seed_123,seed_2026,mean,sd,seeds_positive
+B-A,architecture and training differences (no neighbours either way),accuracy,-0.029334,-0.001489,-0.023716,-0.01818,0.014725,0
+B-A,architecture and training differences (no neighbours either way),macro_f1,-0.017434,-0.007261,-0.013949,-0.012881,0.00517,0
+B-A,architecture and training differences (no neighbours either way),weighted_f1,-0.027436,-0.002289,-0.021387,-0.017037,0.013125,0
+B-A,architecture and training differences (no neighbours either way),f1_ExtrudeSide,-0.039589,0.004419,-0.029582,-0.021584,0.023068,1
+B-A,architecture and training differences (no neighbours either way),f1_ExtrudeEnd,-0.011055,-0.001111,-0.011543,-0.007903,0.005887,0
+B-A,architecture and training differences (no neighbours either way),f1_CutSide,-0.017648,-0.01615,-0.016754,-0.016851,0.000754,0
+B-A,architecture and training differences (no neighbours either way),f1_CutEnd,-0.029388,-0.024617,-0.02991,-0.027972,0.002917,0
+B-A,architecture and training differences (no neighbours either way),f1_Fillet,-0.014079,-0.010786,-0.009266,-0.011377,0.00246,0
+B-A,architecture and training differences (no neighbours either way),f1_Chamfer,-0.011402,0.007056,-0.00096,-0.001769,0.009255,1
+B-A,architecture and training differences (no neighbours either way),f1_RevolveSide,-0.016308,-0.016895,-0.013578,-0.015594,0.001771,0
+B-A,architecture and training differences (no neighbours either way),f1_RevolveEnd,0.0,0.0,0.0,0.0,0.0,0
+C-B,graph context (adjacency messages vs none),accuracy,0.153417,0.154478,0.152334,0.15341,0.001072,3
+C-B,graph context (adjacency messages vs none),macro_f1,0.188488,0.178227,0.187601,0.184772,0.005686,3
+C-B,graph context (adjacency messages vs none),weighted_f1,0.146789,0.149804,0.146427,0.147673,0.001854,3
+C-B,graph context (adjacency messages vs none),f1_ExtrudeSide,0.159335,0.156701,0.152643,0.156226,0.003371,3
+C-B,graph context (adjacency messages vs none),f1_ExtrudeEnd,0.13871,0.129463,0.140682,0.136285,0.00599,3
+C-B,graph context (adjacency messages vs none),f1_CutSide,0.142147,0.178045,0.148514,0.156236,0.019154,3
+C-B,graph context (adjacency messages vs none),f1_CutEnd,0.377995,0.361307,0.382587,0.373963,0.011198,3
+C-B,graph context (adjacency messages vs none),f1_Fillet,0.021654,0.041291,0.032654,0.031867,0.009843,3
+C-B,graph context (adjacency messages vs none),f1_Chamfer,0.108752,0.096701,0.119797,0.108417,0.011552,3
+C-B,graph context (adjacency messages vs none),f1_RevolveSide,0.216971,0.218402,0.225425,0.220266,0.004525,3
+C-B,graph context (adjacency messages vs none),f1_RevolveEnd,0.342342,0.243902,0.298507,0.294917,0.049318,3
+D-C,edge-aware GINE vs adjacency-only GIN,accuracy,0.059052,0.044994,0.053749,0.052598,0.007099,3
+D-C,edge-aware GINE vs adjacency-only GIN,macro_f1,0.07117,0.080604,0.083697,0.07849,0.006526,3
+D-C,edge-aware GINE vs adjacency-only GIN,weighted_f1,0.058141,0.043281,0.053297,0.051573,0.007579,3
+D-C,edge-aware GINE vs adjacency-only GIN,f1_ExtrudeSide,0.048808,0.032363,0.039671,0.040281,0.00824,3
+D-C,edge-aware GINE vs adjacency-only GIN,f1_ExtrudeEnd,0.050494,0.046214,0.058072,0.051593,0.006005,3
+D-C,edge-aware GINE vs adjacency-only GIN,f1_CutSide,0.12289,0.07778,0.103387,0.101353,0.022624,3
+D-C,edge-aware GINE vs adjacency-only GIN,f1_CutEnd,0.11122,0.110686,0.075178,0.099028,0.020657,3
+D-C,edge-aware GINE vs adjacency-only GIN,f1_Fillet,0.026248,0.014185,0.032775,0.024402,0.009431,3
+D-C,edge-aware GINE vs adjacency-only GIN,f1_Chamfer,0.089312,0.096769,0.10083,0.095637,0.005842,3
+D-C,edge-aware GINE vs adjacency-only GIN,f1_RevolveSide,0.031694,0.0492,0.048741,0.043212,0.009977,3
+D-C,edge-aware GINE vs adjacency-only GIN,f1_RevolveEnd,0.088692,0.217636,0.210926,0.172418,0.072586,3
+D-F,informative edge attributes (same operator and parameters),accuracy,0.047995,0.054471,0.043843,0.04877,0.005356,3
+D-F,informative edge attributes (same operator and parameters),macro_f1,0.060518,0.070058,0.083904,0.071494,0.011759,3
+D-F,informative edge attributes (same operator and parameters),weighted_f1,0.046175,0.052155,0.043795,0.047375,0.004308,3
+D-F,informative edge attributes (same operator and parameters),f1_ExtrudeSide,0.039951,0.044692,0.030307,0.038317,0.00733,3
+D-F,informative edge attributes (same operator and parameters),f1_ExtrudeEnd,0.047549,0.051302,0.057675,0.052175,0.005119,3
+D-F,informative edge attributes (same operator and parameters),f1_CutSide,0.090899,0.102546,0.073665,0.089036,0.01453,3
+D-F,informative edge attributes (same operator and parameters),f1_CutEnd,0.110196,0.078989,0.080089,0.089758,0.017709,3
+D-F,informative edge attributes (same operator and parameters),f1_Fillet,0.009982,0.019994,0.023185,0.01772,0.006889,3
+D-F,informative edge attributes (same operator and parameters),f1_Chamfer,0.068672,0.102174,0.093135,0.087994,0.017333,3
+D-F,informative edge attributes (same operator and parameters),f1_RevolveSide,0.019197,0.022761,0.052264,0.031407,0.01815,3
+D-F,informative edge attributes (same operator and parameters),f1_RevolveEnd,0.097701,0.138009,0.260913,0.165541,0.085018,3
+D-B,combined graph and edge contribution,accuracy,0.212469,0.199472,0.206083,0.206008,0.006499,3
+D-B,combined graph and edge contribution,macro_f1,0.259658,0.25883,0.271299,0.263262,0.006972,3
+D-B,combined graph and edge contribution,weighted_f1,0.20493,0.193085,0.199724,0.199247,0.005937,3
+D-B,combined graph and edge contribution,f1_ExtrudeSide,0.208143,0.189063,0.192313,0.196507,0.010208,3
+D-B,combined graph and edge contribution,f1_ExtrudeEnd,0.189204,0.175676,0.198754,0.187878,0.011596,3
+D-B,combined graph and edge contribution,f1_CutSide,0.265038,0.255825,0.251901,0.257588,0.006743,3
+D-B,combined graph and edge contribution,f1_CutEnd,0.489214,0.471993,0.457764,0.472991,0.015749,3
+D-B,combined graph and edge contribution,f1_Fillet,0.047902,0.055476,0.065429,0.056269,0.00879,3
+D-B,combined graph and edge contribution,f1_Chamfer,0.198064,0.193469,0.220627,0.204053,0.014536,3
+D-B,combined graph and edge contribution,f1_RevolveSide,0.248665,0.267601,0.274165,0.263477,0.013241,3
+D-B,combined graph and edge contribution,f1_RevolveEnd,0.431034,0.461538,0.509434,0.467336,0.03952,3
+E-D,additional topology node features,accuracy,-0.001218,-0.000925,0.000745,-0.000466,0.001059,1
+E-D,additional topology node features,macro_f1,-0.004634,-0.008208,-0.016389,-0.009744,0.006026,0
+E-D,additional topology node features,weighted_f1,-0.001275,-0.001437,0.000728,-0.000661,0.001206,1
+E-D,additional topology node features,f1_ExtrudeSide,0.002771,-0.004866,0.00345,0.000452,0.004618,2
+E-D,additional topology node features,f1_ExtrudeEnd,0.006031,0.003282,-0.007744,0.000523,0.00729,2
+E-D,additional topology node features,f1_CutSide,-0.029703,0.01131,0.01335,-0.001681,0.024289,2
+E-D,additional topology node features,f1_CutEnd,-0.000872,0.016648,0.039996,0.018591,0.020503,2
+E-D,additional topology node features,f1_Fillet,0.017054,-0.006094,-0.002716,0.002748,0.012504,1
+E-D,additional topology node features,f1_Chamfer,-0.017363,-0.017812,-0.04924,-0.028139,0.018276,0
+E-D,additional topology node features,f1_RevolveSide,-0.019598,-0.002637,-0.012475,-0.01157,0.008517,0
+E-D,additional topology node features,f1_RevolveEnd,0.004609,-0.065499,-0.115733,-0.058874,0.060444,1

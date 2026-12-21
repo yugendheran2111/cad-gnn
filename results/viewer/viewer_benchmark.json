@@ -1,0 +1,269 @@
+{
+ "hardware": {
+  "cpu": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "torch_threads": 6,
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "torch": "2.14.1+cu126",
+  "vtk": [
+   9,
+   6,
+   2
+  ]
+ },
+ "method": "warm: 1 warm-up + 3 timed passes per example; median",
+ "notes": "inference_total = STEP import + topology & features + graph + forward; rendering preparation = tessellation + scene build (off-screen)",
+ "rows": [
+  {
+   "device": "cpu",
+   "example": "simple",
+   "part_id": "105200_c676b2aa_0",
+   "faces": 6,
+   "triangles": 12,
+   "timings_ms_median": {
+    "step_import": 4.57,
+    "tessellation": 2.77,
+    "topology_and_features": 8.54,
+    "graph_construction": 2.75,
+    "model_forward": 1.01,
+    "inference_total": 17.23
+   },
+   "scene_build_ms": 4.54,
+   "rendering_preparation_ms": 7.32,
+   "mode_switch_ms_mean": 2.82
+  },
+  {
+   "device": "cpu",
+   "example": "holes",
+   "part_id": "27847_d2436f7c_31",
+   "faces": 70,
+   "triangles": 1952,
+   "timings_ms_median": {
+    "step_import": 59.63,
+    "tessellation": 41.34,
+    "topology_and_features": 195.14,
+    "graph_construction": 3.02,
+    "model_forward": 1.51,
+    "inference_total": 262.76
+   },
+   "scene_build_ms": 11.71,
+   "rendering_preparation_ms": 53.05,
+   "mode_switch_ms_mean": 5.79
+  },
+  {
+   "device": "cpu",
+   "example": "fillet",
+   "part_id": "143756_76d9a5d7_0",
+   "faces": 69,
+   "triangles": 3518,
+   "timings_ms_median": {
+    "step_import": 55.04,
+    "tessellation": 43.13,
+    "topology_and_features": 326.05,
+    "graph_construction": 2.82,
+    "model_forward": 1.53,
+    "inference_total": 385.48
+   },
+   "scene_build_ms": 14.32,
+   "rendering_preparation_ms": 57.45,
+   "mode_switch_ms_mean": 4.97
+  },
+  {
+   "device": "cpu",
+   "example": "chamfer",
+   "part_id": "30379_f1d5e193_1",
+   "faces": 52,
+   "triangles": 1108,
+   "timings_ms_median": {
+    "step_import": 34.56,
+    "tessellation": 24.49,
+    "topology_and_features": 118.94,
+    "graph_construction": 2.8,
+    "model_forward": 1.29,
+    "inference_total": 161.5
+   },
+   "scene_build_ms": 8.7,
+   "rendering_preparation_ms": 33.2,
+   "mode_switch_ms_mean": 5.46
+  },
+  {
+   "device": "cpu",
+   "example": "complex",
+   "part_id": "21566_1004b562_0",
+   "faces": 155,
+   "triangles": 3904,
+   "timings_ms_median": {
+    "step_import": 169.9,
+    "tessellation": 75.57,
+    "topology_and_features": 480.29,
+    "graph_construction": 3.08,
+    "model_forward": 1.74,
+    "inference_total": 655.06
+   },
+   "scene_build_ms": 19.05,
+   "rendering_preparation_ms": 94.62,
+   "mode_switch_ms_mean": 8.44
+  },
+  {
+   "device": "cpu",
+   "example": "revolve",
+   "part_id": "86296_8a6ed4d3_25",
+   "faces": 30,
+   "triangles": 2064,
+   "timings_ms_median": {
+    "step_import": 31.87,
+    "tessellation": 23.68,
+    "topology_and_features": 262.18,
+    "graph_construction": 2.82,
+    "model_forward": 1.37,
+    "inference_total": 300.45
+   },
+   "scene_build_ms": 7.99,
+   "rendering_preparation_ms": 31.67,
+   "mode_switch_ms_mean": 3.71
+  },
+  {
+   "device": "cpu",
+   "example": "failure",
+   "part_id": "48832_22363e53_24",
+   "faces": 16,
+   "triangles": 1436,
+   "timings_ms_median": {
+    "step_import": 11.79,
+    "tessellation": 22.37,
+    "topology_and_features": 33.34,
+    "graph_construction": 3.41,
+    "model_forward": 1.17,
+    "inference_total": 49.8
+   },
+   "scene_build_ms": 7.37,
+   "rendering_preparation_ms": 29.74,
+   "mode_switch_ms_mean": 3.42
+  },
+  {
+   "device": "cuda",
+   "example": "simple",
+   "part_id": "105200_c676b2aa_0",
+   "faces": 6,
+   "triangles": 12,
+   "timings_ms_median": {
+    "step_import": 4.78,
+    "tessellation": 3.36,
+    "topology_and_features": 9.34,
+    "graph_construction": 3.92,
+    "model_forward": 2.63,
+    "inference_total": 20.43
+   },
+   "scene_build_ms": 4.99,
+   "rendering_preparation_ms": 8.35,
+   "mode_switch_ms_mean": 3.26
+  },
+  {
+   "device": "cuda",
+   "example": "holes",
+   "part_id": "27847_d2436f7c_31",
+   "faces": 70,
+   "triangles": 1952,
+   "timings_ms_median": {
+    "step_import": 55.45,
+    "tessellation": 40.83,
+    "topology_and_features": 173.38,
+    "graph_construction": 3.1,
+    "model_forward": 2.13,
+    "inference_total": 233.24
+   },
+   "scene_build_ms": 10.8,
+   "rendering_preparation_ms": 51.63,
+   "mode_switch_ms_mean": 5.16
+  },
+  {
+   "device": "cuda",
+   "example": "fillet",
+   "part_id": "143756_76d9a5d7_0",
+   "faces": 69,
+   "triangles": 3518,
+   "timings_ms_median": {
+    "step_import": 47.07,
+    "tessellation": 44.4,
+    "topology_and_features": 319.37,
+    "graph_construction": 3.06,
+    "model_forward": 2.47,
+    "inference_total": 372.35
+   },
+   "scene_build_ms": 11.34,
+   "rendering_preparation_ms": 55.74,
+   "mode_switch_ms_mean": 4.79
+  },
+  {
+   "device": "cuda",
+   "example": "chamfer",
+   "part_id": "30379_f1d5e193_1",
+   "faces": 52,
+   "triangles": 1108,
+   "timings_ms_median": {
+    "step_import": 28.99,
+    "tessellation": 23.84,
+    "topology_and_features": 101.96,
+    "graph_construction": 3.26,
+    "model_forward": 2.09,
+    "inference_total": 136.51
+   },
+   "scene_build_ms": 9.11,
+   "rendering_preparation_ms": 32.95,
+   "mode_switch_ms_mean": 4.07
+  },
+  {
+   "device": "cuda",
+   "example": "complex",
+   "part_id": "21566_1004b562_0",
+   "faces": 155,
+   "triangles": 3904,
+   "timings_ms_median": {
+    "step_import": 153.76,
+    "tessellation": 76.56,
+    "topology_and_features": 487.78,
+    "graph_construction": 3.49,
+    "model_forward": 3.2,
+    "inference_total": 655.33
+   },
+   "scene_build_ms": 19.51,
+   "rendering_preparation_ms": 96.07,
+   "mode_switch_ms_mean": 9.14
+  },
+  {
+   "device": "cuda",
+   "example": "revolve",
+   "part_id": "86296_8a6ed4d3_25",
+   "faces": 30,
+   "triangles": 2064,
+   "timings_ms_median": {
+    "step_import": 27.87,
+    "tessellation": 26.03,
+    "topology_and_features": 246.73,
+    "graph_construction": 4.34,
+    "model_forward": 2.61,
+    "inference_total": 284.7
+   },
+   "scene_build_ms": 7.88,
+   "rendering_preparation_ms": 33.91,
+   "mode_switch_ms_mean": 3.76
+  },
+  {
+   "device": "cuda",
+   "example": "failure",
+   "part_id": "48832_22363e53_24",
+   "faces": 16,
+   "triangles": 1436,
+   "timings_ms_median": {
+    "step_import": 8.93,
+    "tessellation": 18.23,
+    "topology_and_features": 30.95,
+    "graph_construction": 3.75,
+    "model_forward": 2.36,
+    "inference_total": 46.41
+   },
+   "scene_build_ms": 6.25,
+   "rendering_preparation_ms": 24.48,
+   "mode_switch_ms_mean": 2.91
+  }
+ ]
+}

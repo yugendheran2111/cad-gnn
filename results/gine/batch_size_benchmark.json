@@ -1,0 +1,51 @@
+{
+ "results": [
+  {
+   "batch_size": 32,
+   "oom": false,
+   "steps_per_epoch": 847,
+   "epoch_s": 8.337167799996678,
+   "faces_per_s": 47853.66080794955,
+   "graphs_per_s": 3248.705153806643,
+   "faces_per_update_mean": 471.0318908691406,
+   "faces_per_update_max": 938,
+   "gpu_peak_mb": 266.30224609375
+  },
+  {
+   "batch_size": 64,
+   "oom": false,
+   "steps_per_epoch": 424,
+   "epoch_s": 4.091575999998895,
+   "faces_per_s": 97508.6372586279,
+   "graphs_per_s": 6619.698619800125,
+   "faces_per_update_mean": 940.9528198242188,
+   "faces_per_update_max": 1491,
+   "gpu_peak_mb": 271.16845703125
+  },
+  {
+   "batch_size": 128,
+   "oom": false,
+   "steps_per_epoch": 212,
+   "epoch_s": 2.0688755999944988,
+   "faces_per_s": 192840.98086954135,
+   "graphs_per_s": 13091.652296576953,
+   "faces_per_update_mean": 1881.9056396484375,
+   "faces_per_update_max": 2461,
+   "gpu_peak_mb": 283.54931640625
+  },
+  {
+   "batch_size": 256,
+   "oom": false,
+   "steps_per_epoch": 106,
+   "epoch_s": 1.0368326000025263,
+   "faces_per_s": 384791.1417899359,
+   "graphs_per_s": 26122.828313783735,
+   "faces_per_update_mean": 3763.811279296875,
+   "faces_per_update_max": 4425,
+   "gpu_peak_mb": 304.65576171875
+  }
+ ],
+ "chosen": 256,
+ "reason": "closest mean faces/update (3764) to the MLP's 4096 among sizes with peak <= 2048 MB (305 MB, 384,791 faces/s)",
+ "gpu_total_mb": 4095.6875
+}

@@ -1,0 +1,112 @@
+{
+ "stage": "10",
+ "purpose": "frozen model for Stage 11 inference",
+ "selected_experiment": "D",
+ "label": "Edge-aware GINE",
+ "seed": 42,
+ "selection_rule": "highest mean validation macro-F1 over the predetermined seeds (ties: fewer parameters); deployment checkpoint = seed 42 of that architecture",
+ "checkpoint": "checkpoints/gine/best.pt",
+ "checkpoint_sha256": "fc84634ce59304baa41880579df73ccecc9bf022d0b0315ee45c7a5b01a9577d",
+ "best_epoch": 32,
+ "model_name": "FaceGINE",
+ "architecture": {
+  "node_dim": 23,
+  "edge_dim": 21,
+  "num_classes": 8,
+  "hidden_dim": 64,
+  "num_layers": 3,
+  "dropout": 0.2,
+  "preset": "face_only_edge_aware",
+  "name": "FaceGINE"
+ },
+ "edge_input": "attributes",
+ "preset": "face_only_edge_aware",
+ "node_feature_names": [
+  "surf_plane",
+  "surf_cylinder",
+  "surf_cone",
+  "surf_sphere",
+  "surf_torus",
+  "surf_bezier",
+  "surf_bspline",
+  "surf_revolution",
+  "surf_extrusion",
+  "surf_offset",
+  "surf_other",
+  "area_fraction",
+  "area_over_diag2",
+  "curv_min_scaled",
+  "curv_max_scaled",
+  "curvature_valid",
+  "centroid_x",
+  "centroid_y",
+  "centroid_z",
+  "normal_x",
+  "normal_y",
+  "normal_z",
+  "normal_valid"
+ ],
+ "edge_feature_names": [
+  "curve_line",
+  "curve_circle",
+  "curve_ellipse",
+  "curve_hyperbola",
+  "curve_parabola",
+  "curve_bezier",
+  "curve_bspline",
+  "curve_offset",
+  "curve_other",
+  "sin_angle",
+  "cos_angle",
+  "convexity_convex",
+  "convexity_concave",
+  "convexity_smooth",
+  "convexity_unknown",
+  "tangent",
+  "angle_variation",
+  "dihedral_valid",
+  "length_over_diag",
+  "closed_loop",
+  "log_parallel_edges"
+ ],
+ "feature_schema": {
+  "version": "1.1.0",
+  "fingerprint": "cb94412066442fdc"
+ },
+ "normalization": {
+  "version": "1.0",
+  "normalization_file": "results/metrics/normalization_statistics.json",
+  "normalization_sha256": "cb6988a2afe1dd44a915b96ad149169f82ccb7504943aacc80b37d65eaed1866",
+  "normalization_train_fingerprint": "a10ec9e6dc6451130343fc7f4ca4624baf98aac105809ef04fa1d1ca4d009e50"
+ },
+ "class_mapping": {
+  "0": "ExtrudeSide",
+  "1": "ExtrudeEnd",
+  "2": "CutSide",
+  "3": "CutEnd",
+  "4": "Fillet",
+  "5": "Chamfer",
+  "6": "RevolveSide",
+  "7": "RevolveEnd"
+ },
+ "output": "per-face logits in class_mapping order; argmax = predicted operation",
+ "pipeline": [
+  "read_step",
+  "extract_topology",
+  "extract_features",
+  "bundle_to_data",
+  "FeatureNormalizer.transform",
+  "apply_preset('face_only_edge_aware')",
+  "model(x, edge_index, edge_attr)"
+ ],
+ "validation_macro_f1_mean_sd": [
+  0.7419389565618335,
+  0.01000508756878924
+ ],
+ "official_test": {
+  "accuracy": 0.8205754187011078,
+  "macro_f1": 0.7335475661584783,
+  "weighted_f1": 0.8208664273231554
+ },
+ "frozen_plan_sha256": "1117e2a8212873ac345823ff9e670822d9af0df0799b9f672be6625d3826b202"
+}

@@ -1,0 +1,254 @@
+{
+ "stage": "09",
+ "model": "FaceGINE",
+ "parameters": 35787,
+ "architecture": {
+  "node_dim": 23,
+  "edge_dim": 21,
+  "num_classes": 8,
+  "hidden_dim": 64,
+  "num_layers": 3,
+  "dropout": 0.2,
+  "preset": "face_only_edge_aware",
+  "name": "FaceGINE"
+ },
+ "preset": "face_only_edge_aware",
+ "node_features": [
+  "surf_plane",
+  "surf_cylinder",
+  "surf_cone",
+  "surf_sphere",
+  "surf_torus",
+  "surf_bezier",
+  "surf_bspline",
+  "surf_revolution",
+  "surf_extrusion",
+  "surf_offset",
+  "surf_other",
+  "area_fraction",
+  "area_over_diag2",
+  "curv_min_scaled",
+  "curv_max_scaled",
+  "curvature_valid",
+  "centroid_x",
+  "centroid_y",
+  "centroid_z",
+  "normal_x",
+  "normal_y",
+  "normal_z",
+  "normal_valid"
+ ],
+ "edge_features": [
+  "curve_line",
+  "curve_circle",
+  "curve_ellipse",
+  "curve_hyperbola",
+  "curve_parabola",
+  "curve_bezier",
+  "curve_bspline",
+  "curve_offset",
+  "curve_other",
+  "sin_angle",
+  "cos_angle",
+  "convexity_convex",
+  "convexity_concave",
+  "convexity_smooth",
+  "convexity_unknown",
+  "tangent",
+  "angle_variation",
+  "dihedral_valid",
+  "length_over_diag",
+  "closed_loop",
+  "log_parallel_edges"
+ ],
+ "class_names": [
+  "ExtrudeSide",
+  "ExtrudeEnd",
+  "CutSide",
+  "CutEnd",
+  "Fillet",
+  "Chamfer",
+  "RevolveSide",
+  "RevolveEnd"
+ ],
+ "data": {
+  "train": {
+   "graphs": 27085,
+   "faces": 398964,
+   "directed_edges": 1794344
+  },
+  "val": {
+   "graphs": 3008,
+   "faces": 44317,
+   "directed_edges": 200090
+  }
+ },
+ "data_checks": {
+  "train_membership_matches_manifest": true,
+  "train_fast_batches_equal_pyg": true,
+  "val_membership_matches_manifest": true,
+  "val_fast_batches_equal_pyg": true,
+  "train_class_counts_match_stage07": true,
+  "val_class_counts_match_stage07": true
+ },
+ "sanity_checks": {
+  "node_dim": 23,
+  "edge_dim": 21,
+  "num_classes": 8,
+  "dims_match_preset": true,
+  "class_weight_order_matches_names": true,
+  "class_indices_valid": true,
+  "logits_shape_ok": true,
+  "logits_finite": true,
+  "gradients_finite": true,
+  "nonzero_grad_message_mlp": true,
+  "nonzero_grad_edge_projection": true,
+  "nonzero_grad_eps": true,
+  "single_edge_projection_per_block": true,
+  "no_pooling_modules": true,
+  "independent_block_parameters": true,
+  "isolated_face_prediction_finite": true,
+  "isolated_face_equals_standalone": true,
+  "zero_edge_graph_finite": true,
+  "parallel_edges_contribute": true,
+  "batch_preserves_all_edges": true,
+  "batched_equals_individual": true,
+  "batched_vs_individual_max_abs_diff": 2.384185791015625e-07,
+  "permutation_equivariant": true,
+  "edge_attributes_affect_prediction": true,
+  "neighbour_features_affect_prediction": true,
+  "unrelated_graphs_independent": true,
+  "train_mode_stochastic": true,
+  "checkpoint_reload_identical_weights": true,
+  "checkpoint_reload_logits_max_abs_diff": 1.7881393432617188e-07,
+  "checkpoint_reload_logits_match": true,
+  "overfit_subset": {
+   "graphs": 64,
+   "faces": 1029,
+   "steps": 1500,
+   "dropout": 0.0,
+   "lr": 0.003,
+   "train_accuracy": 1.0,
+   "final_loss": 4.619294486474246e-06
+  },
+  "overfit_passed": true,
+  "all_passed": true
+ },
+ "batch_size_graphs": 256,
+ "batch_size_reason": "closest mean faces/update (3764) to the MLP's 4096 among sizes with peak <= 2048 MB (305 MB, 384,791 faces/s)",
+ "batch_benchmark": [
+  {
+   "batch_size": 32,
+   "oom": false,
+   "steps_per_epoch": 847,
+   "epoch_s": 8.337167799996678,
+   "faces_per_s": 47853.66080794955,
+   "graphs_per_s": 3248.705153806643,
+   "faces_per_update_mean": 471.0318908691406,
+   "faces_per_update_max": 938,
+   "gpu_peak_mb": 266.30224609375
+  },
+  {
+   "batch_size": 64,
+   "oom": false,
+   "steps_per_epoch": 424,
+   "epoch_s": 4.091575999998895,
+   "faces_per_s": 97508.6372586279,
+   "graphs_per_s": 6619.698619800125,
+   "faces_per_update_mean": 940.9528198242188,
+   "faces_per_update_max": 1491,
+   "gpu_peak_mb": 271.16845703125
+  },
+  {
+   "batch_size": 128,
+   "oom": false,
+   "steps_per_epoch": 212,
+   "epoch_s": 2.0688755999944988,
+   "faces_per_s": 192840.98086954135,
+   "graphs_per_s": 13091.652296576953,
+   "faces_per_update_mean": 1881.9056396484375,
+   "faces_per_update_max": 2461,
+   "gpu_peak_mb": 283.54931640625
+  },
+  {
+   "batch_size": 256,
+   "oom": false,
+   "steps_per_epoch": 106,
+   "epoch_s": 1.0368326000025263,
+   "faces_per_s": 384791.1417899359,
+   "graphs_per_s": 26122.828313783735,
+   "faces_per_update_mean": 3763.811279296875,
+   "faces_per_update_max": 4425,
+   "gpu_peak_mb": 304.65576171875
+  }
+ ],
+ "oom_restarts": [],
+ "epochs_run": 47,
+ "max_epochs": 100,
+ "stopped_early": true,
+ "best_epoch": 32,
+ "best_validation": {
+  "loss": 0.5138039012176612,
+  "accuracy": 0.8184443892862784,
+  "macro_f1": 0.7368287126327825,
+  "weighted_f1": 0.8186125722156795,
+  "macro_precision": 0.7076861751566996,
+  "macro_recall": 0.7889856572522143,
+  "balanced_accuracy": 0.7889856572522143
+ },
+ "best_epoch_training": {
+  "train_loss_dropout_on": 0.4910665242916724,
+  "train_loss_eval_mode": 0.43755237758963367,
+  "train_accuracy": 0.8412488344813066,
+  "train_macro_f1": 0.7772640681908888
+ },
+ "final_lr": 0.000125,
+ "lr_reductions": [
+  31,
+  39,
+  45
+ ],
+ "timing": {
+  "training_epochs_total_s": 63.7,
+  "training_wall_s_this_process": 66.1,
+  "epochs_run_this_process": 47,
+  "mean_epoch_s": 1.355475027658921,
+  "mean_train_pass_s": 1.0725499893609247,
+  "train_faces_per_s": 371977.0676961373,
+  "script_wall_s": 121.6
+ },
+ "gpu": {
+  "name": "NVIDIA GeForce GTX 1650",
+  "peak_allocated_mb": 359.283203125,
+  "total_mb": 4095.6875
+ },
+ "val_graph_size": {
+  "median": 9.0,
+  "max": 421
+ },
+ "revolve_end": {
+  "val_faces": 35,
+  "val_parts": 20,
+  "correct": 25,
+  "predicted_as_revolve_end": 81,
+  "f1": 0.43103448275862066,
+  "f1_ci95": [
+   0.2608478260869565,
+   0.5802010937678022
+  ]
+ },
+ "checkpoints": {
+  "best": "checkpoints/gine/best.pt",
+  "last": "checkpoints/gine/last.pt"
+ },
+ "test_split": {
+  "loaded": false,
+  "allow_test": false,
+  "guarded_test_requests": 0
+ },
+ "versions": {
+  "python": "3.11.9",
+  "torch": "2.14.1+cu126",
+  "torch_geometric": "2.8.1"
+ }
+}

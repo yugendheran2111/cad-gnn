@@ -1,0 +1,9 @@
+class_id,class_name,face_count,percentage,test_face_count,test_percentage,train_face_count,train_percentage,parts_containing_class
+0,ExtrudeSide,266947,50.744,39495,51.246,227452,50.658,32155
+1,ExtrudeEnd,82937,15.765,12223,15.86,70714,15.749,32097
+2,CutSide,67554,12.841,9799,12.714,57755,12.863,9441
+3,CutEnd,12315,2.341,1904,2.47,10411,2.319,5271
+4,Fillet,52749,10.027,7094,9.205,45655,10.168,7317
+5,Chamfer,15478,2.942,2181,2.83,13297,2.961,3112
+6,RevolveSide,27654,5.257,4301,5.581,23353,5.201,4080
+7,RevolveEnd,435,0.083,73,0.095,362,0.081,234

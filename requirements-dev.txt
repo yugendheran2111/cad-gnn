@@ -1,0 +1,3 @@
+# CAD-GNN development and CI: full research environment + test and lint tools.
+# requirements.txt already pins pytest, ruff and ipykernel; this file is the CI entry point.
+-r requirements.txt

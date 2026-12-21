@@ -1,0 +1,123 @@
+# CAD-GNN central configuration.
+# Preliminary defaults (Stage 01). Number of classes and feature dimensions are
+# intentionally NOT set here: they are derived after dataset/feature inspection.
+
+project:
+  name: CAD-GNN
+  seed: 42
+
+device: auto  # auto | cuda | cpu
+
+dataset:
+  name: fusion360_gallery_segmentation
+  raw_dir: data/raw
+  processed_dir: data/processed
+  split_dir: data/splits
+  feature_store: data/processed/features/features_v1.1.0.sqlite
+  alignment_store: data/processed/alignment/alignment_v1.0.sqlite
+
+# Stage 07 (frozen before model training; see docs/dataset_preparation.md).
+quality:                         # inclusion policy v1.0 for the primary dataset
+  version: "1.0"
+  require_verified: true         # Stage 06 verified_* statuses only
+  exclude_brepcheck_invalid: true
+  exclude_confirmed_zero_area: true   # |area_mm2| <= MIN_AREA_MM2 (negative-area faces kept)
+  # secondary strict-quality subset additionally drops parts carrying these flags
+  strict_exclude_flags: [geometry_deviation, coarse_tessellation]
+
+splits:
+  version: "1.0"
+  official_test: true            # Autodesk train/test partition is preserved
+  val_fraction: 0.10             # of eligible official-train parts (seed = project.seed)
+  group_by: [design, exact_geometry]
+  size_bin_weight: 0.5
+
+preprocessing:
+  version: "1.0"
+  normalize: true
+  statistics: results/metrics/normalization_statistics.json
+  invalid_replacement: 0.0       # z-space training mean; masks are kept
+
+class_weights:
+  file: results/metrics/class_weights.json
+  scheme: inverse_sqrt           # uniform | inverse | inverse_sqrt
+
+dataloader:
+  preset: full
+  batch_size: 16                 # graphs per batch
+  num_workers: 0                 # Windows: in-process loading is fastest
+  in_memory: true
+  shuffle: train                 # only the training split is shuffled
+  subset: null                   # null | strict_quality
+
+# Stage 08 face-only MLP baseline (inputs: preset face_only; dims derived from the schema)
+mlp:
+  preset: face_only
+  hidden_dims: [128, 128, 64]
+  dropout: 0.2
+  batch_size: 2048               # faces per mini-batch (benchmarked: 1024 / 2048 / 4096)
+  checkpoint_dir: checkpoints/mlp
+  results_dir: results/mlp
+  flat_cache_dir: data/processed/flat   # flattened normalised faces (rebuildable cache)
+
+# Stage 09 edge-aware GNN (same 23 node inputs as the MLP + 21 edge attributes)
+gine:
+  preset: face_only_edge_aware
+  hidden_dim: 64
+  num_layers: 3
+  dropout: 0.2
+  batch_size: 256                # CAD graphs per batch (benchmarked: 32 / 64 / 128 / 256)
+  target_faces_per_update: 4096  # MLP batch, used by the batch-size selection rule
+  max_memory_fraction: 0.5       # benchmark peak must leave >= 50 % GPU headroom
+  checkpoint_dir: checkpoints/gine
+  results_dir: results/gine
+  graph_cache_dir: data/processed/graphs
+
+# Shared optimisation settings (MLP in Stage 08, GNN in Stage 09)
+training:
+  device: cuda
+  optimizer: AdamW
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  max_epochs: 100
+  early_stopping_patience: 15
+  min_delta: 0.0001
+  selection_metric: val_macro_f1   # checkpoint selection and early stopping (mode max)
+  scheduler:
+    name: ReduceLROnPlateau
+    mode: max
+    factor: 0.5
+    patience: 5
+    min_lr: 1.0e-6
+  dtype: float32
+
+evaluation:
+  metrics:
+    - accuracy
+    - macro_f1
+    - per_class_f1
+    - precision
+    - recall
+
+# Stage 10 controlled ablations (validation) and the one-time final test campaign
+ablation:
+  experiments: [A, B, C, D, E, F]   # see cad_gnn.training.ablation.EXPERIMENTS
+  seeds: [42, 123, 2026]            # fixed in advance; never chosen by performance
+  mlp_batch_size: 4096              # faces per update (Stage 08 run)
+  gnn_batch_size: 256               # CAD graphs per update (Stage 09 run)
+  deployment_seed: 42               # predetermined checkpoint of the selected architecture
+  checkpoint_dir: checkpoints/ablation
+  results_dir: results/ablation
+  reuse:                            # completed seed-42 runs reused, never retrained
+    A: checkpoints/mlp
+    D: checkpoints/gine
+final_evaluation:
+  results_dir: results/evaluation
+  plan: results/evaluation/frozen_evaluation_plan.json
+  bootstrap_resamples: 2000
+  bootstrap_seed: 42
+  graph_size_bins: [1, 11, 21, 41, 81]   # faces per part: 1-10, 11-20, 21-40, 41-80, 81+
+  inference_sample_parts: 10             # validation parts for STEP-to-prediction timing
+queries:                              # Stage 12 rule-based natural-language queries
+  low_score: 0.60                     # "uncertain faces": top softmax score below this
+  high_score: 0.90                    # "high confidence faces": score at least this

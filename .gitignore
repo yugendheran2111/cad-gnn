@@ -1,0 +1,178 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# VS Code (share project settings only)
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Datasets (keep folder structure only)
+data/raw/*
+data/processed/*
+data/samples/*
+data/cache/
+!data/**/.gitkeep
+# Split definitions are small and useful for reproducibility
+!data/splits/
+
+# Model checkpoints
+checkpoints/*
+!checkpoints/.gitkeep
+*.pt
+*.pth
+*.ckpt
+
+# Generated outputs
+results/**/*
+!results/**/
+!results/**/.gitkeep
+# Small, reviewable dataset EDA artefacts (Stage 02) are tracked; the large manifest is not.
+!results/metrics/dataset_summary.json
+!results/metrics/class_distribution.csv
+!results/metrics/sample_validation.csv
+!results/plots/class_distribution.png
+!results/plots/faces_per_part.png
+# Stage 03 topology artefacts (per-part CSV and SQLite store stay untracked)
+!results/metrics/topology_summary.json
+!results/metrics/topology_failures.csv
+!results/metrics/topology_example.json
+!results/plots/topology_distribution.png
+# Stage 04 feature artefacts (per-part records, run log and the feature store stay untracked)
+!results/metrics/feature_summary.json
+!results/metrics/feature_failures.csv
+!results/metrics/feature_statistics.csv
+!results/plots/surface_type_distribution.png
+!results/plots/curve_type_distribution.png
+!results/plots/edge_convexity_distribution.png
+!results/metrics/feature_migration_v1.0.0_to_v1.1.0.json
+# Stage 05 graph artefacts (per-graph validation CSV and SQLite stay untracked)
+!results/metrics/graph_summary.json
+!results/metrics/graph_failures.csv
+!results/metrics/graph_plot_examples.json
+!results/plots/graph_size_distribution.png
+!results/plots/node_degree_distribution.png
+!results/plots/cube_graph.png
+!results/plots/cad_graph_example.png
+!results/plots/parallel_edges_example.png
+
+# Large CAD / media assets (commit selectively with `git add -f`)
+*.step
+*.stp
+*.smt
+*.mp4
+*.mov
+*.gif
+# README demo loop (5 MB); the MP4 videos stay local
+!assets/animations/CAD-GNN-demo.gif
+
+# Logs / misc
+*.log
+wandb/
+runs/
+lightning_logs/
+# Stage 06 alignment (small artefacts; the per-part validation CSV and stores stay local)
+!results/metrics/alignment_summary.json
+!results/metrics/alignment_failures.csv
+!results/metrics/aligned_class_distribution.csv
+!results/metrics/alignment_calibration.json
+!results/metrics/alignment_plot_examples.json
+!results/plots/alignment_status.png
+!results/plots/alignment_calibration.png
+!results/plots/ground_truth_cad.png
+!results/plots/label_alignment_comparison.png
+# Stage 07 dataset preparation (the 5 MB per-part quality report and duplicate audit stay local)
+!results/metrics/dataset_preparation_summary.json
+!results/metrics/split_class_distribution.csv
+!results/metrics/class_weights.json
+!results/metrics/normalization_statistics.json
+!results/plots/split_distribution.png
+!results/plots/class_balance_by_split.png
+# Stage 08 MLP baseline (checkpoints and the flattened-face cache stay local)
+!results/mlp/
+!results/mlp/*.csv
+!results/mlp/*.json
+!results/mlp/*.yaml
+!results/plots/mlp_*.png
+# Stage 09 GINE (checkpoints, graph cache and per-face prediction arrays stay local)
+!results/gine/
+!results/gine/*.csv
+!results/gine/*.json
+!results/gine/*.yaml
+!results/plots/gine_*.png
+!results/plots/mlp_vs_gine_*.png
+# Stage 10 ablation and final evaluation (checkpoints and per-face prediction caches stay local)
+!results/ablation/
+!results/ablation/*.csv
+!results/ablation/*.json
+!results/ablation/runs/
+!results/ablation/runs/*.json
+!results/ablation/experiment_configs/
+!results/ablation/experiment_configs/*.yaml
+!results/evaluation/
+!results/evaluation/*.csv
+!results/evaluation/*.json
+!results/plots/ablation_comparison.png
+!results/plots/final_model_comparison.png
+!results/plots/per_class_model_comparison.png
+!results/plots/official_vs_unseen_design.png
+!results/plots/final_confusion_matrix.png
+!results/plots/inference_latency.png
+# Stage 11 viewer
+!results/viewer/
+!results/viewer/*.json
+# Stage 12: original demo part (generated here, not dataset data) and its small reports
+!assets/cad_models/mounting_bracket.step
+!results/bracket/
+!results/bracket/*.json
+!results/bracket/*.csv
+
+# ---------------------------------------------------------------------------------------
+# Publication exclusions (public release, 2026-12). These files exist locally but are NOT
+# published. See docs/licensing_and_attribution.md for the reasoning.
+# Renders/screenshots of Fusion 360 Gallery parts (images created from the Dataset):
+results/plots/ground_truth_cad.png
+results/plots/gine_prediction_comparison.png
+results/plots/cad_graph_example.png
+results/plots/parallel_edges_example.png
+results/plots/label_alignment_comparison.png
+assets/screenshots/viewer_*.png
+# Bulk lists of Dataset part identifiers (regenerate with scripts/prepare_dataset.py and the
+# Stage 03-10 scripts from the official archive):
+data/splits/*.json
+results/evaluation/frozen_evaluation_plan.json
+results/metrics/*_failures.csv
+results/metrics/sample_validation.csv
+results/metrics/alignment_calibration.json
+results/metrics/feature_migration_v1.0.0_to_v1.1.0.json
+assets/examples/viewer_examples.json
+# Local working notes for coding agents and the original brief
+AGENTS.md
+PROJECT_SPEC.md
+# Local tooling
+.venv-docs/
+site/
+.vscode/

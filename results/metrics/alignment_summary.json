@@ -1,0 +1,299 @@
+{
+ "alignment_version": "1.0",
+ "thresholds": {
+  "version": "1.0",
+  "max_residual": 0.02,
+  "strict_residual": 0.003,
+  "min_normal_cos": 0.5,
+  "scale_tolerance": 0.02,
+  "graph_centroid_tolerance": 1e-09,
+  "graph_area_tolerance": 1e-09
+ },
+ "method_constants": {
+  "mesh_to_mm": 10.0,
+  "linear_deflection_of_L": 0.0005,
+  "angular_deflection_rad": 0.25,
+  "residual_quantile": 0.9,
+  "sample_cap": 256,
+  "chord_factor": 0.25,
+  "early_reject_residual": "= max_residual (conservative)",
+  "pair_bbox_margin_of_L": 0.02
+ },
+ "dataset_parts": 35680,
+ "attempted": {
+  "train": 30314,
+  "test": 5366,
+  "all": 35680
+ },
+ "full_dataset_complete": true,
+ "verified_parts": {
+  "train": 30103,
+  "test": 5329,
+  "all": 35432
+ },
+ "verified_faces": {
+  "train": 443579,
+  "test": 76243,
+  "all": 519822
+ },
+ "quarantined_parts": {
+  "train": 211,
+  "test": 37,
+  "all": 248
+ },
+ "quarantined_faces": 6247,
+ "status_counts": {
+  "verified_identity": {
+   "train": 29963,
+   "test": 5308,
+   "all": 35271
+  },
+  "verified_permutation": {
+   "train": 1,
+   "test": 0,
+   "all": 1
+  },
+  "verified_colour_collision_resolved": {
+   "train": 139,
+   "test": 21,
+   "all": 160
+  },
+  "geometry_mismatch": {
+   "train": 195,
+   "test": 35,
+   "all": 230
+  },
+  "insufficient_evidence": {
+   "train": 16,
+   "test": 2,
+   "all": 18
+  }
+ },
+ "identity_mappings": 35431,
+ "corrected_permutations": {
+  "parts": 1,
+  "faces_with_index_change": 12,
+  "faces_with_label_change": 6,
+  "label_changes_by_true_class": {
+   "ExtrudeSide": 1,
+   "ExtrudeEnd": 2,
+   "CutSide": 0,
+   "CutEnd": 0,
+   "Fillet": 0,
+   "Chamfer": 0,
+   "RevolveSide": 3,
+   "RevolveEnd": 0
+  }
+ },
+ "colour_collisions": {
+  "parts_with_ambiguous_colours_in_range": 167,
+  "ambiguous_faces_in_range": 336,
+  "parts_resolved": 160,
+  "faces_resolved": 322
+ },
+ "geometry_only_mappings": 0,
+ "geometry_alone_unique": {
+  "verified_parts": 33048,
+  "verified_parts_needing_colour": 2384
+ },
+ "geometric_verification": {
+  "per_face_final_residual_of_L": {
+   "q50": 1.502785806906104e-08,
+   "q90": 0.00022762210574001074,
+   "q99": 0.0006578446482308209,
+   "q99.9": 0.006495979614555836,
+   "q100": 0.019905373454093933,
+   "n": 519822
+  },
+  "per_face_best_alternative_residual_of_L": {
+   "q0": 7.31536831111157e-10,
+   "q0.1": 0.0007034613518044353,
+   "q1": 0.003412243677303195,
+   "q10": 0.01393758226186037,
+   "q50": 0.0367019847035408,
+   "n": 519774
+  },
+  "faces_with_residual_above_strict": 1744,
+  "per_face_normal_cos": {
+   "q0": 0.5004103779792786,
+   "q0.1": 0.7832974791526794,
+   "q1": 0.9447795152664185,
+   "q50": 1.0,
+   "n": 519822
+  },
+  "per_face_area_ratio": {
+   "q0": 0.3220820724964142,
+   "q0.1": 0.5756452083587646,
+   "q1": 0.9008075594902039,
+   "q50": 0.9999997615814209,
+   "q99": 1.023081660270691,
+   "q99.9": 1.1813818216323853,
+   "q100": 8.333463668823242,
+   "n": 519822
+  },
+  "parts_with_geometry_deviation_flag": 700,
+  "scale_ratio": {
+   "q0": 0.9999043667224903,
+   "q50": 1.0000000223517422,
+   "q100": 1.2129018235360025,
+   "n": 35680
+  }
+ },
+ "structural_checks": {
+  "count_mismatch_parts": 0,
+  "annotation_issue_parts": 0,
+  "class_histogram_preserved_all_verified": true,
+  "inverse_mapping_ok_all_verified": true
+ },
+ "naive_positional_alignment": {
+  "parts_where_naive_labels_differ": 1,
+  "incorrect_labels_prevented": 6
+ },
+ "brepcheck_invalid_parts": {
+  "total": 13,
+  "verified": 12
+ },
+ "verified_class_distribution": {
+  "ExtrudeSide": 265389,
+  "ExtrudeEnd": 82416,
+  "CutSide": 66757,
+  "CutEnd": 12135,
+  "Fillet": 50940,
+  "Chamfer": 15138,
+  "RevolveSide": 26623,
+  "RevolveEnd": 424
+ },
+ "timing": {
+  "runs": [
+   {
+    "attempted": 173,
+    "elapsed_s": 181.0,
+    "args": {
+     "all": false,
+     "limit": null,
+     "part_id": null,
+     "known": true,
+     "calibration": null,
+     "split": null,
+     "seed": null,
+     "workers": 6,
+     "resume": false,
+     "source": "zip",
+     "timeout": 600.0,
+     "tasks_per_child": 300,
+     "store": null,
+     "export_only": false,
+     "no_export": true
+    }
+   },
+   {
+    "attempted": 35507,
+    "elapsed_s": 10727.8,
+    "args": {
+     "all": true,
+     "limit": null,
+     "part_id": null,
+     "known": false,
+     "calibration": null,
+     "split": null,
+     "seed": null,
+     "workers": 6,
+     "resume": true,
+     "source": "zip",
+     "timeout": 600.0,
+     "tasks_per_child": 300,
+     "store": null,
+     "export_only": false,
+     "no_export": true
+    }
+   },
+   {
+    "attempted": 22,
+    "elapsed_s": 160.3,
+    "args": {
+     "all": false,
+     "limit": null,
+     "part_id": [
+      "104995_a625a7c5_11",
+      "104995_a625a7c5_30",
+      "104995_a625a7c5_33",
+      "104995_a625a7c5_40",
+      "115624_d0acb46b_0",
+      "119457_8ed60b2e_4",
+      "145823_803d90dd_4",
+      "21237_7887a24b_30",
+      "21237_7887a24b_35",
+      "21803_8a36dcda_15",
+      "22360_42cd6a21_3",
+      "23641_9dc65be2_7",
+      "24711_bd56f547_0",
+      "33529_756075a0_28",
+      "43866_908e0b9a_57",
+      "45300_1710ace7_6",
+      "45300_1710ace7_5",
+      "50315_0f1419bf_27",
+      "74598_9483253a_0",
+      "91547_9fbde779_0",
+      "94488_65dd96e3_10",
+      "98409_d2313f56_0"
+     ],
+     "known": false,
+     "calibration": null,
+     "split": null,
+     "seed": null,
+     "workers": 4,
+     "resume": false,
+     "source": "zip",
+     "timeout": 1800.0,
+     "tasks_per_child": 300,
+     "store": null,
+     "export_only": false,
+     "no_export": true
+    }
+   }
+  ],
+  "per_part_seconds": {
+   "t_import": {
+    "q50": 0.0427,
+    "q90": 0.0876,
+    "q99": 0.2266209999999999,
+    "q100": 0.7725,
+    "n": 35680
+   },
+   "t_tessellate": {
+    "q50": 0.0109,
+    "q90": 0.0616,
+    "q99": 0.2322,
+    "q100": 48.8038,
+    "n": 35680
+   },
+   "t_evidence": {
+    "q50": 0.64985,
+    "q90": 3.8724,
+    "q99": 14.577580999999986,
+    "q100": 187.7656,
+    "n": 35680
+   },
+   "t_total": {
+    "q50": 0.7391,
+    "q90": 4.1339,
+    "q99": 15.016039999999997,
+    "q100": 194.5695,
+    "n": 35680
+   }
+  }
+ },
+ "store": {
+  "path": "data/processed/alignment/alignment_v1.0.sqlite",
+  "bytes": 193773568,
+  "blob_bytes": 129718171
+ },
+ "known_problem_part": {
+  "status": "verified_permutation",
+  "index_changes": 12.0,
+  "label_changes": 6.0,
+  "max_final_residual": 0.0002453570615744589,
+  "min_alt_residual": 0.002770552602780368,
+  "geometry_unique": true
+ }
+}

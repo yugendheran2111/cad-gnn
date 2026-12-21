@@ -1,0 +1,1146 @@
+{
+ "selected_experiment": "D",
+ "seed": 42,
+ "reference": "A (MLP), same seed",
+ "subset": "official",
+ "changes_vs_mlp_official": {
+  "faces": 76188,
+  "mlp_errors_corrected": 17342,
+  "new_errors_introduced": 4538,
+  "both_wrong": 9132,
+  "both_wrong_same_prediction": 6666
+ },
+ "changes_vs_mlp_unseen_design": {
+  "faces": 11165,
+  "mlp_errors_corrected": 2954,
+  "new_errors_introduced": 753,
+  "both_wrong": 1538,
+  "both_wrong_same_prediction": 1070
+ },
+ "focus_confusions_official": [
+  {
+   "true": "ExtrudeSide",
+   "predicted": "CutSide",
+   "support": 39187,
+   "A": 4724,
+   "A_seed_mean": 4931.666666666667,
+   "B": 6225,
+   "B_seed_mean": 5785.666666666667,
+   "C": 3114,
+   "C_seed_mean": 3340.6666666666665,
+   "D": 2379,
+   "D_seed_mean": 2765.6666666666665,
+   "E": 3328,
+   "E_seed_mean": 2899.0,
+   "F": 3154,
+   "F_seed_mean": 3248.3333333333335
+  },
+  {
+   "true": "CutSide",
+   "predicted": "ExtrudeSide",
+   "support": 9721,
+   "A": 3179,
+   "A_seed_mean": 2965.0,
+   "B": 2631,
+   "B_seed_mean": 2911.3333333333335,
+   "C": 2772,
+   "C_seed_mean": 2663.3333333333335,
+   "D": 2231,
+   "D_seed_mean": 2173.3333333333335,
+   "E": 2302,
+   "E_seed_mean": 2397.0,
+   "F": 2740,
+   "F_seed_mean": 2688.0
+  },
+  {
+   "true": "ExtrudeSide",
+   "predicted": "ExtrudeEnd",
+   "support": 39187,
+   "A": 4703,
+   "A_seed_mean": 4542.666666666667,
+   "B": 4649,
+   "B_seed_mean": 4408.666666666667,
+   "C": 2210,
+   "C_seed_mean": 2045.3333333333333,
+   "D": 1672,
+   "D_seed_mean": 1804.3333333333333,
+   "E": 1562,
+   "E_seed_mean": 1764.0,
+   "F": 1976,
+   "F_seed_mean": 2004.0
+  },
+  {
+   "true": "ExtrudeEnd",
+   "predicted": "ExtrudeSide",
+   "support": 12128,
+   "A": 2117,
+   "A_seed_mean": 2239.3333333333335,
+   "B": 2530,
+   "B_seed_mean": 2609.3333333333335,
+   "C": 1528,
+   "C_seed_mean": 1562.3333333333333,
+   "D": 1426,
+   "D_seed_mean": 1336.6666666666667,
+   "E": 1404,
+   "E_seed_mean": 1345.6666666666667,
+   "F": 1449,
+   "F_seed_mean": 1503.3333333333333
+  },
+  {
+   "true": "ExtrudeSide",
+   "predicted": "Fillet",
+   "support": 39187,
+   "A": 1693,
+   "A_seed_mean": 1714.6666666666667,
+   "B": 1904,
+   "B_seed_mean": 1895.0,
+   "C": 1593,
+   "C_seed_mean": 1421.6666666666667,
+   "D": 1259,
+   "D_seed_mean": 1151.3333333333333,
+   "E": 980,
+   "E_seed_mean": 1146.3333333333333,
+   "F": 1470,
+   "F_seed_mean": 1309.0
+  }
+ ],
+ "focus_classes_official": {
+  "CutEnd": {
+   "support_faces": 1878,
+   "support_parts": 815,
+   "unseen_design_support_faces": 375,
+   "A": {
+    "precision": 0.18849528761780956,
+    "recall": 0.308839190628328,
+    "f1": 0.2341069626639758,
+    "f1_seed_mean_sd": [
+     0.24026336174219567,
+     0.006010779330429126
+    ],
+    "missed_as": [
+     [
+      "ExtrudeSide",
+      432
+     ],
+     [
+      "ExtrudeEnd",
+      379
+     ],
+     [
+      "CutSide",
+      363
+     ]
+    ],
+    "false_positives_from": [
+     [
+      "ExtrudeSide",
+      1074
+     ],
+     [
+      "ExtrudeEnd",
+      680
+     ],
+     [
+      "CutSide",
+      665
+     ]
+    ]
+   },
+   "D": {
+    "precision": 0.6265822784810127,
+    "recall": 0.6853035143769968,
+    "f1": 0.6546286876907427,
+    "f1_seed_mean_sd": [
+     0.6632892944887567,
+     0.009477834789580468
+    ],
+    "missed_as": [
+     [
+      "CutSide",
+      238
+     ],
+     [
+      "ExtrudeEnd",
+      214
+     ],
+     [
+      "ExtrudeSide",
+      88
+     ]
+    ],
+    "false_positives_from": [
+     [
+      "ExtrudeEnd",
+      332
+     ],
+     [
+      "CutSide",
+      222
+     ],
+     [
+      "ExtrudeSide",
+      112
+     ]
+    ]
+   }
+  },
+  "Fillet": {
+   "support_faces": 6897,
+   "support_parts": 1009,
+   "unseen_design_support_faces": 1260,
+   "A": {
+    "precision": 0.7378595002357379,
+    "recall": 0.9076410033347833,
+    "f1": 0.813991287952669,
+    "f1_seed_mean_sd": [
+     0.8118738888508833,
+     0.002652946463823124
+    ],
+    "missed_as": [
+     [
+      "ExtrudeSide",
+      406
+     ],
+     [
+      "CutSide",
+      116
+     ],
+     [
+      "RevolveSide",
+      110
+     ]
+    ],
+    "false_positives_from": [
+     [
+      "ExtrudeSide",
+      1693
+     ],
+     [
+      "CutSide",
+      275
+     ],
+     [
+      "RevolveSide",
+      250
+     ]
+    ]
+   },
+   "D": {
+    "precision": 0.808140262993112,
+    "recall": 0.9356241844280122,
+    "f1": 0.8672221475608117,
+    "f1_seed_mean_sd": [
+     0.8665983705190969,
+     0.003061205756308931
+    ],
+    "missed_as": [
+     [
+      "ExtrudeSide",
+      256
+     ],
+     [
+      "CutSide",
+      115
+     ],
+     [
+      "RevolveSide",
+      70
+     ]
+    ],
+    "false_positives_from": [
+     [
+      "ExtrudeSide",
+      1259
+     ],
+     [
+      "RevolveSide",
+      141
+     ],
+     [
+      "CutSide",
+      128
+     ]
+    ]
+   }
+  },
+  "Chamfer": {
+   "support_faces": 2110,
+   "support_parts": 449,
+   "unseen_design_support_faces": 271,
+   "A": {
+    "precision": 0.6478178368121442,
+    "recall": 0.8090047393364929,
+    "f1": 0.7194942044257113,
+    "f1_seed_mean_sd": [
+     0.7040558284971387,
+     0.01494655828978547
+    ],
+    "missed_as": [
+     [
+      "ExtrudeSide",
+      255
+     ],
+     [
+      "CutSide",
+      104
+     ],
+     [
+      "RevolveSide",
+      36
+     ]
+    ],
+    "false_positives_from": [
+     [
+      "ExtrudeSide",
+      575
+     ],
+     [
+      "CutSide",
+      184
+     ],
+     [
+      "RevolveSide",
+      138
+     ]
+    ]
+   },
+   "D": {
+    "precision": 0.7698098256735341,
+    "recall": 0.9208530805687204,
+    "f1": 0.8385843763487267,
+    "f1_seed_mean_sd": [
+     0.8416146047319689,
+     0.002735053491841869
+    ],
+    "missed_as": [
+     [
+      "ExtrudeSide",
+      91
+     ],
+     [
+      "RevolveSide",
+      41
+     ],
+     [
+      "CutSide",
+      29
+     ]
+    ],
+    "false_positives_from": [
+     [
+      "ExtrudeSide",
+      378
+     ],
+     [
+      "CutSide",
+      109
+     ],
+     [
+      "RevolveSide",
+      55
+     ]
+    ]
+   }
+  },
+  "RevolveEnd": {
+   "support_faces": 69,
+   "support_parts": 39,
+   "unseen_design_support_faces": 10,
+   "A": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_seed_mean_sd": [
+     0.0,
+     0.0
+    ],
+    "missed_as": [
+     [
+      "ExtrudeSide",
+      35
+     ],
+     [
+      "ExtrudeEnd",
+      27
+     ],
+     [
+      "CutSide",
+      2
+     ]
+    ],
+    "false_positives_from": [
+     [
+      "ExtrudeEnd",
+      1
+     ]
+    ]
+   },
+   "D": {
+    "precision": 0.2887323943661972,
+    "recall": 0.5942028985507246,
+    "f1": 0.38862559241706157,
+    "f1_seed_mean_sd": [
+     0.4027020372991937,
+     0.02243262456641582
+    ],
+    "missed_as": [
+     [
+      "ExtrudeSide",
+      8
+     ],
+     [
+      "RevolveSide",
+      8
+     ],
+     [
+      "ExtrudeEnd",
+      8
+     ]
+    ],
+    "false_positives_from": [
+     [
+      "CutSide",
+      41
+     ],
+     [
+      "ExtrudeSide",
+      33
+     ],
+     [
+      "ExtrudeEnd",
+      18
+     ]
+    ]
+   }
+  }
+ },
+ "remaining_top_errors_official": [
+  {
+   "true": "ExtrudeSide",
+   "predicted": "CutSide",
+   "faces": 2379,
+   "share_of_true_class": 0.06070890856661648
+  },
+  {
+   "true": "CutSide",
+   "predicted": "ExtrudeSide",
+   "faces": 2231,
+   "share_of_true_class": 0.2295031375372904
+  },
+  {
+   "true": "ExtrudeSide",
+   "predicted": "ExtrudeEnd",
+   "faces": 1672,
+   "share_of_true_class": 0.04266721106489397
+  },
+  {
+   "true": "ExtrudeEnd",
+   "predicted": "ExtrudeSide",
+   "faces": 1426,
+   "share_of_true_class": 0.11757915567282322
+  },
+  {
+   "true": "ExtrudeSide",
+   "predicted": "Fillet",
+   "faces": 1259,
+   "share_of_true_class": 0.03212800163319468
+  },
+  {
+   "true": "RevolveSide",
+   "predicted": "ExtrudeEnd",
+   "faces": 486,
+   "share_of_true_class": 0.11576941400666985
+  },
+  {
+   "true": "ExtrudeSide",
+   "predicted": "Chamfer",
+   "faces": 378,
+   "share_of_true_class": 0.009646056090029857
+  },
+  {
+   "true": "ExtrudeSide",
+   "predicted": "RevolveSide",
+   "faces": 362,
+   "share_of_true_class": 0.009237757419552402
+  }
+ ],
+ "seen_vs_unseen_design": {
+  "A": {
+   "seen_design": [
+    {
+     "faces": 65023,
+     "accuracy": 0.6619350076126909,
+     "macro_f1": 0.5153828287820941,
+     "macro_f1_supported": 0.5153828287820941,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.7212273754749345,
+      "ExtrudeEnd": 0.6552606197844592,
+      "CutSide": 0.49012803637669017,
+      "CutEnd": 0.21776061776061778,
+      "Fillet": 0.8135674001112082,
+      "Chamfer": 0.7408653846153846,
+      "RevolveSide": 0.4842531961334581,
+      "RevolveEnd": 0.0
+     }
+    },
+    {
+     "faces": 65023,
+     "accuracy": 0.647555480368485,
+     "macro_f1": 0.5084348725571215,
+     "macro_f1_supported": 0.5084348725571215,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.7000182037830771,
+      "ExtrudeEnd": 0.6500688102089328,
+      "CutSide": 0.501004912907548,
+      "CutEnd": 0.22579143389199258,
+      "Fillet": 0.8082739167907232,
+      "Chamfer": 0.7074829931972789,
+      "RevolveSide": 0.4748387096774193,
+      "RevolveEnd": 0.0
+     }
+    },
+    {
+     "faces": 65023,
+     "accuracy": 0.6722236746997217,
+     "macro_f1": 0.5178354577045855,
+     "macro_f1_supported": 0.5178354577045855,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.7363741664840497,
+      "ExtrudeEnd": 0.6575890720842215,
+      "CutSide": 0.4969302554027505,
+      "CutEnd": 0.22753881394756936,
+      "Fillet": 0.8130677290836652,
+      "Chamfer": 0.7252646111366774,
+      "RevolveSide": 0.4859190134977504,
+      "RevolveEnd": 0.0
+     }
+    }
+   ],
+   "unseen_design": [
+    {
+     "faces": 11165,
+     "accuracy": 0.5976712942230183,
+     "macro_f1": 0.4846642888122431,
+     "macro_f1_supported": 0.4846642888122431,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.6415365653245686,
+      "ExtrudeEnd": 0.5956790123456791,
+      "CutSide": 0.43945002644103653,
+      "CutEnd": 0.29345794392523367,
+      "Fillet": 0.8159025787965617,
+      "Chamfer": 0.5675213675213675,
+      "RevolveSide": 0.5237668161434977,
+      "RevolveEnd": 0.0
+     }
+    },
+    {
+     "faces": 11165,
+     "accuracy": 0.5846842812360054,
+     "macro_f1": 0.47881371022503155,
+     "macro_f1_supported": 0.47881371022503155,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.616600790513834,
+      "ExtrudeEnd": 0.5945288753799393,
+      "CutSide": 0.4557026476578412,
+      "CutEnd": 0.29276315789473684,
+      "Fillet": 0.8117066290550071,
+      "Chamfer": 0.5601317957166393,
+      "RevolveSide": 0.49907578558225507,
+      "RevolveEnd": 0.0
+     }
+    },
+    {
+     "faces": 11165,
+     "accuracy": 0.6014330497089118,
+     "macro_f1": 0.4849794939015116,
+     "macro_f1_supported": 0.4849794939015116,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.649301015790003,
+      "ExtrudeEnd": 0.6031140768986336,
+      "CutSide": 0.4298963447899618,
+      "CutEnd": 0.312900274473925,
+      "Fillet": 0.8112189859762675,
+      "Chamfer": 0.548076923076923,
+      "RevolveSide": 0.525328330206379,
+      "RevolveEnd": 0.0
+     }
+    }
+   ],
+   "summary": {
+    "seen_design": {
+     "accuracy": [
+      0.6605713875602991,
+      0.012390502315337257
+     ],
+     "macro_f1": [
+      0.5138843863479337,
+      0.004876140643485334
+     ]
+    },
+    "unseen_design": {
+     "accuracy": [
+      0.5945962083893118,
+      0.00878762914575102
+     ],
+     "macro_f1": [
+      0.4828191643129287,
+      0.003472403403950143
+     ]
+    },
+    "parts": {
+     "seen_design": 4731,
+     "unseen_design": 596
+    }
+   }
+  },
+  "C": {
+   "seen_design": [
+    {
+     "faces": 65023,
+     "accuracy": 0.7801393353121203,
+     "macro_f1": 0.6774364393631302,
+     "macro_f1_supported": 0.6774364393631302,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.8331910482346485,
+      "ExtrudeEnd": 0.7724512913457181,
+      "CutSide": 0.6115988465235501,
+      "CutEnd": 0.5989974937343359,
+      "Fillet": 0.8270640354409987,
+      "Chamfer": 0.7957914873266381,
+      "RevolveSide": 0.6803973122991529,
+      "RevolveEnd": 0.3
+     }
+    },
+    {
+     "faces": 65023,
+     "accuracy": 0.7827845531581132,
+     "macro_f1": 0.6710083728400937,
+     "macro_f1_supported": 0.6710083728400937,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.8383132861575142,
+      "ExtrudeEnd": 0.769173870833526,
+      "CutSide": 0.6233459650866621,
+      "CutEnd": 0.5854889589905362,
+      "Fillet": 0.8419744906410468,
+      "Chamfer": 0.7997050872450233,
+      "RevolveSide": 0.6747712061193826,
+      "RevolveEnd": 0.23529411764705882
+     }
+    },
+    {
+     "faces": 65023,
+     "accuracy": 0.785337495962967,
+     "macro_f1": 0.6810078364023128,
+     "macro_f1_supported": 0.6810078364023128,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.8385386513909626,
+      "ExtrudeEnd": 0.7743511731895081,
+      "CutSide": 0.6245398773006136,
+      "CutEnd": 0.5804749340369394,
+      "Fillet": 0.8367683429513604,
+      "Chamfer": 0.8299112801013941,
+      "RevolveSide": 0.6851279167838065,
+      "RevolveEnd": 0.2783505154639175
+     }
+    }
+   ],
+   "unseen_design": [
+    {
+     "faces": 11165,
+     "accuracy": 0.7177787729511867,
+     "macro_f1": 0.5977753214109178,
+     "macro_f1_supported": 0.5977753214109178,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.7621890547263681,
+      "ExtrudeEnd": 0.7227101631116687,
+      "CutSide": 0.5645549318364074,
+      "CutEnd": 0.598014888337469,
+      "Fillet": 0.828673835125448,
+      "Chamfer": 0.6167557932263815,
+      "RevolveSide": 0.6893039049235994,
+      "RevolveEnd": 0.0
+     }
+    },
+    {
+     "faces": 11165,
+     "accuracy": 0.7054187192118226,
+     "macro_f1": 0.608136434524895,
+     "macro_f1_supported": 0.608136434524895,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.7458525571807204,
+      "ExtrudeEnd": 0.7313769751693001,
+      "CutSide": 0.5295238095238095,
+      "CutEnd": 0.5548216644649935,
+      "Fillet": 0.8308714918759232,
+      "Chamfer": 0.599647266313933,
+      "RevolveSide": 0.706331045003814,
+      "RevolveEnd": 0.16666666666666666
+     }
+    },
+    {
+     "faces": 11165,
+     "accuracy": 0.7053291536050157,
+     "macro_f1": 0.6173871295254454,
+     "macro_f1_supported": 0.6173871295254454,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.745354977508312,
+      "ExtrudeEnd": 0.7260183968462549,
+      "CutSide": 0.5246166263115416,
+      "CutEnd": 0.5389696169088508,
+      "Fillet": 0.841044776119403,
+      "Chamfer": 0.6221441124780317,
+      "RevolveSide": 0.7187263078089462,
+      "RevolveEnd": 0.22222222222222224
+     }
+    }
+   ],
+   "summary": {
+    "seen_design": {
+     "accuracy": [
+      0.7827537948110668,
+      0.0025992168233791918
+     ],
+     "macro_f1": [
+      0.6764842162018456,
+      0.005067283749179808
+     ]
+    },
+    "unseen_design": {
+     "accuracy": [
+      0.709508881922675,
+      0.007162075726845862
+     ],
+     "macro_f1": [
+      0.6077662951537527,
+      0.009811141969506632
+     ]
+    },
+    "parts": {
+     "seen_design": 4731,
+     "unseen_design": 596
+    }
+   }
+  },
+  "D": {
+   "seen_design": [
+    {
+     "faces": 65023,
+     "accuracy": 0.8250003844793381,
+     "macro_f1": 0.7323560550965263,
+     "macro_f1_supported": 0.7323560550965263,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.8668420734288997,
+      "ExtrudeEnd": 0.8173727635116343,
+      "CutSide": 0.6995481927710844,
+      "CutEnd": 0.6580766813324953,
+      "Fillet": 0.8645002056766763,
+      "Chamfer": 0.847983971950914,
+      "RevolveSide": 0.7438688143955885,
+      "RevolveEnd": 0.360655737704918
+     }
+    },
+    {
+     "faces": 65023,
+     "accuracy": 0.8212171077926272,
+     "macro_f1": 0.7391611782580702,
+     "macro_f1_supported": 0.7391611782580702,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.8629665712719967,
+      "ExtrudeEnd": 0.811514231848071,
+      "CutSide": 0.6931004147291693,
+      "CutEnd": 0.6781010719754977,
+      "Fillet": 0.862966968965804,
+      "Chamfer": 0.856064418721691,
+      "RevolveSide": 0.740198785201546,
+      "RevolveEnd": 0.4083769633507854
+     }
+    },
+    {
+     "faces": 65023,
+     "accuracy": 0.8197868446549682,
+     "macro_f1": 0.7420380392211041,
+     "macro_f1_supported": 0.7420380392211041,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.8590591694230063,
+      "ExtrudeEnd": 0.8185584092792048,
+      "CutSide": 0.6887922302329739,
+      "CutEnd": 0.6750750750750751,
+      "Fillet": 0.8674842445920627,
+      "Chamfer": 0.8561438561438561,
+      "RevolveSide": 0.7495697074010327,
+      "RevolveEnd": 0.4216216216216216
+     }
+    }
+   ],
+   "unseen_design": [
+    {
+     "faces": 11165,
+     "accuracy": 0.7948051948051948,
+     "macro_f1": 0.742581785046428,
+     "macro_f1_supported": 0.742581785046428,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.8288340034462952,
+      "ExtrudeEnd": 0.7875516036837091,
+      "CutSide": 0.6735052754982416,
+      "CutEnd": 0.64,
+      "Fillet": 0.8793546021268793,
+      "Chamfer": 0.7800312012480499,
+      "RevolveSide": 0.7799490229396772,
+      "RevolveEnd": 0.5714285714285714
+     }
+    },
+    {
+     "faces": 11165,
+     "accuracy": 0.7778772951186744,
+     "macro_f1": 0.6996253134050181,
+     "macro_f1_supported": 0.6996253134050181,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.8088723861637679,
+      "ExtrudeEnd": 0.7826086956521738,
+      "CutSide": 0.6420168067226891,
+      "CutEnd": 0.6539440203562341,
+      "Fillet": 0.8646098003629764,
+      "Chamfer": 0.7633333333333333,
+      "RevolveSide": 0.8057553956834533,
+      "RevolveEnd": 0.27586206896551724
+     }
+    },
+    {
+     "faces": 11165,
+     "accuracy": 0.7687416032243618,
+     "macro_f1": 0.7141855025761075,
+     "macro_f1_supported": 0.7141855025761075,
+     "absent_classes": [],
+     "per_class_f1": {
+      "ExtrudeSide": 0.8017140631086872,
+      "ExtrudeEnd": 0.7825248955991005,
+      "CutSide": 0.6159675236806496,
+      "CutEnd": 0.6067415730337079,
+      "Fillet": 0.877298311444653,
+      "Chamfer": 0.7432675044883303,
+      "RevolveSide": 0.8059701492537313,
+      "RevolveEnd": 0.48
+     }
+    }
+   ],
+   "summary": {
+    "seen_design": {
+     "accuracy": [
+      0.8220014456423113,
+      0.0026938149104769314
+     ],
+     "macro_f1": [
+      0.7378517575252336,
+      0.004972035914877402
+     ]
+    },
+    "unseen_design": {
+     "accuracy": [
+      0.7804746977160771,
+      0.013224506671814382
+     ],
+     "macro_f1": [
+      0.7187975336758511,
+      0.021846458228247576
+     ]
+    },
+    "parts": {
+     "seen_design": 4731,
+     "unseen_design": 596
+    }
+   }
+  }
+ },
+ "by_graph_size_official": [
+  {
+   "faces_per_part": "1-10",
+   "parts": 3136,
+   "faces": 19276,
+   "A": {
+    "accuracy": [
+     0.6857750570657813,
+     0.006928381832245914
+    ],
+    "macro_f1": [
+     0.4989012465093537,
+     0.005020955176730395
+    ],
+    "absent_classes": []
+   },
+   "C": {
+    "accuracy": [
+     0.7980217195822092,
+     0.005054399581857757
+    ],
+    "macro_f1": [
+     0.6553638620238554,
+     0.005713725900717578
+    ],
+    "absent_classes": []
+   },
+   "D": {
+    "accuracy": [
+     0.8398007885453413,
+     0.005292317120896117
+    ],
+    "macro_f1": [
+     0.7248240650914863,
+     0.010441859421793924
+    ],
+    "absent_classes": []
+   }
+  },
+  {
+   "faces_per_part": "11-20",
+   "parts": 1205,
+   "faces": 17890,
+   "A": {
+    "accuracy": [
+     0.6381218557853549,
+     0.01535280100535581
+    ],
+    "macro_f1": [
+     0.493133706134828,
+     0.007951312142909665
+    ],
+    "absent_classes": []
+   },
+   "C": {
+    "accuracy": [
+     0.7804546301471958,
+     0.006014162677686584
+    ],
+    "macro_f1": [
+     0.659920194615477,
+     0.022830226256747833
+    ],
+    "absent_classes": []
+   },
+   "D": {
+    "accuracy": [
+     0.811980622321595,
+     0.003559175354208594
+    ],
+    "macro_f1": [
+     0.7361742723722812,
+     0.004727987398050554
+    ],
+    "absent_classes": []
+   }
+  },
+  {
+   "faces_per_part": "21-40",
+   "parts": 716,
+   "faces": 19856,
+   "A": {
+    "accuracy": [
+     0.6695709105560033,
+     0.012334110820728316
+    ],
+    "macro_f1": [
+     0.5076453679004852,
+     0.004514610689117163
+    ],
+    "absent_classes": []
+   },
+   "C": {
+    "accuracy": [
+     0.7832393231265109,
+     5.03626107977162e-05
+    ],
+    "macro_f1": [
+     0.6693790606098321,
+     0.0037020529952040146
+    ],
+    "absent_classes": []
+   },
+   "D": {
+    "accuracy": [
+     0.8231936610260542,
+     0.0020767072078194835
+    ],
+    "macro_f1": [
+     0.7205074596559048,
+     0.0026754613013864783
+    ],
+    "absent_classes": []
+   }
+  },
+  {
+   "faces_per_part": "41-80",
+   "parts": 207,
+   "faces": 11428,
+   "A": {
+    "accuracy": [
+     0.6265604946914012,
+     0.013318595182587132
+    ],
+    "macro_f1": [
+     0.49089877600278237,
+     0.006623939999601322
+    ],
+    "absent_classes": []
+   },
+   "C": {
+    "accuracy": [
+     0.736786839341967,
+     0.0062251230002913615
+    ],
+    "macro_f1": [
+     0.6142363639518321,
+     0.007767568718269468
+    ],
+    "absent_classes": []
+   },
+   "D": {
+    "accuracy": [
+     0.8024734570061837,
+     0.010158173835632549
+    ],
+    "macro_f1": [
+     0.712266526340143,
+     0.07069656693984268
+    ],
+    "absent_classes": []
+   }
+  },
+  {
+   "faces_per_part": "81+",
+   "parts": 63,
+   "faces": 7738,
+   "A": {
+    "accuracy": [
+     0.5816317739295253,
+     0.01475193660781853
+    ],
+    "macro_f1": [
+     0.4398708834383929,
+     0.006191189484655185
+    ],
+    "absent_classes": [
+     "RevolveEnd"
+    ]
+   },
+   "C": {
+    "accuracy": [
+     0.7109933660721978,
+     0.005851719642276074
+    ],
+    "macro_f1": [
+     0.5255032623278751,
+     0.01150853103624486
+    ],
+    "absent_classes": [
+     "RevolveEnd"
+    ]
+   },
+   "D": {
+    "accuracy": [
+     0.7666925131386232,
+     0.0368437657658463
+    ],
+    "macro_f1": [
+     0.6145567317886982,
+     0.02021927438978106
+    ],
+    "absent_classes": [
+     "RevolveEnd"
+    ]
+   }
+  }
+ ],
+ "higher_residual_parts": {
+  "definition": "official test parts carrying a Stage 06 geometry_deviation or coarse_tessellation flag (excluded from strict_quality)",
+  "parts": 108,
+  "faces": 3088,
+  "A": {
+   "flagged": [
+    0.7002374784110535,
+    0.010149675300446007
+   ],
+   "strict": [
+    0.6488189694482444,
+    0.01208640846792526
+   ],
+   "metric": "accuracy mean, sd over seeds"
+  },
+  "D": {
+   "flagged": [
+    0.8139032815198618,
+    0.006639259203230499
+   ],
+   "strict": [
+    0.816000911992704,
+    0.004508563477781444
+   ],
+   "metric": "accuracy mean, sd over seeds"
+  }
+ },
+ "representative_cases": {
+  "rules": {
+   "success_*": "most faces gained over the MLP, parts with >= 15 faces, ties by part id",
+   "failure_unseen_design": "lowest selected-model accuracy among unseen-design parts with >= 15 faces",
+   "failure_regression_vs_mlp": "most faces lost relative to the MLP"
+  },
+  "cases": [
+   {
+    "kind": "success_unseen_design",
+    "part_id": "53589_3ddda1f8_0",
+    "faces": 222,
+    "mlp_correct": 63,
+    "D_correct": 153,
+    "main_errors": [
+     "CutEnd->CutSide x50",
+     "CutSide->Chamfer x10",
+     "ExtrudeSide->CutEnd x4"
+    ]
+   },
+   {
+    "kind": "success_official",
+    "part_id": "60886_b27faf73_2",
+    "faces": 234,
+    "mlp_correct": 57,
+    "D_correct": 234,
+    "main_errors": []
+   },
+   {
+    "kind": "failure_unseen_design",
+    "part_id": "141805_1c0cc2a3_0",
+    "faces": 58,
+    "mlp_correct": 42,
+    "D_correct": 6,
+    "main_errors": [
+     "ExtrudeSide->CutSide x48",
+     "ExtrudeSide->Fillet x4"
+    ]
+   },
+   {
+    "kind": "failure_regression_vs_mlp",
+    "part_id": "42230_8c0bec04_1",
+    "faces": 118,
+    "mlp_correct": 79,
+    "D_correct": 10,
+    "main_errors": [
+     "ExtrudeSide->CutSide x108"
+    ]
+   }
+  ]
+ }
+}

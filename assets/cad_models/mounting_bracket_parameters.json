@@ -1,0 +1,88 @@
+{
+ "component": "Original L-shaped sensor mounting bracket (demonstration part)",
+ "generator": "scripts/create_mounting_bracket.py (OpenCascade via OCP)",
+ "units": "mm",
+ "coordinate_system": "Z up; base on z = 0; vertical plate at +Y",
+ "parameters": {
+  "base_length": 120.0,
+  "base_width": 80.0,
+  "base_thickness": 10.0,
+  "plate_width": 80.0,
+  "plate_height": 70.0,
+  "plate_thickness": 10.0,
+  "gusset_thickness": 8.0,
+  "gusset_depth": 30.0,
+  "gusset_height": 45.0,
+  "gusset_offset": 10.0,
+  "base_hole_diameter": 10.0,
+  "base_hole_margin_x": 14.0,
+  "base_hole_y": [
+   14.0,
+   54.0
+  ],
+  "plate_hole_diameter": 12.0,
+  "plate_hole_x_offset": 20.0,
+  "plate_hole_z": 68.0,
+  "opening_diameter": 30.0,
+  "opening_z": 40.0,
+  "pocket_x": [
+   42.0,
+   78.0
+  ],
+  "pocket_y": [
+   10.0,
+   34.0
+  ],
+  "pocket_depth": 4.0,
+  "base_corner_fillet": 6.0,
+  "plate_corner_fillet": 6.0,
+  "bend_fillet": 5.0,
+  "gusset_edge_fillet": 3.0,
+  "pocket_corner_fillet": 4.0,
+  "base_edge_chamfer": 1.5,
+  "hole_chamfer": 1.0,
+  "opening_chamfer": 2.0,
+  "derived": {
+   "plate_x": [
+    20.0,
+    100.0
+   ],
+   "plate_y": [
+    70.0,
+    80.0
+   ],
+   "plate_top": 80.0,
+   "gusset_centres_x": [
+    30.0,
+    90.0
+   ],
+   "base_hole_centres_xy": [
+    [
+     14.0,
+     14.0
+    ],
+    [
+     106.0,
+     14.0
+    ],
+    [
+     14.0,
+     54.0
+    ],
+    [
+     106.0,
+     54.0
+    ]
+   ],
+   "plate_hole_centres_x": [
+    40.0,
+    80.0
+   ],
+   "overall_size_mm": [
+    120.0,
+    80.0,
+    80.0
+   ]
+  }
+ }
+}

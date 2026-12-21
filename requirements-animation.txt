@@ -1,0 +1,11 @@
+# CAD-GNN Stage 14: technical animation (scripts/render_animation.py).
+#
+# No extra Python packages are needed. The animation reuses the application stack from
+# requirements-runtime.txt (PyVista/VTK for off-screen 3-D rendering, Pillow for overlays,
+# NumPy, PyTorch + PyTorch Geometric for the cached inference and hidden states).
+# Manim is deliberately NOT used, so the model environment is left untouched.
+-r requirements-runtime.txt
+
+# External tool (not pip-installable): FFmpeg with libx264 on PATH, or point
+# CAD_GNN_FFMPEG / CAD_GNN_FFPROBE at the executables.
+# Validated with FFmpeg 9.0.1 (Gyan full build, Windows, winget package Gyan.FFmpeg).

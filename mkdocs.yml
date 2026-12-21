@@ -1,0 +1,99 @@
+site_name: CAD-GNN
+site_description: Graph neural networks for face-level CAD feature recognition from STEP B-Rep models
+site_author: Yugendheran Kumaran Thirumurugan
+site_url: https://yugendheran2111.github.io/cad-gnn/
+repo_url: https://github.com/yugendheran2111/cad-gnn
+repo_name: yugendheran2111/cad-gnn
+edit_uri: ""
+copyright: Code MIT · results derived from the Fusion 360 Gallery Dataset (non-commercial research)
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: blue grey
+      accent: light blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: blue grey
+      accent: light blue
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  icon:
+    repo: fontawesome/brands/github
+
+extra_css:
+  - stylesheets/extra.css
+
+hooks:
+  - tools/mkdocs_hooks.py
+
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - md_in_html
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+exclude_docs: |
+  release_checklist.md
+
+validation:
+  omitted_files: warn
+  absolute_links: info
+  unrecognized_links: info
+  anchors: info
+  links:
+    not_found: warn
+
+nav:
+  - Overview: index.md
+  - Architecture: system_architecture.md
+  - Dataset and preprocessing:
+      - Dataset card: dataset_card.md
+      - Dataset statistics: dataset.md
+      - B-Rep topology: brep_topology.md
+      - Geometric features: feature_schema.md
+      - Face-adjacency graphs: graph_construction.md
+      - Verified label alignment: label_alignment.md
+      - Filtering, splits, normalisation: dataset_preparation.md
+  - Model training:
+      - Face-only MLP baseline: mlp_baseline.md
+      - Edge-aware GINE model: gine_model.md
+      - Model card: model_card.md
+  - Evaluation:
+      - Ablation study (validation): ablation_study.md
+      - Final held-out evaluation (test): final_evaluation.md
+  - Interactive viewer:
+      - Desktop viewer: viewer.md
+      - Plain-English queries: natural_language_queries.md
+      - "Demo part: mounting bracket": mounting_bracket.md
+  - Demo and installation:
+      - Quickstart: quickstart.md
+      - Technical animation: animation.md
+      - Reproducibility: reproducibility.md
+      - Environment: environment.md
+      - Troubleshooting: troubleshooting.md
+  - Limitations: limitations.md
+  - Project:
+      - Licensing and attribution: licensing_and_attribution.md
+      - Documentation map: documentation_map.md

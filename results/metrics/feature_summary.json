@@ -1,0 +1,437 @@
+{
+  "schema_version": "1.1.0",
+  "schema_fingerprint": "cb94412066442fdc",
+  "node_feature_dim": 28,
+  "edge_feature_dim": 21,
+  "node_groups": {
+    "surface_type": 11,
+    "face_area": 1,
+    "face_scale": 4,
+    "face_pose": 7,
+    "face_topology": 5
+  },
+  "edge_groups": {
+    "curve_type": 9,
+    "edge_dihedral": 9,
+    "edge_scale": 1,
+    "edge_topology": 2
+  },
+  "dataset_parts": 35680,
+  "attempted": 35680,
+  "coverage": 1.0,
+  "full_dataset_complete": true,
+  "status_counts": {
+    "ok": 35680
+  },
+  "parts_with_bundles": 35680,
+  "faces": 526069,
+  "shared_edges": 1181349,
+  "parts_with_zero_shared_edges": 49,
+  "parts_with_isolated_faces": 52,
+  "brepcheck_invalid_parts_flagged": [
+    "129582_ea2dcf8a_3",
+    "130022_505982e4_0",
+    "130966_95aacf5a_11",
+    "22122_652e2df7_0",
+    "25815_0e853ad9_27",
+    "29442_365e23df_2",
+    "39792_60786b6c_19",
+    "39793_5193d5ab_10",
+    "44387_1618ffe6_14",
+    "44387_1618ffe6_6",
+    "48475_02526608_3",
+    "77782_3a7b7a3e_0",
+    "93023_5f7a8333_0"
+  ],
+  "face_count_mismatches": 0,
+  "surface_type_counts": {
+    "plane": 317987,
+    "cylinder": 131236,
+    "cone": 10889,
+    "sphere": 4681,
+    "torus": 14415,
+    "bezier": 0,
+    "bspline": 46861,
+    "revolution": 0,
+    "extrusion": 0,
+    "offset": 0,
+    "other": 0
+  },
+  "surface_type_area_share": {
+    "plane": 0.636454,
+    "cylinder": 0.274568,
+    "cone": 0.018531,
+    "sphere": 0.005571,
+    "torus": 0.014632,
+    "bezier": 0.0,
+    "bspline": 0.050244,
+    "revolution": 0.0,
+    "extrusion": 0.0,
+    "offset": 0.0,
+    "other": 0.0
+  },
+  "curve_type_counts": {
+    "line": 764251,
+    "circle": 297666,
+    "ellipse": 11113,
+    "hyperbola": 0,
+    "parabola": 0,
+    "bezier": 0,
+    "bspline": 108319,
+    "offset": 0,
+    "other": 0
+  },
+  "convexity_counts": {
+    "convex": 819558,
+    "concave": 175751,
+    "smooth": 184781,
+    "unknown": 1259
+  },
+  "convexity_by_curve_type": {
+    "line": {
+      "convex": 518299,
+      "concave": 133149,
+      "smooth": 112793,
+      "unknown": 10
+    },
+    "circle": {
+      "convex": 206806,
+      "concave": 29506,
+      "smooth": 61179,
+      "unknown": 175
+    },
+    "ellipse": {
+      "convex": 7720,
+      "concave": 1848,
+      "smooth": 1031,
+      "unknown": 514
+    },
+    "bspline": {
+      "convex": 86733,
+      "concave": 11248,
+      "smooth": 9778,
+      "unknown": 560
+    }
+  },
+  "edges_with_angle_variation_gt_1e-3": 35202,
+  "invalid_measurement_rates": {
+    "face_normal_invalid": 0.0,
+    "face_curvature_invalid": 0.0,
+    "face_area_invalid": 3.8e-06,
+    "edge_dihedral_invalid": 0.0,
+    "edge_length_invalid": 0.0,
+    "edge_convexity_unknown": 0.00106573
+  },
+  "face_sample_methods": {
+    "0": 521031,
+    "1": 4699,
+    "2": 311,
+    "3": 28
+  },
+  "edges_uv_projection_used": 3307,
+  "edges_orientation_not_opposite": 0,
+  "max_reference_discrepancy_rad": 0.0,
+  "non_finite_model_values": 0,
+  "stage03_consistency": {
+    "parts_compared": 35680,
+    "face_count_differences": 0,
+    "shared_edge_differences": 0,
+    "seam_differences": 0,
+    "degenerate_differences": 0,
+    "aggregate_totals": {
+      "faces": {
+        "stage04": 526069,
+        "stage03": 526069,
+        "match": true
+      },
+      "shared_edges": {
+        "stage04": 1181349,
+        "stage03": 1181349,
+        "match": true
+      },
+      "seam_edges": {
+        "stage04": 68012,
+        "stage03": 68012,
+        "match": true
+      },
+      "degenerate_edges": {
+        "stage04": 2306,
+        "stage03": 2306,
+        "match": true
+      }
+    }
+  },
+  "length_scale_mm": {
+    "min": 14.333887129672297,
+    "mean": 25.32664,
+    "median": 25.120595474152907,
+    "p99": 34.43273,
+    "max": 34.641016497787724,
+    "total": 903654.437
+  },
+  "timing_seconds_per_part": {
+    "t_stage": {
+      "min": 0.0006,
+      "mean": 0.00154,
+      "median": 0.0013,
+      "p99": 0.0036,
+      "max": 0.2824,
+      "total": 54.79
+    },
+    "t_read": {
+      "min": 0.004,
+      "mean": 0.03334,
+      "median": 0.0243,
+      "p99": 0.16636,
+      "max": 1.7725,
+      "total": 1189.588
+    },
+    "t_topology": {
+      "min": 0.0001,
+      "mean": 0.0017,
+      "median": 0.001,
+      "p99": 0.0119,
+      "max": 0.0513,
+      "total": 60.561
+    },
+    "t_features": {
+      "min": 0.0047,
+      "mean": 0.05923,
+      "median": 0.0284,
+      "p99": 0.492,
+      "max": 2.5552,
+      "total": 2113.467
+    },
+    "t_face_props": {
+      "min": 0.00038,
+      "mean": 0.01788,
+      "median": 0.00217,
+      "p99": 0.26619,
+      "max": 2.23579,
+      "total": 637.915
+    },
+    "t_faces": {
+      "min": 0.00089,
+      "mean": 0.01322,
+      "median": 0.00789,
+      "p99": 0.08488,
+      "max": 0.36231,
+      "total": 471.686
+    },
+    "t_edges": {
+      "min": 2e-05,
+      "mean": 0.022,
+      "median": 0.01007,
+      "p99": 0.17503,
+      "max": 0.70542,
+      "total": 784.962
+    },
+    "t_total": {
+      "min": 0.0118,
+      "mean": 0.09806,
+      "median": 0.0582,
+      "p99": 0.66222,
+      "max": 3.6066,
+      "total": 3498.771
+    }
+  },
+  "cache": {
+    "path": "data/processed/features/features_v1.1.0.sqlite",
+    "file_bytes": 224907264,
+    "bundle_bytes": 163180893,
+    "mean_bundle_bytes": 4573.5
+  },
+  "representative_rows": {
+    "part_id": "24676_0fd4cd03_0",
+    "faces": [
+      {
+        "face_id": 0,
+        "surf_plane": 0.0,
+        "surf_cylinder": 1.0,
+        "surf_cone": 0.0,
+        "surf_sphere": 0.0,
+        "surf_torus": 0.0,
+        "surf_bezier": 0.0,
+        "surf_bspline": 0.0,
+        "surf_revolution": 0.0,
+        "surf_extrusion": 0.0,
+        "surf_offset": 0.0,
+        "surf_other": 0.0,
+        "area_fraction": 0.03045,
+        "area_over_diag2": 0.02019,
+        "curv_min_scaled": -4.63775,
+        "curv_max_scaled": 0.0,
+        "curvature_valid": 1.0,
+        "centroid_x": -0.0,
+        "centroid_y": 0.08766,
+        "centroid_z": -0.39832,
+        "normal_x": 0.0,
+        "normal_y": -0.0,
+        "normal_z": 1.0,
+        "normal_valid": 1.0,
+        "log_num_edges": 1.38629,
+        "log_num_neighbors": 1.09861,
+        "log_num_wires": 0.69315,
+        "log_num_inner_loops": 0.0,
+        "log_num_seam_edges": 0.69315
+      },
+      {
+        "face_id": 1,
+        "surf_plane": 0.0,
+        "surf_cylinder": 1.0,
+        "surf_cone": 0.0,
+        "surf_sphere": 0.0,
+        "surf_torus": 0.0,
+        "surf_bezier": 0.0,
+        "surf_bspline": 0.0,
+        "surf_revolution": 0.0,
+        "surf_extrusion": 0.0,
+        "surf_offset": 0.0,
+        "surf_other": 0.0,
+        "area_fraction": 0.05438,
+        "area_over_diag2": 0.03605,
+        "curv_min_scaled": -0.0,
+        "curv_max_scaled": 3.36588,
+        "curvature_valid": 1.0,
+        "centroid_x": -0.0,
+        "centroid_y": 0.11879,
+        "centroid_z": -0.42945,
+        "normal_x": 0.0,
+        "normal_y": 0.70711,
+        "normal_z": -0.70711,
+        "normal_valid": 1.0,
+        "log_num_edges": 1.60944,
+        "log_num_neighbors": 1.60944,
+        "log_num_wires": 0.69315,
+        "log_num_inner_loops": 0.0,
+        "log_num_seam_edges": 0.0
+      },
+      {
+        "face_id": 2,
+        "surf_plane": 1.0,
+        "surf_cylinder": 0.0,
+        "surf_cone": 0.0,
+        "surf_sphere": 0.0,
+        "surf_torus": 0.0,
+        "surf_bezier": 0.0,
+        "surf_bspline": 0.0,
+        "surf_revolution": 0.0,
+        "surf_extrusion": 0.0,
+        "surf_offset": 0.0,
+        "surf_other": 0.0,
+        "area_fraction": 0.0549,
+        "area_over_diag2": 0.03639,
+        "curv_min_scaled": -0.0,
+        "curv_max_scaled": -0.0,
+        "curvature_valid": 1.0,
+        "centroid_x": -0.0,
+        "centroid_y": 0.05902,
+        "centroid_z": -0.2719,
+        "normal_x": 0.0,
+        "normal_y": 0.70711,
+        "normal_z": 0.70711,
+        "normal_valid": 1.0,
+        "log_num_edges": 1.60944,
+        "log_num_neighbors": 1.60944,
+        "log_num_wires": 0.69315,
+        "log_num_inner_loops": 0.0,
+        "log_num_seam_edges": 0.0
+      }
+    ],
+    "shared_edges": [
+      {
+        "edge_id": 1,
+        "faces": [
+          0,
+          7
+        ],
+        "curve_line": 0.0,
+        "curve_circle": 1.0,
+        "curve_ellipse": 0.0,
+        "curve_hyperbola": 0.0,
+        "curve_parabola": 0.0,
+        "curve_bezier": 0.0,
+        "curve_bspline": 0.0,
+        "curve_offset": 0.0,
+        "curve_other": 0.0,
+        "sin_angle": 1.0,
+        "cos_angle": 0.0,
+        "convexity_convex": 1.0,
+        "convexity_concave": 0.0,
+        "convexity_smooth": 0.0,
+        "convexity_unknown": 0.0,
+        "tangent": 0.0,
+        "angle_variation": 0.0,
+        "dihedral_valid": 1.0,
+        "length_over_diag": 0.12165,
+        "closed_loop": 1.0,
+        "log_parallel_edges": 0.0
+      },
+      {
+        "edge_id": 2,
+        "faces": [
+          0,
+          8
+        ],
+        "curve_line": 0.0,
+        "curve_circle": 1.0,
+        "curve_ellipse": 0.0,
+        "curve_hyperbola": 0.0,
+        "curve_parabola": 0.0,
+        "curve_bezier": 0.0,
+        "curve_bspline": 0.0,
+        "curve_offset": 0.0,
+        "curve_other": 0.0,
+        "sin_angle": 1.0,
+        "cos_angle": 0.0,
+        "convexity_convex": 1.0,
+        "convexity_concave": 0.0,
+        "convexity_smooth": 0.0,
+        "convexity_unknown": 0.0,
+        "tangent": 0.0,
+        "angle_variation": 0.0,
+        "dihedral_valid": 1.0,
+        "length_over_diag": 0.12165,
+        "closed_loop": 1.0,
+        "log_parallel_edges": 0.0
+      },
+      {
+        "edge_id": 3,
+        "faces": [
+          1,
+          7
+        ],
+        "curve_line": 0.0,
+        "curve_circle": 1.0,
+        "curve_ellipse": 0.0,
+        "curve_hyperbola": 0.0,
+        "curve_parabola": 0.0,
+        "curve_bezier": 0.0,
+        "curve_bspline": 0.0,
+        "curve_offset": 0.0,
+        "curve_other": 0.0,
+        "sin_angle": 1.0,
+        "cos_angle": 0.0,
+        "convexity_convex": 1.0,
+        "convexity_concave": 0.0,
+        "convexity_smooth": 0.0,
+        "convexity_unknown": 0.0,
+        "tangent": 0.0,
+        "angle_variation": 0.0,
+        "dihedral_valid": 1.0,
+        "length_over_diag": 0.21723,
+        "closed_loop": 0.0,
+        "log_parallel_edges": 0.0
+      }
+    ]
+  },
+  "runs": [
+    {
+      "started": 1797110157.643093,
+      "finished": 1797111009.3713603,
+      "args": "{\"all\": true, \"limit\": null, \"part_id\": null, \"stage03_unusual\": false, \"seed\": null, \"no_largest\": false, \"workers\": 5, \"resume\": false, \"retry_failed\": false, \"source\": \"zip\", \"no_brepcheck\": false, \"timeout\": 300.0, \"tasks_per_child\": 500, \"store\": null, \"export_only\": false, \"no_export\": false}",
+      "attempted": 35680,
+      "elapsed": 851.727412799999
+    }
+  ]
+}

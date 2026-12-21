@@ -1,0 +1,27 @@
+{
+ "completed_runs": 18,
+ "expected_runs": 18,
+ "data_checks": {
+  "face_only_edge_aware": {
+   "train_membership_matches_manifest": true,
+   "train_fast_batches_equal_pyg": true,
+   "val_membership_matches_manifest": true,
+   "val_fast_batches_equal_pyg": true,
+   "train_class_counts_match_stage07": true,
+   "val_class_counts_match_stage07": true
+  },
+  "full": {
+   "train_membership_matches_manifest": true,
+   "train_fast_batches_equal_pyg": true,
+   "val_membership_matches_manifest": true,
+   "val_fast_batches_equal_pyg": true,
+   "train_class_counts_match_stage07": true,
+   "val_class_counts_match_stage07": true
+  },
+  "mlp_faces_equal_graph_nodes": true,
+  "full_graphs_share_edges_and_labels": true
+ },
+ "guarded_test_requests": 0,
+ "allow_test": false,
+ "script_wall_s": 543.9
+}

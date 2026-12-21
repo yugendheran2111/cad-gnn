@@ -1,0 +1,11 @@
+{
+ "original": "Showing Original CAD.",
+ "prediction": "Showing Prediction.",
+ "graph": "Showing Graph view.",
+ "confidence": "Showing Confidence map. Scores are uncalibrated softmax outputs of the model, not probabilities that a prediction is correct.",
+ "cut_faces": "Highlighted 22 faces predicted as cut (CutSide + CutEnd); 39 other faces ghosted.",
+ "fillets": "Highlighted 13 faces predicted as Fillet; 48 other faces ghosted.",
+ "chamfers": "Highlighted 17 faces predicted as Chamfer; 44 other faces ghosted.",
+ "query_demo": "Highlighted 11 cylindrical faces predicted as cut (CutSide + CutEnd); 50 other faces ghosted.",
+ "face_inspection": "Face 49 has 8 neighbouring faces: 26, 27, 28, 29, 30, 31, 32, 33. They share 8 CAD edges."
+}

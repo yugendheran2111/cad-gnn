@@ -1,0 +1,42 @@
+experiment: B
+label: No-message GINE
+description: GINE architecture with empty edge_index/edge_attr (no neighbours)
+model: FaceGINE
+preset: face_only_edge_aware
+graph_inputs_from: face_only_edge_aware
+edge_input: empty
+architecture:
+  node_dim: 23
+  edge_dim: 21
+  num_classes: 8
+  hidden_dim: 64
+  num_layers: 3
+  dropout: 0.2
+  preset: face_only_edge_aware
+  name: FaceGINE
+batch: 256 graphs
+seeds:
+- 42
+- 123
+- 2026
+parameters_total: 35787
+parameters_active: 31563
+optimizer:
+  optimizer: AdamW
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  max_epochs: 100
+  early_stopping_patience: 15
+  min_delta: 0.0001
+  scheduler:
+    name: ReduceLROnPlateau
+    mode: max
+    factor: 0.5
+    patience: 5
+    min_lr: 1.0e-06
+  dtype: float32
+class_weights: inverse_sqrt
+checkpoints:
+  '42': checkpoints/ablation/B_no_message_seed42/best.pt
+  '123': checkpoints/ablation/B_no_message_seed123/best.pt
+  '2026': checkpoints/ablation/B_no_message_seed2026/best.pt

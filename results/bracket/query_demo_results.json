@@ -1,0 +1,1740 @@
+{
+ "part": "assets/cad_models/mounting_bracket.step",
+ "engine": "deterministic rule-based parser (cad_gnn.queries); no language model",
+ "thresholds": {
+  "low_score": 0.6,
+  "high_score": 0.9
+ },
+ "results": [
+  {
+   "ok": true,
+   "message": "The part has 61 B-Rep faces.",
+   "command": {
+    "intent": "count_faces",
+    "text": "How many faces are there?",
+    "normalized": "how many faces are there",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": null,
+    "reason": null
+   },
+   "faces": [],
+   "count": 61,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Highlighted 22 faces predicted as cut (CutSide + CutEnd); 39 other faces ghosted. Switched to Prediction.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show cut faces",
+    "normalized": "show cut faces",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": [
+      "CutEnd",
+      "CutSide"
+     ],
+     "surface_types": null,
+     "area_mm2": null,
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    2,
+    6,
+    9,
+    13,
+    21,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    37,
+    49,
+    50,
+    51,
+    52,
+    58,
+    59,
+    60
+   ],
+   "count": 22,
+   "suggestions": [],
+   "data": {
+    "by_class": {
+     "CutSide": 17,
+     "CutEnd": 5
+    }
+   }
+  },
+  {
+   "ok": true,
+   "message": "Highlighted 17 faces predicted as CutSide; 44 other faces ghosted.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show CutSide",
+    "normalized": "show cutside",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": [
+      "CutSide"
+     ],
+     "surface_types": null,
+     "area_mm2": null,
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    6,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    37,
+    50,
+    51,
+    52,
+    58,
+    59,
+    60
+   ],
+   "count": 17,
+   "suggestions": [],
+   "data": {
+    "by_class": {
+     "CutSide": 17
+    }
+   }
+  },
+  {
+   "ok": true,
+   "message": "Highlighted 13 faces predicted as Fillet; 48 other faces ghosted.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show fillets",
+    "normalized": "show fillets",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": [
+      "Fillet"
+     ],
+     "surface_types": null,
+     "area_mm2": null,
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    3,
+    4,
+    7,
+    11,
+    15,
+    19,
+    23,
+    40,
+    41,
+    43,
+    45,
+    47,
+    48
+   ],
+   "count": 13,
+   "suggestions": [],
+   "data": {
+    "by_class": {
+     "Fillet": 13
+    }
+   }
+  },
+  {
+   "ok": true,
+   "message": "Highlighted 17 faces predicted as Chamfer; 44 other faces ghosted.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show chamfers",
+    "normalized": "show chamfers",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": [
+      "Chamfer"
+     ],
+     "surface_types": null,
+     "area_mm2": null,
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    1,
+    5,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    34,
+    35,
+    36,
+    54,
+    56,
+    57
+   ],
+   "count": 17,
+   "suggestions": [],
+   "data": {
+    "by_class": {
+     "Chamfer": 17
+    }
+   }
+  },
+  {
+   "ok": true,
+   "message": "No faces predicted as revolve (RevolveSide + RevolveEnd) found; the view is unchanged.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show revolved faces",
+    "normalized": "show revolved faces",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": [
+      "RevolveEnd",
+      "RevolveSide"
+     ],
+     "surface_types": null,
+     "area_mm2": null,
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [],
+   "count": 0,
+   "suggestions": [
+    "Show everything",
+    "Show predictions"
+   ],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Highlighted 30 faces predicted as Fillet or Chamfer; 31 other faces ghosted.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show fillets and chamfers",
+    "normalized": "show fillets and chamfers",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": [
+      "Chamfer",
+      "Fillet"
+     ],
+     "surface_types": null,
+     "area_mm2": null,
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    22,
+    23,
+    24,
+    34,
+    35,
+    36,
+    40,
+    41,
+    43,
+    45,
+    47,
+    48,
+    54,
+    56,
+    57
+   ],
+   "count": 30,
+   "suggestions": [],
+   "data": {
+    "by_class": {
+     "Fillet": 13,
+     "Chamfer": 17
+    }
+   }
+  },
+  {
+   "ok": true,
+   "message": "Highlighted 3 faces predicted as ExtrudeEnd; 58 other faces ghosted.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show extrusion end faces",
+    "normalized": "show extrusion end faces",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": [
+      "ExtrudeEnd"
+     ],
+     "surface_types": null,
+     "area_mm2": null,
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    0,
+    39,
+    53
+   ],
+   "count": 3,
+   "suggestions": [],
+   "data": {
+    "by_class": {
+     "ExtrudeEnd": 3
+    }
+   }
+  },
+  {
+   "ok": true,
+   "message": "Showing all 61 faces.",
+   "command": {
+    "intent": "show_all",
+    "text": "Show everything",
+    "normalized": "show everything",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": null,
+    "reason": null
+   },
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+   ],
+   "count": 61,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Hid 22 faces predicted as cut (CutSide + CutEnd); 39 faces remain visible. Say 'show everything' to restore.",
+   "command": {
+    "intent": "hide_faces",
+    "text": "Hide cut faces",
+    "normalized": "hide cut faces",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": [
+      "CutEnd",
+      "CutSide"
+     ],
+     "surface_types": null,
+     "area_mm2": null,
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    22,
+    23,
+    24,
+    34,
+    35,
+    36,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    53,
+    54,
+    55,
+    56,
+    57
+   ],
+   "count": 22,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Showing all 61 faces.",
+   "command": {
+    "intent": "show_all",
+    "text": "Show everything",
+    "normalized": "show everything",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": null,
+    "reason": null
+   },
+   "faces": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+   ],
+   "count": 61,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Found 26 planar faces; 35 other faces ghosted.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show planar faces",
+    "normalized": "show planar faces",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": null,
+     "surface_types": [
+      "plane"
+     ],
+     "area_mm2": null,
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    0,
+    2,
+    5,
+    6,
+    8,
+    9,
+    12,
+    13,
+    16,
+    17,
+    20,
+    21,
+    24,
+    25,
+    26,
+    29,
+    30,
+    33,
+    38,
+    39,
+    42,
+    44,
+    46,
+    49,
+    53,
+    55
+   ],
+   "count": 26,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Found 24 cylindrical faces; 37 other faces ghosted.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show cylindrical faces",
+    "normalized": "show cylindrical faces",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": null,
+     "surface_types": [
+      "cylinder"
+     ],
+     "area_mm2": null,
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    3,
+    4,
+    7,
+    11,
+    15,
+    19,
+    23,
+    27,
+    28,
+    31,
+    32,
+    37,
+    40,
+    41,
+    43,
+    45,
+    47,
+    48,
+    50,
+    51,
+    52,
+    58,
+    59,
+    60
+   ],
+   "count": 24,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Found 35 curved (non-planar) faces; 26 other faces ghosted.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show curved faces",
+    "normalized": "show curved faces",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": null,
+     "surface_types": [
+      "bezier",
+      "bspline",
+      "cone",
+      "cylinder",
+      "extrusion",
+      "offset",
+      "revolution",
+      "sphere",
+      "torus"
+     ],
+     "area_mm2": null,
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    1,
+    3,
+    4,
+    7,
+    10,
+    11,
+    14,
+    15,
+    18,
+    19,
+    22,
+    23,
+    27,
+    28,
+    31,
+    32,
+    34,
+    35,
+    36,
+    37,
+    40,
+    41,
+    43,
+    45,
+    47,
+    48,
+    50,
+    51,
+    52,
+    54,
+    56,
+    57,
+    58,
+    59,
+    60
+   ],
+   "count": 35,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Found 35 faces with area > 100 mm²; 26 other faces ghosted.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show faces larger than 100 mm²",
+    "normalized": "show faces larger than 100 mm2",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": null,
+     "surface_types": null,
+     "area_mm2": "> 100 mm²",
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    19,
+    20,
+    21,
+    25,
+    26,
+    33,
+    37,
+    38,
+    39,
+    42,
+    44,
+    46,
+    49,
+    50,
+    51,
+    52,
+    53,
+    55,
+    57,
+    58,
+    59,
+    60
+   ],
+   "count": 35,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Found 16 faces with area < 50 mm²; 45 other faces ghosted.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show faces smaller than 50 mm²",
+    "normalized": "show faces smaller than 50 mm2",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": null,
+     "surface_types": null,
+     "area_mm2": "< 50 mm²",
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    1,
+    4,
+    8,
+    10,
+    14,
+    18,
+    22,
+    23,
+    24,
+    27,
+    28,
+    31,
+    32,
+    34,
+    35,
+    36
+   ],
+   "count": 16,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Face 53 is the largest face: plane, 9,254.9 mm², predicted ExtrudeEnd (score 90.0 %).",
+   "command": {
+    "intent": "extreme_face",
+    "text": "Show the largest face",
+    "normalized": "show the largest face",
+    "face": null,
+    "use_selected": false,
+    "target": "largest",
+    "filter": null,
+    "reason": null
+   },
+   "faces": [
+    53
+   ],
+   "count": 1,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Face 22 is the smallest valid face: cone, 17.5 mm², predicted Chamfer (score 99.8 %).",
+   "command": {
+    "intent": "extreme_face",
+    "text": "Show the smallest valid face",
+    "normalized": "show the smallest valid face",
+    "face": null,
+    "use_selected": false,
+    "target": "smallest",
+    "filter": null,
+    "reason": null
+   },
+   "faces": [
+    22
+   ],
+   "count": 1,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Found 7 faces with > 4 neighbours; 54 other faces ghosted.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show faces with more than 4 neighbours",
+    "normalized": "show faces with more than 4 neighbours",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": null,
+     "surface_types": null,
+     "area_mm2": null,
+     "score": null,
+     "neighbours": "> 4"
+    },
+    "reason": null
+   },
+   "faces": [
+    0,
+    6,
+    25,
+    38,
+    39,
+    49,
+    53
+   ],
+   "count": 7,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Highlighted 11 cylindrical faces predicted as cut (CutSide + CutEnd); 50 other faces ghosted.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show cylindrical cut faces",
+    "normalized": "show cylindrical cut faces",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": [
+      "CutEnd",
+      "CutSide"
+     ],
+     "surface_types": [
+      "cylinder"
+     ],
+     "area_mm2": null,
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    27,
+    28,
+    31,
+    32,
+    37,
+    50,
+    51,
+    52,
+    58,
+    59,
+    60
+   ],
+   "count": 11,
+   "suggestions": [],
+   "data": {
+    "by_class": {
+     "CutSide": 11,
+     "CutEnd": 0
+    }
+   }
+  },
+  {
+   "ok": true,
+   "message": "Highlighted 9 planar faces predicted as extrusion (ExtrudeSide + ExtrudeEnd); 52 other faces ghosted.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show planar extrusion faces",
+    "normalized": "show planar extrusion faces",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": [
+      "ExtrudeEnd",
+      "ExtrudeSide"
+     ],
+     "surface_types": [
+      "plane"
+     ],
+     "area_mm2": null,
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    0,
+    17,
+    38,
+    39,
+    42,
+    44,
+    46,
+    53,
+    55
+   ],
+   "count": 9,
+   "suggestions": [],
+   "data": {
+    "by_class": {
+     "ExtrudeSide": 6,
+     "ExtrudeEnd": 3
+    }
+   }
+  },
+  {
+   "ok": true,
+   "message": "Highlighted 3 faces predicted as Fillet, with top score < 80 %; 58 other faces ghosted. Scores are uncalibrated softmax values.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show fillets below 80% confidence",
+    "normalized": "show fillets below 80 % confidence",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": [
+      "Fillet"
+     ],
+     "surface_types": null,
+     "area_mm2": null,
+     "score": "< 80%",
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    4,
+    11,
+    23
+   ],
+   "count": 3,
+   "suggestions": [],
+   "data": {
+    "by_class": {
+     "Fillet": 3
+    }
+   }
+  },
+  {
+   "ok": true,
+   "message": "Highlighted 17 uncertain faces with top score < 60 %; 44 other faces ghosted. Switched to Confidence map. Scores are uncalibrated softmax values.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show uncertain faces",
+    "normalized": "show uncertain faces",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": null,
+     "surface_types": null,
+     "area_mm2": null,
+     "score": "< 60%",
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    9,
+    13,
+    17,
+    21,
+    23,
+    25,
+    27,
+    28,
+    31,
+    32,
+    39,
+    59
+   ],
+   "count": 17,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Highlighted 26 high-confidence faces with top score ≥ 90 %; 35 other faces ghosted. Scores are uncalibrated softmax values.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show high confidence faces",
+    "normalized": "show high confidence faces",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": null,
+     "surface_types": null,
+     "area_mm2": null,
+     "score": "≥ 90%",
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    1,
+    3,
+    7,
+    8,
+    10,
+    12,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    22,
+    24,
+    26,
+    29,
+    30,
+    33,
+    34,
+    35,
+    36,
+    49,
+    53,
+    54,
+    56,
+    57
+   ],
+   "count": 26,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Highlighted 26 faces with top score > 90 %; 35 other faces ghosted. Scores are uncalibrated softmax values.",
+   "command": {
+    "intent": "show_faces",
+    "text": "Show predictions above 90%",
+    "normalized": "show predictions above 90 %",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": null,
+     "surface_types": null,
+     "area_mm2": null,
+     "score": "> 90%",
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    1,
+    3,
+    7,
+    8,
+    10,
+    12,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    22,
+    24,
+    26,
+    29,
+    30,
+    33,
+    34,
+    35,
+    36,
+    49,
+    53,
+    54,
+    56,
+    57
+   ],
+   "count": 26,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "There are 22 faces predicted as cut (CutSide + CutEnd) (CutSide 17, CutEnd 5). This counts B-Rep faces, not physical features or CAD operations: one fillet, hole or cut usually spans several faces.",
+   "command": {
+    "intent": "count_faces",
+    "text": "How many cut faces are there?",
+    "normalized": "how many cut faces are there",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": [
+      "CutEnd",
+      "CutSide"
+     ],
+     "surface_types": null,
+     "area_mm2": null,
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    2,
+    6,
+    9,
+    13,
+    21,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    37,
+    49,
+    50,
+    51,
+    52,
+    58,
+    59,
+    60
+   ],
+   "count": 22,
+   "suggestions": [],
+   "data": {
+    "by_class": {
+     "CutSide": 17,
+     "CutEnd": 5
+    }
+   }
+  },
+  {
+   "ok": true,
+   "message": "There are 13 faces predicted as Fillet. This counts B-Rep faces, not physical features or CAD operations: one fillet, hole or cut usually spans several faces.",
+   "command": {
+    "intent": "count_faces",
+    "text": "How many fillets are there?",
+    "normalized": "how many fillets are there",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": [
+      "Fillet"
+     ],
+     "surface_types": null,
+     "area_mm2": null,
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    3,
+    4,
+    7,
+    11,
+    15,
+    19,
+    23,
+    40,
+    41,
+    43,
+    45,
+    47,
+    48
+   ],
+   "count": 13,
+   "suggestions": [],
+   "data": {
+    "by_class": {
+     "Fillet": 13
+    }
+   }
+  },
+  {
+   "ok": true,
+   "message": "There are 22 faces predicted as cut (CutSide + CutEnd) (CutSide 17, CutEnd 5). This counts B-Rep faces, not physical features or CAD operations: one fillet, hole or cut usually spans several faces. Holes are not a model class: hole walls are usually predicted as cut faces, but this face count is not a hole count.",
+   "command": {
+    "intent": "count_faces",
+    "text": "How many holes are there?",
+    "normalized": "how many holes are there",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": {
+     "predicted_classes": [
+      "CutEnd",
+      "CutSide"
+     ],
+     "surface_types": null,
+     "area_mm2": null,
+     "score": null,
+     "neighbours": null
+    },
+    "reason": null
+   },
+   "faces": [
+    2,
+    6,
+    9,
+    13,
+    21,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    37,
+    49,
+    50,
+    51,
+    52,
+    58,
+    59,
+    60
+   ],
+   "count": 22,
+   "suggestions": [],
+   "data": {
+    "by_class": {
+     "CutSide": 17,
+     "CutEnd": 5
+    }
+   }
+  },
+  {
+   "ok": true,
+   "message": "The mean top-class score over 61 faces is 78.8 % (median 85.0 %, minimum 38.7 %). Scores are uncalibrated softmax outputs of the model, not probabilities that a prediction is correct.",
+   "command": {
+    "intent": "average_score",
+    "text": "What is the average prediction score?",
+    "normalized": "what is the average prediction score",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": null,
+    "reason": null
+   },
+   "faces": [],
+   "count": null,
+   "suggestions": [],
+   "data": {
+    "mean": 0.7876600027084351,
+    "median": 0.8502693772315979,
+    "min": 0.3868890702724457
+   }
+  },
+  {
+   "ok": true,
+   "message": "Face 25 is the least confident face: plane, 646.5 mm², predicted CutSide (score 38.7 %). Top 3: CutSide 38.7 %, ExtrudeSide 37.5 %, CutEnd 12.7 %. Scores are uncalibrated softmax values.",
+   "command": {
+    "intent": "extreme_face",
+    "text": "Show the least confident face",
+    "normalized": "show the least confident face",
+    "face": null,
+    "use_selected": false,
+    "target": "least_confident",
+    "filter": null,
+    "reason": null
+   },
+   "faces": [
+    25
+   ],
+   "count": 1,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Face 3 is the most confident face: cylinder, 243.7 mm², predicted Fillet (score 99.9 %). Top 3: Fillet 99.9 %, ExtrudeSide 0.1 %, RevolveSide 0.0 %. Scores are uncalibrated softmax values.",
+   "command": {
+    "intent": "extreme_face",
+    "text": "Show the most confident face",
+    "normalized": "show the most confident face",
+    "face": null,
+    "use_selected": false,
+    "target": "most_confident",
+    "filter": null,
+    "reason": null
+   },
+   "faces": [
+    3
+   ],
+   "count": 1,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "The total surface area is 37,932.4 mm² over 61 faces.",
+   "command": {
+    "intent": "total_area",
+    "text": "What is the total surface area?",
+    "normalized": "what is the total surface area",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": null,
+    "reason": null
+   },
+   "faces": [],
+   "count": null,
+   "suggestions": [],
+   "data": {
+    "total_area_mm2": 37932.38818614193
+   }
+  },
+  {
+   "ok": false,
+   "message": "Ground truth is unavailable for this part: Original demonstration part: no verified face-level labels exist, so ground truth and error analysis are unavailable. The display mode was not changed.",
+   "command": {
+    "intent": "set_mode",
+    "text": "Show ground truth",
+    "normalized": "show ground truth",
+    "face": null,
+    "use_selected": false,
+    "target": "ground_truth",
+    "filter": null,
+    "reason": null
+   },
+   "faces": [],
+   "count": null,
+   "suggestions": [
+    "Show neighbours of the selected face",
+    "Show cut faces",
+    "Show fillets",
+    "Show chamfers"
+   ],
+   "data": {}
+  },
+  {
+   "ok": false,
+   "message": "Error analysis is unavailable for this part: Original demonstration part: no verified face-level labels exist, so ground truth and error analysis are unavailable. The display mode was not changed.",
+   "command": {
+    "intent": "set_mode",
+    "text": "Show errors",
+    "normalized": "show errors",
+    "face": null,
+    "use_selected": false,
+    "target": "error",
+    "filter": null,
+    "reason": null
+   },
+   "faces": [],
+   "count": null,
+   "suggestions": [
+    "Show neighbours of the selected face",
+    "Show cut faces",
+    "Show fillets",
+    "Show chamfers"
+   ],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Face 49: plane surface, area 850.3 mm², 8 neighbours, 8 boundary edges. Top 3: CutEnd 95.6 %, ExtrudeEnd 4.0 %, RevolveSide 0.2 %.",
+   "command": {
+    "intent": "face_details",
+    "text": "Show details of face 49",
+    "normalized": "show details of face 49",
+    "face": 49,
+    "use_selected": false,
+    "target": null,
+    "filter": null,
+    "reason": null
+   },
+   "faces": [
+    49
+   ],
+   "count": 1,
+   "suggestions": [],
+   "data": {
+    "face_info": {
+     "face_id": 49,
+     "surface_type": "plane",
+     "area_mm2": 850.2654824574367,
+     "area_fraction": 0.022415289655327797,
+     "adjacent_faces": 8,
+     "boundary_edges": 8,
+     "inner_loops": 0,
+     "curvature_per_mm": [
+      -0.0,
+      -0.0
+     ],
+     "predicted": "CutEnd",
+     "score": 0.9560951590538025,
+     "top3": [
+      [
+       "CutEnd",
+       0.9560951590538025
+      ],
+      [
+       "ExtrudeEnd",
+       0.03999275714159012
+      ],
+      [
+       "RevolveSide",
+       0.0020260114688426256
+      ]
+     ],
+     "rendered": true
+    }
+   }
+  },
+  {
+   "ok": true,
+   "message": "Face 49 has 8 neighbouring faces: 26, 27, 28, 29, 30, 31, 32, 33. They share 8 CAD edges.",
+   "command": {
+    "intent": "neighbours",
+    "text": "Show neighbours of face 49",
+    "normalized": "show neighbours of face 49",
+    "face": 49,
+    "use_selected": false,
+    "target": null,
+    "filter": null,
+    "reason": null
+   },
+   "faces": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+   ],
+   "count": 8,
+   "suggestions": [],
+   "data": {
+    "face": 49,
+    "shared_edges": [
+     91,
+     93,
+     96,
+     97,
+     99,
+     101,
+     103,
+     105
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "message": "Face 49 shares 8 CAD edges with 8 faces (edge ids 91, 93, 96, 97, 99, 101, 103, 105; drawn in amber). Parallel edges between the same pair of faces are kept distinct.",
+   "command": {
+    "intent": "shared_edges",
+    "text": "Show shared edges of face 49",
+    "normalized": "show shared edges of face 49",
+    "face": 49,
+    "use_selected": false,
+    "target": null,
+    "filter": null,
+    "reason": null
+   },
+   "faces": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+   ],
+   "count": 8,
+   "suggestions": [],
+   "data": {
+    "face": 49,
+    "shared_edges": [
+     91,
+     93,
+     96,
+     97,
+     99,
+     101,
+     103,
+     105
+    ]
+   }
+  },
+  {
+   "ok": true,
+   "message": "Face 49 has 8 neighbouring faces (26, 27, 28, 29, 30, 31, 32, 33).",
+   "command": {
+    "intent": "count_neighbours",
+    "text": "How many neighbours does face 49 have?",
+    "normalized": "how many neighbours does face 49 have",
+    "face": 49,
+    "use_selected": false,
+    "target": null,
+    "filter": null,
+    "reason": null
+   },
+   "faces": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+   ],
+   "count": 8,
+   "suggestions": [],
+   "data": {}
+  },
+  {
+   "ok": false,
+   "message": "Face 999 does not exist: valid face ids are 0 to 60 (zero-based).",
+   "command": {
+    "intent": "select_face",
+    "text": "Select face 999",
+    "normalized": "select face 999",
+    "face": 999,
+    "use_selected": false,
+    "target": null,
+    "filter": null,
+    "reason": null
+   },
+   "faces": [],
+   "count": null,
+   "suggestions": [
+    "Show neighbours of the selected face",
+    "Show cut faces",
+    "Show fillets",
+    "Show chamfers"
+   ],
+   "data": {}
+  },
+  {
+   "ok": false,
+   "message": "Not supported: Holes are not one of the model's classes. Hole walls are usually predicted as cut faces. Try one of the suggestions or type 'help'.",
+   "command": {
+    "intent": "unsupported",
+    "text": "Show holes",
+    "normalized": "show holes",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": null,
+    "reason": "Holes are not one of the model's classes. Hole walls are usually predicted as cut faces."
+   },
+   "faces": [],
+   "count": null,
+   "suggestions": [
+    "Show neighbours of the selected face",
+    "Show cut faces",
+    "Show fillets",
+    "Show chamfers"
+   ],
+   "data": {}
+  },
+  {
+   "ok": false,
+   "message": "Not supported: OR between different kinds of condition is ambiguous. Combine conditions with AND (e.g. 'show cylindrical cut faces') or run two queries. Try one of the suggestions or type 'help'.",
+   "command": {
+    "intent": "unsupported",
+    "text": "Show planar faces or fillets",
+    "normalized": "show planar faces or fillets",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": null,
+    "reason": "OR between different kinds of condition is ambiguous. Combine conditions with AND (e.g. 'show cylindrical cut faces') or run two queries."
+   },
+   "faces": [],
+   "count": null,
+   "suggestions": [
+    "Show neighbours of the selected face",
+    "Show cut faces",
+    "Show fillets",
+    "Show chamfers"
+   ],
+   "data": {}
+  },
+  {
+   "ok": false,
+   "message": "Not supported: I did not recognise this request. Try one of the suggestions or type 'help'.",
+   "command": {
+    "intent": "unsupported",
+    "text": "Make it blue",
+    "normalized": "make it blue",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": null,
+    "reason": "I did not recognise this request."
+   },
+   "faces": [],
+   "count": null,
+   "suggestions": [
+    "Show neighbours of the selected face",
+    "Show cut faces",
+    "Show fillets",
+    "Show chamfers"
+   ],
+   "data": {}
+  },
+  {
+   "ok": true,
+   "message": "Reset everything: all 61 faces visible, selection cleared, Prediction, isometric view.",
+   "command": {
+    "intent": "reset_all",
+    "text": "Reset everything",
+    "normalized": "reset everything",
+    "face": null,
+    "use_selected": false,
+    "target": null,
+    "filter": null,
+    "reason": null
+   },
+   "faces": [],
+   "count": null,
+   "suggestions": [],
+   "data": {}
+  }
+ ]
+}

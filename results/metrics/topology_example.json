@@ -1,0 +1,793 @@
+{
+ "summary": {
+  "part_id": "24676_0fd4cd03_0",
+  "num_faces": 9,
+  "num_edges": 21,
+  "num_vertices": 14,
+  "num_solids": 1,
+  "num_shells": 1,
+  "num_wires": 11,
+  "num_compounds": 0,
+  "num_occurrences": 42,
+  "edges_manifold": 20,
+  "edges_boundary": 0,
+  "edges_seam": 1,
+  "edges_degenerate": 0,
+  "edges_non_manifold": 0,
+  "edges_free": 0,
+  "seam_edges_any": 1,
+  "adjacency_entries": 20,
+  "adjacent_face_pairs": 20,
+  "multi_edge_face_pairs": 0,
+  "repeated_seam_occurrences": 1,
+  "repeated_nonseam_occurrences": 0,
+  "isolated_faces": 0,
+  "max_face_degree": 7,
+  "mean_face_degree": 4.4444
+ },
+ "part_id": "24676_0fd4cd03_0",
+ "face_edges": {
+  "0": [
+   0,
+   1,
+   2
+  ],
+  "1": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "2": [
+   7,
+   6,
+   8,
+   9
+  ],
+  "3": [
+   10,
+   9,
+   11,
+   12
+  ],
+  "4": [
+   13,
+   12,
+   14,
+   15
+  ],
+  "5": [
+   16,
+   15,
+   17,
+   18
+  ],
+  "6": [
+   19,
+   18,
+   20,
+   4
+  ],
+  "7": [
+   19,
+   3,
+   7,
+   10,
+   13,
+   16,
+   1
+  ],
+  "8": [
+   20,
+   17,
+   14,
+   11,
+   8,
+   5,
+   2
+  ]
+ },
+ "face_neighbors": {
+  "0": [
+   7,
+   8
+  ],
+  "1": [
+   2,
+   6,
+   7,
+   8
+  ],
+  "2": [
+   1,
+   3,
+   7,
+   8
+  ],
+  "3": [
+   2,
+   4,
+   7,
+   8
+  ],
+  "4": [
+   3,
+   5,
+   7,
+   8
+  ],
+  "5": [
+   4,
+   6,
+   7,
+   8
+  ],
+  "6": [
+   1,
+   5,
+   7,
+   8
+  ],
+  "7": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "8": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "edge_faces": {
+  "0": [
+   0
+  ],
+  "1": [
+   0,
+   7
+  ],
+  "2": [
+   0,
+   8
+  ],
+  "3": [
+   1,
+   7
+  ],
+  "4": [
+   1,
+   6
+  ],
+  "5": [
+   1,
+   8
+  ],
+  "6": [
+   1,
+   2
+  ],
+  "7": [
+   2,
+   7
+  ],
+  "8": [
+   2,
+   8
+  ],
+  "9": [
+   2,
+   3
+  ],
+  "10": [
+   3,
+   7
+  ],
+  "11": [
+   3,
+   8
+  ],
+  "12": [
+   3,
+   4
+  ],
+  "13": [
+   4,
+   7
+  ],
+  "14": [
+   4,
+   8
+  ],
+  "15": [
+   4,
+   5
+  ],
+  "16": [
+   5,
+   7
+  ],
+  "17": [
+   5,
+   8
+  ],
+  "18": [
+   5,
+   6
+  ],
+  "19": [
+   6,
+   7
+  ],
+  "20": [
+   6,
+   8
+  ]
+ },
+ "edge_kind": {
+  "0": "seam",
+  "1": "manifold",
+  "2": "manifold",
+  "3": "manifold",
+  "4": "manifold",
+  "5": "manifold",
+  "6": "manifold",
+  "7": "manifold",
+  "8": "manifold",
+  "9": "manifold",
+  "10": "manifold",
+  "11": "manifold",
+  "12": "manifold",
+  "13": "manifold",
+  "14": "manifold",
+  "15": "manifold",
+  "16": "manifold",
+  "17": "manifold",
+  "18": "manifold",
+  "19": "manifold",
+  "20": "manifold"
+ },
+ "edge_vertices": {
+  "0": [
+   0,
+   1
+  ],
+  "1": [
+   1,
+   1
+  ],
+  "2": [
+   0,
+   0
+  ],
+  "3": [
+   2,
+   3
+  ],
+  "4": [
+   2,
+   4
+  ],
+  "5": [
+   5,
+   4
+  ],
+  "6": [
+   3,
+   5
+  ],
+  "7": [
+   6,
+   3
+  ],
+  "8": [
+   7,
+   5
+  ],
+  "9": [
+   6,
+   7
+  ],
+  "10": [
+   8,
+   6
+  ],
+  "11": [
+   9,
+   7
+  ],
+  "12": [
+   8,
+   9
+  ],
+  "13": [
+   10,
+   8
+  ],
+  "14": [
+   11,
+   9
+  ],
+  "15": [
+   10,
+   11
+  ],
+  "16": [
+   12,
+   10
+  ],
+  "17": [
+   13,
+   11
+  ],
+  "18": [
+   12,
+   13
+  ],
+  "19": [
+   12,
+   2
+  ],
+  "20": [
+   4,
+   13
+  ]
+ },
+ "adjacency": [
+  [
+   0,
+   7,
+   1
+  ],
+  [
+   0,
+   8,
+   2
+  ],
+  [
+   1,
+   2,
+   6
+  ],
+  [
+   1,
+   6,
+   4
+  ],
+  [
+   1,
+   7,
+   3
+  ],
+  [
+   1,
+   8,
+   5
+  ],
+  [
+   2,
+   3,
+   9
+  ],
+  [
+   2,
+   7,
+   7
+  ],
+  [
+   2,
+   8,
+   8
+  ],
+  [
+   3,
+   4,
+   12
+  ],
+  [
+   3,
+   7,
+   10
+  ],
+  [
+   3,
+   8,
+   11
+  ],
+  [
+   4,
+   5,
+   15
+  ],
+  [
+   4,
+   7,
+   13
+  ],
+  [
+   4,
+   8,
+   14
+  ],
+  [
+   5,
+   6,
+   18
+  ],
+  [
+   5,
+   7,
+   16
+  ],
+  [
+   5,
+   8,
+   17
+  ],
+  [
+   6,
+   7,
+   19
+  ],
+  [
+   6,
+   8,
+   20
+  ]
+ ],
+ "occurrences": [
+  {
+   "face": 0,
+   "edge": 0,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": true
+  },
+  {
+   "face": 0,
+   "edge": 1,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 0,
+   "edge": 0,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": true
+  },
+  {
+   "face": 0,
+   "edge": 2,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 1,
+   "edge": 3,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 1,
+   "edge": 4,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 1,
+   "edge": 5,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 1,
+   "edge": 6,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 2,
+   "edge": 7,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 2,
+   "edge": 6,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 2,
+   "edge": 8,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 2,
+   "edge": 9,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 3,
+   "edge": 10,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 3,
+   "edge": 9,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 3,
+   "edge": 11,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 3,
+   "edge": 12,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 4,
+   "edge": 13,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 4,
+   "edge": 12,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 4,
+   "edge": 14,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 4,
+   "edge": 15,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 5,
+   "edge": 16,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 5,
+   "edge": 15,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 5,
+   "edge": 17,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 5,
+   "edge": 18,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 6,
+   "edge": 19,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 6,
+   "edge": 18,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 6,
+   "edge": 20,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 6,
+   "edge": 4,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 7,
+   "edge": 19,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 7,
+   "edge": 3,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 7,
+   "edge": 7,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 7,
+   "edge": 10,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 7,
+   "edge": 13,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 7,
+   "edge": 16,
+   "wire": 0,
+   "orientation": "REVERSED",
+   "seam": false
+  },
+  {
+   "face": 7,
+   "edge": 1,
+   "wire": 1,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 8,
+   "edge": 20,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 8,
+   "edge": 17,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 8,
+   "edge": 14,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 8,
+   "edge": 11,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 8,
+   "edge": 8,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 8,
+   "edge": 5,
+   "wire": 0,
+   "orientation": "FORWARD",
+   "seam": false
+  },
+  {
+   "face": 8,
+   "edge": 2,
+   "wire": 1,
+   "orientation": "FORWARD",
+   "seam": false
+  }
+ ],
+ "face_colors_bytes": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0
+  ],
+  [
+   2,
+   0,
+   0
+  ],
+  [
+   3,
+   0,
+   0
+  ],
+  [
+   4,
+   0,
+   0
+  ],
+  [
+   5,
+   0,
+   0
+  ],
+  [
+   6,
+   0,
+   0
+  ],
+  [
+   7,
+   0,
+   0
+  ],
+  [
+   8,
+   0,
+   0
+  ]
+ ],
+ "file_length_units": [
+  "centimetre"
+ ],
+ "length_scale_to_mm": 10.0
+}
